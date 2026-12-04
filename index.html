@@ -2,26 +2,82 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar de Descontos · ofertas de casa no Telegram</title>
-<meta name="description" content="Canal grátis no Telegram com achados de casa, cozinha e tech barato da Shopee. Ofertas toda hora, só produto com nota alta.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar de Descontos · as melhores promoções da Shopee no seu celular</title>
+<meta name="description" content="Canal grátis no Telegram com as melhores promoções da Shopee: casa, cozinha, tecnologia e beleza. Oferta nova toda hora, só produto bem avaliado.">
 <meta property="og:title" content="Radar de Descontos">
-<meta property="og:description" content="Achados de casa, cozinha e tech barato. Ofertas toda hora no Telegram, grátis.">
+<meta property="og:description" content="As melhores promoções da Shopee, toda hora, direto no seu Telegram. Grátis.">
+<meta name="theme-color" content="#1d0d3a">
 <style>
-  :root { --roxo:#2a1450; --roxo2:#3b1f6e; --laranja:#ff7a1a; --texto:#fff; --suave:#cfc4e6; }
+  :root {
+    --fundo:#1d0d3a; --fundo2:#28134d; --card:#fff; --tinta:#1b1530; --suave:#c9bfe0; --cinza:#6b6580;
+    --laranja:#ff7a1a; --laranja2:#ff9a4d; --verde:#16a34a; --raio:16px;
+  }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--roxo); color:var(--texto); min-height:100vh; display:flex; justify-content:center; }
-  main { width:100%; max-width:440px; padding:40px 22px 32px; display:flex; flex-direction:column; gap:22px; }
-  .selo { font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--laranja); font-weight:700; }
-  h1 { font-size:30px; line-height:1.15; font-weight:800; }
-  h1 span { color:var(--laranja); }
-  p.sub { color:var(--suave); font-size:16px; line-height:1.5; }
-  ul { list-style:none; display:flex; flex-direction:column; gap:12px; background:var(--roxo2); border-radius:14px; padding:18px; }
-  li { font-size:15px; line-height:1.4; padding-left:26px; position:relative; }
-  li::before { content:""; position:absolute; left:4px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--laranja); }
-  a.botao { display:block; text-align:center; background:var(--laranja); color:#1a0b33; font-weight:800; font-size:18px; padding:18px; border-radius:12px; text-decoration:none; }
-  a.botao:active { transform:scale(.98); }
-  .nota { color:var(--suave); font-size:12.5px; line-height:1.5; text-align:center; }
+  html { scroll-behavior:smooth; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--fundo); color:#fff; -webkit-font-smoothing:antialiased; padding-bottom:96px; }
+  .wrap { max-width:520px; margin:0 auto; padding:0 20px; }
+  section { padding:36px 0; }
+  h2 { font-size:22px; line-height:1.25; font-weight:800; margin-bottom:18px; }
+
+  /* topo */
+  header { padding:22px 0 0; }
+  .marca { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.02em; }
+  .marca .ponto { width:30px; height:30px; border-radius:50%; background:radial-gradient(circle at 50% 50%, var(--laranja) 0 4px, transparent 5px), repeating-radial-gradient(circle, rgba(255,122,26,.55) 0 1px, transparent 2px 7px); border:2px solid var(--laranja); }
+  .hero { padding:30px 0 34px; }
+  .etiqueta { display:inline-block; background:rgba(255,122,26,.14); color:var(--laranja2); font-size:12.5px; font-weight:700; padding:6px 12px; border-radius:999px; margin-bottom:16px; }
+  h1 { font-size:34px; line-height:1.1; font-weight:900; letter-spacing:-.01em; }
+  h1 em { font-style:normal; color:var(--laranja); }
+  .hero p { color:var(--suave); font-size:17px; line-height:1.55; margin:16px 0 24px; }
+  .cta { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; background:var(--laranja); color:#1a0b33; font-weight:900; font-size:18px; padding:19px 20px; border-radius:14px; text-decoration:none; box-shadow:0 0 0 0 rgba(255,122,26,.6); animation:pulso 2.4s infinite; }
+  .cta:active { transform:scale(.98); }
+  .cta svg { width:22px; height:22px; flex:none; }
+  @keyframes pulso { 0%{box-shadow:0 0 0 0 rgba(255,122,26,.55)} 70%{box-shadow:0 0 0 14px rgba(255,122,26,0)} 100%{box-shadow:0 0 0 0 rgba(255,122,26,0)} }
+  @media (prefers-reduced-motion: reduce) { .cta { animation:none; } }
+  .garantias { display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin-top:14px; color:var(--suave); font-size:13px; }
+  .garantias span::before { content:"✓ "; color:var(--laranja2); font-weight:800; }
+
+  /* ofertas ao vivo */
+  .aovivo { background:var(--fundo2); border-radius:22px 22px 0 0; }
+  .titulo-vivo { display:flex; align-items:center; gap:8px; color:var(--suave); font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; margin-bottom:8px; }
+  .titulo-vivo i { width:8px; height:8px; border-radius:50%; background:#22c55e; box-shadow:0 0 0 4px rgba(34,197,94,.2); }
+  .grade { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .oferta { background:var(--card); color:var(--tinta); border-radius:var(--raio); overflow:hidden; text-decoration:none; display:flex; flex-direction:column; position:relative; }
+  .oferta img { width:100%; aspect-ratio:1; object-fit:cover; background:#eee; }
+  .oferta .selo { position:absolute; top:8px; left:8px; background:#e11d48; color:#fff; font-size:12px; font-weight:800; padding:4px 8px; border-radius:8px; }
+  .oferta .info { padding:10px 11px 12px; display:flex; flex-direction:column; gap:4px; }
+  .oferta .nome { font-size:13px; line-height:1.3; color:var(--cinza); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:34px; }
+  .oferta .de { font-size:12px; color:var(--cinza); text-decoration:line-through; }
+  .oferta .por { font-size:18px; font-weight:900; color:var(--tinta); }
+  .oferta .quando { font-size:11.5px; color:var(--cinza); }
+  .aviso-preco { color:var(--suave); font-size:12px; margin-top:12px; text-align:center; }
+
+  /* como funciona / por que */
+  .passos { display:flex; flex-direction:column; gap:12px; counter-reset:p; }
+  .passo { display:flex; gap:14px; align-items:flex-start; background:var(--fundo2); border-radius:var(--raio); padding:16px; }
+  .passo::before { counter-increment:p; content:counter(p); flex:none; width:32px; height:32px; border-radius:50%; background:var(--laranja); color:#1a0b33; font-weight:900; display:grid; place-items:center; }
+  .passo b { display:block; margin-bottom:2px; }
+  .passo span { color:var(--suave); font-size:14.5px; line-height:1.45; }
+  .filtros { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .filtro { background:var(--fundo2); border-radius:var(--raio); padding:16px; }
+  .filtro strong { display:block; font-size:22px; color:var(--laranja); font-weight:900; }
+  .filtro span { color:var(--suave); font-size:13.5px; line-height:1.4; }
+
+  /* faq */
+  details { background:var(--fundo2); border-radius:var(--raio); padding:16px 18px; margin-bottom:10px; }
+  summary { font-weight:700; cursor:pointer; list-style:none; display:flex; justify-content:space-between; gap:10px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:"+"; color:var(--laranja); font-weight:900; }
+  details[open] summary::after { content:"–"; }
+  details p { color:var(--suave); font-size:14.5px; line-height:1.55; margin-top:10px; }
+  details a { color:var(--laranja2); }
+
+  footer { color:var(--suave); font-size:12px; line-height:1.6; text-align:center; padding:28px 0 12px; opacity:.85; }
+
+  /* botão fixo no celular */
+  .fixo { position:fixed; left:0; right:0; bottom:0; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); background:linear-gradient(to top, var(--fundo) 70%, transparent); transform:translateY(110%); transition:transform .25s; z-index:10; }
+  .fixo.on { transform:none; }
+  .fixo .cta { max-width:520px; margin:0 auto; animation:none; padding:16px; font-size:17px; }
 </style>
 <script>
   window.RADAR = {
@@ -39,25 +95,107 @@
 </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute"><symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.5 1 12c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></symbol></svg>
+
+<header><div class="wrap marca"><span class="ponto" aria-hidden="true"></span> RADAR DE DESCONTOS</div></header>
+
 <main>
-  <div class="selo">Radar de Descontos</div>
-  <h1>Achados de casa que <span>valem o preço</span>, direto no seu celular</h1>
-  <p class="sub">Canal grátis no Telegram. Toda hora, das 8h às 22h, chega uma oferta da Shopee com foto, preço e link.</p>
-  <ul>
-    <li>Casa, cozinha, organização e tech até R$ 80</li>
-    <li>Só entra produto com nota 4,7 ou mais e centenas de vendas</li>
-    <li>Canal, não grupo: ninguém manda mensagem, você só recebe as ofertas</li>
-    <li>Saiu quando quiser, com um toque</li>
-  </ul>
-  <a class="botao" id="entrar" href="https://t.me/+HBBMWPhcN6cwNjJh">Entrar no canal grátis</a>
-  <p class="nota">Links de afiliado: a gente ganha uma comissão se você comprar, sem mudar o seu preço. Seleção automática feita por IA.</p>
+  <div class="wrap hero">
+    <span class="etiqueta">Canal grátis no Telegram</span>
+    <h1>Pare de pagar caro na <em>Shopee</em>.</h1>
+    <p>A gente vasculha milhares de produtos todo dia e manda no seu celular só as melhores promoções de casa, cozinha, tecnologia e beleza. Você só escolhe o que quer comprar.</p>
+    <a class="cta js-cta" href="https://t.me/+HBBMWPhcN6cwNjJh"><svg><use href="#tg"/></svg> Quero receber as promoções</a>
+    <div class="garantias"><span>Grátis</span><span>Sem spam</span><span>Sai com 1 toque</span></div>
+  </div>
+
+  <section class="aovivo" id="ofertas" hidden>
+    <div class="wrap">
+      <div class="titulo-vivo"><i></i> Saíram no canal agora há pouco</div>
+      <h2>Olha o tipo de oferta que você vai receber</h2>
+      <div class="grade" id="grade"></div>
+      <p class="aviso-preco">Preços do momento em que a oferta saiu. Quem está no canal vê primeiro.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Como funciona</h2>
+      <div class="passos">
+        <div class="passo"><div><b>Entra no canal</b><span>Um toque no botão e pronto. Ninguém vê seu número e ninguém manda mensagem.</span></div></div>
+        <div class="passo"><div><b>Recebe as ofertas</b><span>Uma promoção nova toda hora, das 8h às 22h, com foto, preço e desconto.</span></div></div>
+        <div class="passo"><div><b>Compra direto na Shopee</b><span>O link abre o app da Shopee. Você paga lá, com a segurança de sempre.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Só entra oferta que passa no filtro</h2>
+      <div class="filtros">
+        <div class="filtro"><strong>4,7+</strong><span>de nota dos compradores</span></div>
+        <div class="filtro"><strong>300+</strong><span>vendas no produto</span></div>
+        <div class="filtro"><strong>Maior %</strong><span>de desconto entra primeiro</span></div>
+        <div class="filtro"><strong>Toda hora</strong><span>oferta nova, das 8h às 22h</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Perguntas rápidas</h2>
+      <details><summary>É grátis mesmo?</summary><p>É. Você não paga nada pra entrar nem pra ficar. O canal ganha uma pequena comissão da Shopee quando você compra pelo link, e o seu preço não muda.</p></details>
+      <details><summary>Não tenho Telegram. E agora?</summary><p>Ele é grátis e instala em 1 minuto: <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank" rel="noopener">Android</a> ou <a href="https://apps.apple.com/app/telegram-messenger/id686449807" target="_blank" rel="noopener">iPhone</a>. Depois é só voltar aqui e tocar no botão.</p></details>
+      <details><summary>Vou receber mensagem demais?</summary><p>No máximo uma oferta por hora, só durante o dia. Dá pra silenciar o canal quando quiser e olhar na hora que for comprar.</p></details>
+      <details><summary>É seguro comprar?</summary><p>A compra acontece dentro da Shopee, com a proteção dela. A gente só mostra a oferta. Confira as avaliações antes de comprar, o preço pode mudar.</p></details>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding-bottom:8px">
+    <a class="cta js-cta" href="https://t.me/+HBBMWPhcN6cwNjJh"><svg><use href="#tg"/></svg> Entrar no canal grátis</a>
+  </div>
 </main>
+
+<footer class="wrap">Radar de Descontos · ofertas selecionadas automaticamente.<br>Links de afiliado da Shopee: o canal pode receber comissão pelas compras, sem custo extra pra você.</footer>
+
+<div class="fixo" id="fixo"><a class="cta js-cta" href="https://t.me/+HBBMWPhcN6cwNjJh"><svg><use href="#tg"/></svg> Entrar no canal grátis</a></div>
+
 <script>
   // ?c=meta | tiktok | bio escolhe o link de convite (padrão: bio)
   var c = new URLSearchParams(location.search).get('c') || 'bio';
   var link = RADAR.links[c] || RADAR.links.bio;
-  var b = document.getElementById('entrar'); b.href = link;
-  b.addEventListener('click', function () { if (window.fbq) fbq('track', 'Lead', { content_name: c }); });
+  document.querySelectorAll('.js-cta').forEach(function (a) {
+    a.href = link;
+    a.addEventListener('click', function () { if (window.fbq) fbq('track', 'Lead', { content_name: c }); });
+  });
+
+  // botão fixo aparece depois que o botão do topo sai da tela
+  var topo = document.querySelector('.hero .cta'), fixo = document.getElementById('fixo');
+  new IntersectionObserver(function (e) { fixo.classList.toggle('on', !e[0].isIntersecting); }).observe(topo);
+
+  // últimas ofertas reais do canal (ultimas.json, atualizado a cada 2h pelo GitHub Actions)
+  function ha(iso) {
+    var m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+    if (m < 60) return 'há ' + Math.max(m, 1) + ' min';
+    var h = Math.round(m / 60); return h < 24 ? 'há ' + h + ' h' : 'há ' + Math.round(h / 24) + ' dia(s)';
+  }
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
+  fetch('ultimas.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+    var ofs = (j.ofertas || []).slice(0, 4); if (!ofs.length) return;
+    var g = document.getElementById('grade');
+    ofs.forEach(function (o) {
+      var a = el('a', 'oferta'); a.href = link; a.addEventListener('click', function () { if (window.fbq) fbq('track', 'Lead', { content_name: c }); });
+      var img = el('img'); img.src = o.foto; img.alt = o.nome; img.loading = 'lazy'; img.onerror = function () { a.remove(); };
+      a.appendChild(img);
+      if (o.desc) a.appendChild(el('span', 'selo', '-' + o.desc + '%'));
+      var info = el('div', 'info');
+      info.appendChild(el('span', 'nome', o.nome));
+      if (o.de) info.appendChild(el('span', 'de', 'R$ ' + o.de));
+      info.appendChild(el('span', 'por', 'R$ ' + o.preco));
+      if (o.quando) info.appendChild(el('span', 'quando', ha(o.quando)));
+      a.appendChild(info); g.appendChild(a);
+    });
+    document.getElementById('ofertas').hidden = false;
+  }).catch(function () {});
 </script>
 </body>
 </html>
