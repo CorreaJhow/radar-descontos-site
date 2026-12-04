@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar de Descontos · ofertas de casa no Telegram</title>
+<meta name="description" content="Canal grátis no Telegram com achados de casa, cozinha e tech barato da Shopee. Ofertas toda hora, só produto com nota alta.">
+<meta property="og:title" content="Radar de Descontos">
+<meta property="og:description" content="Achados de casa, cozinha e tech barato. Ofertas toda hora no Telegram, grátis.">
+<style>
+  :root { --roxo:#2a1450; --roxo2:#3b1f6e; --laranja:#ff7a1a; --texto:#fff; --suave:#cfc4e6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--roxo); color:var(--texto); min-height:100vh; display:flex; justify-content:center; }
+  main { width:100%; max-width:440px; padding:40px 22px 32px; display:flex; flex-direction:column; gap:22px; }
+  .selo { font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--laranja); font-weight:700; }
+  h1 { font-size:30px; line-height:1.15; font-weight:800; }
+  h1 span { color:var(--laranja); }
+  p.sub { color:var(--suave); font-size:16px; line-height:1.5; }
+  ul { list-style:none; display:flex; flex-direction:column; gap:12px; background:var(--roxo2); border-radius:14px; padding:18px; }
+  li { font-size:15px; line-height:1.4; padding-left:26px; position:relative; }
+  li::before { content:""; position:absolute; left:4px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--laranja); }
+  a.botao { display:block; text-align:center; background:var(--laranja); color:#1a0b33; font-weight:800; font-size:18px; padding:18px; border-radius:12px; text-decoration:none; }
+  a.botao:active { transform:scale(.98); }
+  .nota { color:var(--suave); font-size:12.5px; line-height:1.5; text-align:center; }
+</style>
+<script>
+  window.RADAR = {
+    pixelMeta: "",            // ID do conjunto de dados (Gerenciador de Eventos da Meta). Vazio = pixel desligado.
+    links: {                  // um link de convite por campanha: o bot conta quem entrou por cada um
+      meta:   "https://t.me/+ur8y2QBXeNc5ZGJh",
+      tiktok: "https://t.me/+9sj7uw4NxlZkYjUx",
+      bio:    "https://t.me/+HBBMWPhcN6cwNjJh"
+    }
+  };
+  if (RADAR.pixelMeta) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', RADAR.pixelMeta); fbq('track', 'PageView');
+  }
+</script>
+</head>
+<body>
+<main>
+  <div class="selo">Radar de Descontos</div>
+  <h1>Achados de casa que <span>valem o preço</span>, direto no seu celular</h1>
+  <p class="sub">Canal grátis no Telegram. Toda hora, das 8h às 22h, chega uma oferta da Shopee com foto, preço e link.</p>
+  <ul>
+    <li>Casa, cozinha, organização e tech até R$ 80</li>
+    <li>Só entra produto com nota 4,7 ou mais e centenas de vendas</li>
+    <li>Canal, não grupo: ninguém manda mensagem, você só recebe as ofertas</li>
+    <li>Saiu quando quiser, com um toque</li>
+  </ul>
+  <a class="botao" id="entrar" href="https://t.me/+HBBMWPhcN6cwNjJh">Entrar no canal grátis</a>
+  <p class="nota">Links de afiliado: a gente ganha uma comissão se você comprar, sem mudar o seu preço. Seleção automática feita por IA.</p>
+</main>
+<script>
+  // ?c=meta | tiktok | bio escolhe o link de convite (padrão: bio)
+  var c = new URLSearchParams(location.search).get('c') || 'bio';
+  var link = RADAR.links[c] || RADAR.links.bio;
+  var b = document.getElementById('entrar'); b.href = link;
+  b.addEventListener('click', function () { if (window.fbq) fbq('track', 'Lead', { content_name: c }); });
+</script>
+</body>
+</html>
