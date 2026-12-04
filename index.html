@@ -24,7 +24,7 @@
   header { padding:22px 0 0; }
   .marca { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.02em; }
   .marca .ponto { width:30px; height:30px; border-radius:50%; background:radial-gradient(circle at 50% 50%, var(--laranja) 0 4px, transparent 5px), repeating-radial-gradient(circle, rgba(255,122,26,.55) 0 1px, transparent 2px 7px); border:2px solid var(--laranja); }
-  .hero { padding:30px 0 34px; }
+  .hero { padding-top:30px; padding-bottom:34px; }
   .etiqueta { display:inline-block; background:rgba(255,122,26,.14); color:var(--laranja2); font-size:12.5px; font-weight:700; padding:6px 12px; border-radius:999px; margin-bottom:16px; }
   h1 { font-size:34px; line-height:1.1; font-weight:900; letter-spacing:-.01em; }
   h1 em { font-style:normal; color:var(--laranja); }
@@ -184,7 +184,7 @@
     var g = document.getElementById('grade');
     ofs.forEach(function (o) {
       var a = el('a', 'oferta'); a.href = link; a.addEventListener('click', function () { if (window.fbq) fbq('track', 'Lead', { content_name: c }); });
-      var img = el('img'); img.src = o.foto; img.alt = o.nome; img.loading = 'lazy'; img.onerror = function () { a.remove(); };
+      var img = el('img'); img.src = o.foto; img.alt = o.nome; img.onerror = function () { a.remove(); };
       a.appendChild(img);
       if (o.desc) a.appendChild(el('span', 'selo', '-' + o.desc + '%'));
       var info = el('div', 'info');
