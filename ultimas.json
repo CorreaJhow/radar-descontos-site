@@ -1,13 +1,22 @@
 {
- "atualizado": "2026-12-05T02:54:44.947Z",
+ "atualizado": "2026-12-05T18:07:38.397Z",
  "ofertas": [
+  {
+   "post": "radardescontos1/36",
+   "nome": "Bipou&#33;",
+   "preco": "39,90",
+   "de": null,
+   "desc": 0,
+   "foto": "https://cdn4.telesco.pe/file/MNsL_RxCnEcHxtoE4IN5_lHc4ND7anQfsGyJuJ45m0F8g6xmQ1vPApATQh1YNT9QqfFKbRiCIKDjvobrfgx5HiPVOPRq5UVOUD3E6K_ZB1Cacs9qkuwOJRMFmAPLe8G42jpC1yy_XCX_0e1lyOnTUEobEw3Fj2GB5jPd63a22MGmDq0wTKeDDMu9gym7PNGbQ9DpdELt4KqBwfKIrha2PNyYB2ThBOZa4NJfMxze-7R6L0srdhdtWAhqpB8Dh5bK0gw7kMhbuXCOG5zoP0qg_5qH2gL6cUkbW-F0AX3ij4ZCyV_0ev8eaSWLpm5S9VSPqFesJxAh8GF1f-ql84XnJw.jpg",
+   "quando": "2026-12-05T18:07:18+00:00"
+  },
   {
    "post": "radardescontos1/33",
    "nome": "Arara De Roupas Com Rodinha Prateleira Cabideiro De Chão Para Loja",
    "preco": "52,90",
    "de": "99,81",
    "desc": 47,
-   "foto": "https://cdn4.telesco.pe/file/Do_UXhS46byM_B5zoKsjEIJWOu_0cY5_Rh1d9mnyrTKzL6ryH2tqqPBa_iJ_3e6eCR8cY95Y_3vn95xyzf9QY9O8ZAfCGWf73_iS6HCurKqo1EOiPeG1ty2FeG7n1CrWKDWLCC46RhpcjnianiA07pMxIeWWKj3CQG2awY-xBgYuCpcwObunfVmrOMepY65m1Q35e1_zKLHHiyere56zepdra7gy9hCVKaQKkUQFmmT0jrvWZpKx2gYqJCDW6xH0aEBzK5rvWCJXrOnmtqaXHThnOU3yA7lghBpDE4JaLESo0pHPxjD-uHjO74KQd1d4KWYwvHoihiDV-nzlqO10DA.jpg",
+   "foto": "https://cdn4.telesco.pe/file/I-iW6UciXhA3EesjNEEMOQkw925GF3JhusUwxKePaHHgSl5GdNKKP2wofEMrZeJCQ0EBYnY5Na3wR4fSndj1huSzkVX5fiolyf1UuIk_x0n-E9_WOUFZvnE1_uFFFrvY8hujtPpb33HeHcSaakcfBozvy5r7PHWzDVndecPqixILDs6FIOx3pz0C7RpjC3u_D3RPWFVbffwKEfmfvarvVTp_qS5b9waqiQLJVpin2witEkcZ_-RZRKljtw4L8eBBgt8eu_GVhgHrSykJAjmG4lBmnkffS0iY4JZiMHXxHkcLtm-XkN_rzCz3Wv9MxOALgOWgmFnCqNsbCXyo4umDCg.jpg",
    "quando": "2026-12-05T00:43:08+00:00"
   },
   {
@@ -16,7 +25,7 @@
    "preco": "62,99",
    "de": "157,47",
    "desc": 60,
-   "foto": "https://cdn4.telesco.pe/file/JyjYUSGNONTASwQcNCp02V9KPYPm7rfl2NAMdVCAZANdkHGCvfgHcTJI2mr56Fh822f1_njLnR-2UjHu7CCRXTzQR6HDl5vIHSKweaT5YZD5h9cmE0euuTS931K523jUgeOgGGPvN54yyxNri9IzxTYzOgHYxIM48pyaxRotBY7TEgnYMwC5koGLfTT_k7sZNkGMPlB8FAlGht3UVWKn0gwFwsRhEE-VJsdMEzKbdPcjIanV2exLkL3coMTrfwBWIVod07noeb16BsJb2uXqadevR2s8chkDkhvIsqZSzFDgXPiNJFrchN7yeMV9MPS2M_2qAC2y62EobFNpG8Itqg.jpg",
+   "foto": "https://cdn4.telesco.pe/file/UnHM_VXDmaIyCdiazZ0nHu4KRLUIBP_-M-p4VBj_9xpSJPW_DG96MC3EXUoRAE2g0VLsA699MpsSMZqnLX5qI1OJLPN1xjhYU_Y0exhgqdnpbNjq2V4VpHO0NT3akOosVJHqxLTvUC71tRj1j2Ymr3tXDT9rzdJID9no5Ijanpu8UwscE5W5hVRix_hJN1iBh8_O_WibCL6xJVKs6NUVRW7RqHpQ-eDAN7rfuI1V8xhIJ5cvkblJ-ZjAcjUQzd9ePSTtOrX6dN_m_rz7mQxqLrvs75zi1x91AM3rVzEXtoDf9cXxflbRKh2kA8SXJWPQv6EfcVKudE_QnD8vr8wnmA.jpg",
    "quando": "2026-12-05T00:42:57+00:00"
   },
   {
@@ -25,7 +34,7 @@
    "preco": "73,98",
    "de": "147,96",
    "desc": 50,
-   "foto": "https://cdn4.telesco.pe/file/iZUzXlgxNTtIdsbMAfceSRrgLU45_98bJfAC4TK9Cl0Um5NtrGBEVByzpG2dwghoBgZrKGTRyufPiVMYnhprhF5y_v13-9fuk6rd-ASOO0FNcvzO3tnfnzih6ULqfgN8gjgDwcJmkYdTPVWMliYLrWgdn_pwrdbY0hbzYh8-fZZ5N1z9Q3NtAhUn41mTCX4sB44xHz1OE_dNFKYssyiCnrfwfJLmBwmY89hPtUqb4DLvtWfuJbA1aZSfhJ-huzHiUrs7l2oYt9X0DHhEuQEJ7piNDiENtMS_VrICPcG5bv2TVGolJgs4qVs1e63oMrd-ya5SWrf9LGbV4SAs9-Thig.jpg",
+   "foto": "https://cdn4.telesco.pe/file/fuA3_FzznMAsaM7cNaBDmd99343-D_O4Zgpi7sRx58RVooRwwv831E-_DQ2GxJEYL6D4n9M0IvReERp2d9N0QJ5g9rJOtE7E_crNrKcn8C6bRVikMtpsT9byjrNkMFeICLyXze2p8LcaxQHMXThnc0E63ocU61EkTc6HEGXAGwsx_FNVYJkZNmzcwqf9QmkP8sHecYfYwkrMSxUaTWvQIZOGHCFfWon-JMQkN3kx-C5hvzVbg30RhOaMwb5QeYYoORvoGFVzQpzZ0wRkvhRHqHiJe3gtDun5X1cAnCFH7XokccD8Qt8df3WltQDCm-WtEFOtndCAS4MJ0zzboRHjYA.jpg",
    "quando": "2026-12-04T19:33:54+00:00"
   },
   {
@@ -34,7 +43,7 @@
    "preco": "129,98",
    "de": "199,97",
    "desc": 35,
-   "foto": "https://cdn4.telesco.pe/file/plcy46hmg0nlavRKaf6CqpOpI3ncIpqHgLHcn-YNibIwFftxGCoA3nCQZ1g2oRYgzCelU44bG3CAnwkNakrYHmjlwIc4rJIRggRiYG5j3jzIwOpCkme6klazZdGI7I4AF17wmyZUE04rQw2g-kQYtvsIzHEtPy_i9-QSqIFkxzqjyjMIoOt_1YLhT-ncZreUKl0vcEATIfdPMm-1s9tjYph3bSVfbwBypZ-Q8mbQo6YZ3O8AQoSN8ypauWVHR6_ItBxgCGmIF7xBx2FUKY-Kg7PN_fuXd6-QJ6HXkzuAepYO2vQchgpIeCmyCiMHfdIPteN0a-g0htKgMXo7OwTXUw.jpg",
+   "foto": "https://cdn4.telesco.pe/file/W5LcJJc6JDNxfJW45oKSmXYbKLHR3Z6JQxdp8ZAR8BipcfKtaVQ4abKkGFKG4On7OOZ7QZTdotVQskkS-wE42tUs0V8F7Y1nIDoc783g4F0qJD9ntZ29gHsKXiw98Rkh4R93SG081mElcCwVLh6ScZR4hPqye3FiMcUQxZCI96c1TehTfis9c7QiaDasd4sv3DX0Dq0dCH1UqQ-7CYazpj9veeYjk1GgsQ_ll2GIgnVa3yFjSabC-RaRqMS7ZQ_zNHlKZKc5p-ZSaU1HZZTSUqBEoicyd79miptZdP0KrjSEre2FsYjSAZf4AiY643bP88Ozc-w3VhrFJZF6r6uv-Q.jpg",
    "quando": "2026-12-04T19:33:45+00:00"
   },
   {
@@ -43,17 +52,8 @@
    "preco": "25,88",
    "de": "58,82",
    "desc": 56,
-   "foto": "https://cdn4.telesco.pe/file/BoOPd_ntaquyvKiMGiX7sdO5sHPi0p_6X3txsQuNFKB2UNNbC5M0K6k7Regm5XLgbmkeuXP5h_Bv47rz2ej53uQuT6u8BkX7t1oXCin7zMUP3K2zu_dkUyVLcVDqbHqxR6DeRbSbUOkfgxu2PvpBgKfPqYVT0iLubBW-Muw9fEYMQaM394kI4USq5sYQOoMx2TZUJrKJwKYi41eGNu_7zpk-_ol2lI4NEw7ExRvjqY7Soo2khdR99Ny9UBEbmDpF3qIKs9ld53hUfbCuoJbx7ewXtrfYKlWyJ-lhgTiRy_qJKs2424QWhlDZ8y5VJcdts4q0X31njvEbyZ0vIL8XtQ.jpg",
+   "foto": "https://cdn4.telesco.pe/file/JF9_CQNm0kbhsytDPPmceSIYX3QR9xEpOpsrARrPWaDznZP0iyYfWulpfpgaOQ8NseEyNHxg-oyP3UpPzW9vNS1ZrR3L9srh25zl66_Nko09wfV47cyjQnZhoWgsyxUnLsTVP3M8aV9KZB7HESVASAZs3-6uM7hmbLEWS94pXeSYrBKh0f4v-7mzq4c7NnuEmXn6t3rGzHQxwQjctpvhALXK85uh409EDpyoj_gxel0V8zG0fObWbHYH8c9Bw35lR2-eC5JeKMUDR3SX9IxvhWfmW4tH2aPauaT1wTgyW9YmVPmF14PMlNoxjB7anSMNMpf-0tdbouEXEI6T9Mgqdg.jpg",
    "quando": "2026-12-04T19:33:31+00:00"
-  },
-  {
-   "post": "radardescontos1/26",
-   "nome": "Fritadeira Elétrica Industrial Residencial 5L Tacho Redondo Batata",
-   "preco": "143,09",
-   "de": "157,24",
-   "desc": 9,
-   "foto": "https://cdn4.telesco.pe/file/lpwQslD-ESr_vLkXmr6ldHvhfOgi0YskQIHS9XVHKvF546lUi_UBjDJZlSbSesBe7eGMPBl5kjDwM9AnoUQPb8bbuWxy2wnOzukx0f8QVQp3RmORJcbVCYnOb01f65ZNppVeJ3wwkGdSl4COVjNPA7ksA-Fp1zD1qmfabuBtivAcpSV0APT3aS4BroZYWwBVRdAKAPPGosm6ZmbCTyBPGUUFhJ-oVllQF-a9Fcikn6_X2T-mSXr--JuIfmDhX3fVREUis_g-0eucWw-JrYruyEEIiQE4RXU3d-DqW62z4gVk6BPv9LXu4Y7EayZYti3-4qhhsgIazWv0K1JIvTsfUQ.jpg",
-   "quando": "2026-12-04T19:33:20+00:00"
   }
  ]
 }
