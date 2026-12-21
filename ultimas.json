@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-21T20:15:40.116Z",
+ "atualizado": "2026-12-21T20:17:44.274Z",
  "ofertas": [
+  {
+   "post": "radardescontos1/224",
+   "nome": "Bipou&#33;",
+   "preco": "49,90",
+   "de": "60,12",
+   "desc": 17,
+   "foto": "https://cdn4.telesco.pe/file/mj6CXzd63-zuszSKIoOcfUPYYTwGWJdvIX8fisgdGdUQYQK6UFl8AW-MhyC259sP1tinDYaNQR-a740mxgJ2dd-CQVNNZEzHI3HBsv4nv1Vk-hZ0dT-MCL723Ugv5MDWfP2_RNaRm9CaqjQOiobIB0d8ResIg43BIF4lhbsSBXt1q0u8vpwsFCYkaUiCAg94RjfGfHvxbxiJKLTfuS9JwuRUzS-2OOSZj95wTAn8_umlx4EmZa8v0iHyVMjVTTRwub4xXfEkR00nYGGo0TkRv3apZoiJszzluiPBJEXtuV6YKntuwZNeEg_noAC6X4E_4LMs2f8176NO4lsl8r-8Pg.jpg",
+   "quando": "2026-12-21T20:17:20+00:00"
+  },
   {
    "post": "radardescontos1/223",
    "nome": "Bipou&#33;",
@@ -45,15 +54,6 @@
    "desc": 0,
    "foto": "https://cdn4.telesco.pe/file/EspjFlKciZbKrGcNQrh03hPPGxRxDRrdFwTdT9F-hiBuiFvc2WnaXuXxs_S23gsPSY2DxEBtsmE9M0FZsGvQRMYxDmD_2zuIa5eCstQej0hANmT5PRFVAUcTERsRvM5hsj0NXk8x6V5QSfp-u-Fo4WNWRnNKEyVYupnJAapr9gqceDFFms7UXK3QCsQniht_TqammZdP8KlHo4POlNHgnyXNBr7hNgplgqGpI_j-2y2YzITAA546UeOczhnqiGbQ89SZpBCiQKpHxTjYFxIbYCCIoyqiJ7qu_erF7esaMcwutvOmxgp0_W5VBID9Z_mMOGig3LfAPfEN3hV0WSsySA.jpg",
    "quando": "2026-12-21T15:17:28+00:00"
-  },
-  {
-   "post": "radardescontos1/218",
-   "nome": "Bipou&#33;",
-   "preco": "32,90",
-   "de": null,
-   "desc": 0,
-   "foto": "https://cdn4.telesco.pe/file/JHVFWJFWaxI99uXEeX24QLw5-7iZ7aldWgCSMovDe82pU7jmdS0vVhTKQvNQetMxQb38Gw6LKdeBCja1Iy_-PlXGqi0BwT3yrkdLkorj-OAXC6xxd5I9nmeayKwMXv4cylOCVEoenbhUUKjSDKSBDHOkJM9GLI6alRATSms8m_SdDz1tCmppeUNBTUSX33kQtswsDDUqoKjA7Xt3kYqNKiPt9KCMLIjs2aJOhXWwF0Q1HE-TvUBpS1gc3Yljv4wt_ZzUGGOEeep-CmfxsSpjJbBc-6rpDYgKdck0uN-4aC6MVnV51rrbGbeFuyER_SgskKYVSTFDvfpVsJCZMhQf5A.jpg",
-   "quando": "2026-12-21T15:17:19+00:00"
   }
  ]
 }
