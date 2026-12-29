@@ -4,7 +4,7 @@ import { writeFileSync } from 'node:fs';
 
 const html = await (await fetch('https://t.me/s/radardescontos1', { headers: { 'user-agent': 'Mozilla/5.0' } })).text();
 const blocos = html.split('tgme_widget_message_wrap').slice(1);
-const limpar = s => s.replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, '').replace(/&#036;/g, '$').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const limpar = s => s.replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 
 const ofertas = [];
 for (const b of blocos) {
@@ -14,7 +14,7 @@ for (const b of blocos) {
   const txt = b.match(/tgme_widget_message_text[^>]*>([\s\S]*?)<\/div>/)?.[1];
   if (!post || !foto || !txt) continue;
   const t = limpar(txt);
-  const nome = t.split('\n')[0].replace(/^[^\p{L}\p{N}]+/u, '').trim();
+  const nome = (t.match(/🔥\s*(.+)/)?.[1] || t.split('\n')[0]).replace(/^[^\p{L}\p{N}]+/u, '').trim();
   const preco = t.match(/Por R\$ ?([\d.,]+)/)?.[1] || t.match(/R\$ ?([\d.,]+)\s+\(-?\d+%/)?.[1] || t.match(/R\$ ?([\d.,]+)/)?.[1];
   const de = t.match(/De R\$ ?([\d.,]+)/)?.[1] || t.match(/^R\$ ?([\d.,]+)\s+R\$/m)?.[1] || null;
   const desc = Number(t.match(/(\d+)% OFF/)?.[1] || t.match(/\(-(\d+)%\)/)?.[1] || 0);
