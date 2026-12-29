@@ -17,8 +17,10 @@ jobs:
         with:
           node-version: 22
       - run: node --no-warnings ultimas.mjs
+      - run: node --no-warnings ofertas.mjs
+        continue-on-error: true # falhou: a página atualiza mesmo assim
       - run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add ultimas.json
+          git add ultimas.json ofertas-hoje.json ofertas-14-dias.json
           git diff --cached --quiet || (git commit -m "ultimas ofertas" && git push)
