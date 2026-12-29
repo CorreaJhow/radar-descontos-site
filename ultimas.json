@@ -1,6 +1,42 @@
 {
- "atualizado": "2026-12-29T14:05:58.430Z",
+ "atualizado": "2026-12-29T15:06:26.446Z",
  "ofertas": [
+  {
+   "post": "radardescontos1/315",
+   "nome": "Kit 8 Potes Hermético Starhouse Mantimentos Quadrado Cozinha",
+   "preco": "58,19",
+   "de": "110,00",
+   "desc": 47,
+   "foto": "https://cdn4.telesco.pe/file/IcXkIrOxDbBOHz4b8z2dlEko0NJDN8h6qqmxGiYacCNK60lAUShT933iWl9QBb7DQzZM35IuFIyJrD7q3RbJByioPGkY9pQIXEKUb1U4p64IwL6MhiTesf0yxhJE-rAWSjQvpy73TqAbSS927W4KpnH-SImx6XbLsBxME-rFYT5X0AqF9Zm-ORvffSVGDBAZBIYRP8Z1lAsRs6hWq7TvgH4oyEzFPhst_ZD_dKt00zTp9YIEJYl7LNzZylJT6IhA6eCEyFE9r0Dgqtvdo9x3jVJSnrlEVTobZodJUvo5gWRC-y5c_vTi3r_aELU7cHo54g6KgJftdc_EatNIsRdq5w.jpg",
+   "quando": "2026-12-29T15:05:45+00:00"
+  },
+  {
+   "post": "radardescontos1/314",
+   "nome": "Mouse Sem Fio Recarregável Wireless Optico Led Rgb Ergonômico Para Pc",
+   "preco": "35,90",
+   "de": "49,86",
+   "desc": 28,
+   "foto": "https://cdn4.telesco.pe/file/ExmQvalMOWZCmfPCIegoW-0KXfRiiavxw0anN5rFMSesM6G8CxL_CD7kUlEEMQVc8aCxC3QriGt88T_U5RrD4R1BF6aueLWxj0FRH4rhDz3wTF7moHbAIZ7zCVEhDkkYcQvUav3OCPVPvE9eRDCrXqnjkDFOhsl15FSoJbBf0Y3nK3hkjSyVwzjAZhLqlefwiOZE3S-j2bf46dAet7yZrszFy8Zwn4ovO2mO8EyABrdbvgEiEil-gzDW0RdhHvJ9eRL1jkK2gLbiHPPbB_MuGKmbbWUwKtqAc7PHzfhR5dOaoSVbzyaZX-UEaihr9EeBJX70IVWNGLbD6V0NNaTg-g.jpg",
+   "quando": "2026-12-29T15:05:41+00:00"
+  },
+  {
+   "post": "radardescontos1/313",
+   "nome": "Pipoqueira Elétrica Ar Quente Máquina Fazer Pipoca Sem Óleo",
+   "preco": "68,80",
+   "de": "149,57",
+   "desc": 54,
+   "foto": "https://cdn4.telesco.pe/file/emCoAO0JYoMEL-WFtp4g5Kzw-q2LHCHMMDck7DpXfgfMr5CP84lEOnFb9utpHvuCOmQTTcvwBg2kKdk7B7SmEi7uACQ-gIaxD2ARKEOr3CHdAu4cR_nDs1uT8P-jaCTgRoUGOElCNB8Oei_a-oT64LpJQBtB5Vrhe73BddvzcZApala0fr1CrCof4jyFgu5gUUs5uXUCYIqOXSBnDd9KJKCdOX9hh5IksHeIraTo-Exf2V4sjP0bigRBNZuQxPaiEpSnKrnUJgWikZGMD7U5JDEiYtAwiSeqDXrVylGpIJPTI7XBvLHQJ6RHhhdZ8Qg_2vfcaBD3i63gFlSWbWl4Mg.jpg",
+   "quando": "2026-12-29T15:05:32+00:00"
+  },
+  {
+   "post": "radardescontos1/312",
+   "nome": "Luminária 3d Nossa Senhora Led Acrílico 3 Cores Abajur",
+   "preco": "29,90",
+   "de": "69,53",
+   "desc": 57,
+   "foto": "https://cdn4.telesco.pe/file/HJnM9tBuo2S7oQzxwWGeiSVG-VQtGmwD_rz0X55KdvLMzthtZ0IXuFdhPcQ9d5zpL581XPQCoC0X29eXEVBc6dlXH5uJYgaZuSwYPDYQZ02eS0ommJGfzbg9IOYsywVeOVPOJOPcFLoRW6lPjJKFgu53vINPwTy8mFh8Dr8S4tZRDHf0zrPr898XQRO07HowtfZho2oHsvDAjaRBlwYgqSI3mda3qhSPazqBV73b-GLzkyWA-BR-_8g-JePwh6qWepfBw5zUr9CkSpy_ueMjThKNOWMagPmZf-OS8rxoGQ-UKA9XXO0PcS1ws9t4EUFPIhqjV1bVlHNCvCL4JOHwXA.jpg",
+   "quando": "2026-12-29T14:05:36+00:00"
+  },
   {
    "post": "radardescontos1/311",
    "nome": "Irrigador Oral Portátil Recarregável",
@@ -18,42 +54,6 @@
    "desc": 0,
    "foto": "https://cdn4.telesco.pe/file/vAbzh3Z5MUPx_dVXZkeKWvjBj_xAJnfxRtHYzle4EMUwrP0l3I5FHWA5_5hSjETbb0Jy-ekq_AFk_HdsgTa4P1ByGshHPOU588Glp-NLbPgADNB1aXQJClgfkOELMX-sxR86R9WE71XP_Se-GjxijzaLbECBPwtFxJMGVXzidbmr4mIbVvjFa57VC1IBMijRS_J7H0W-No9AMwg-322rr_JXnjs002Z3DIZ8vOrofVik9alyw4KVzQL9t_xLllpKHl2mVoRQiKMboa27h2IQ3dFba-LJImyDFjoX5A0aRdsezJqqRbYryiiW14jo9akumNF1p2AC8uKdoWxlXiYd3A.jpg",
    "quando": "2026-12-29T12:05:59+00:00"
-  },
-  {
-   "post": "radardescontos1/309",
-   "nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
-   "preco": "30,99",
-   "de": null,
-   "desc": 0,
-   "foto": "https://cdn4.telesco.pe/file/EqYm7x4p4Bbldzg8n2H8Qn4Gfw1dwuZdBJTyjGpFAI7XqIosTcUrTWXKm0BQJxu7Nh1drcbKnURziA1PObz1oyJ6scOKTub7iKiv97sarS4uOy02icqhyWAFrdhAXW-6afJsHg6E_pxhC03QE_XXkL9AIli06znR7buPR1wK_DJZJKfH4M2w9ahxn9s20QJQ_VQDXJOZxH1jSRcEn6O_lM_6LXN4CutYuZlFpZOKD-HMyjyMisM8HH3dwScXdDGFOJRUPj24WkmEZtlEovUI9CsIyGEDeTsX2nPh0fO8bf8qYhwCqrE1b8pzkk-wBmihADJ7aTlPpU4KhqR8bhpq6w.jpg",
-   "quando": "2026-12-29T01:07:27+00:00"
-  },
-  {
-   "post": "radardescontos1/308",
-   "nome": "Chaleira Elétrica Jarra 1.8L Café Chá Inox 220v",
-   "preco": "45,90",
-   "de": "99,78",
-   "desc": 54,
-   "foto": "https://cdn4.telesco.pe/file/fHo-EryF9SqAVwHLOLN5jizdyvZT5OjV_X6SldmEKi-566wgcBzcxm_MJrWL8YDFVprnhlMEX5TCEPsKlwAlNsfbhZkHE__K3nJakEKDqbYm-tNH0h4E3XfFocnkOMJnQw0skXPMyL_ombDen-utq3hwSv-1EckaxgvLC8xeuv4TkY3fDvssmdyg8UWNBpK2yRDYvySKtysncfwsXkg7LroJXpBe2Dl3uvx8Uiufe3rBKXwGfd2I7gVGcm2rA8dpObBjV0rw3iJLoUISAtuwszpD6tlJNPIoCog2FhujHOGtZQjfGjFonj-5ba7FNqxNQQUhcOS4TOhK5fILnA7Rng.jpg",
-   "quando": "2026-12-29T00:07:42+00:00"
-  },
-  {
-   "post": "radardescontos1/307",
-   "nome": "Extratora e Higienizadora Portatil WAP SpotCleaner W3 1450W",
-   "preco": "597,99",
-   "de": "1.195,98",
-   "desc": 50,
-   "foto": "https://cdn4.telesco.pe/file/nwRmOpc0EswyYuwtGZjXReDQxipGklAklkrwgNSqz12GXIyn4GQVjblmQfK_N1iG7dB1thaeu68HIhAkUV6Bvu_zYzRQ3CddEv-3dgjWnrJ2eNFfBvGMyae92o5emerf8YSAwZ_CQO5KNLBJiwSZN4KgsGBuIPcfrmSM7srFnCqBZFx1N1o-cPtZ1vBvI11SUkoHlasXSzB-TaIo8nDi1CnNG3ci9taU-o8liOPrH7UJ8n_SUMLiscgqsC7oxArZ-1IfKmiYiPfkLYAexJUuA3SAgDSAZ95_qt8-3bKAgWCAcV8YhIgpMMYRsW5eUeW4RO4GgRgRTkFuZb63EgAc8A.jpg",
-   "quando": "2026-12-29T00:07:23+00:00"
-  },
-  {
-   "post": "radardescontos1/306",
-   "nome": "Escova Rotativa Elétrica Secador de cabelo Professinal 2 em 1 110v e",
-   "preco": "83,00",
-   "de": "166,00",
-   "desc": 50,
-   "foto": "https://cdn4.telesco.pe/file/CYcSSbRFR-xCmKF1obwxsR1yVQsVE6alhI4TeklANkoWaa6ovN8L8JTtSm0USYOYd-1FZ_BKJXb-pBKhRw3nDit35ftUmSwtUGaLp-2qXKLIn317-zkAFLNEZXF0k16coDo6yb2Ts10H1XpasP_lwgcg8PlypGInapmiIdlMQyiwJN812Jj3NZmb4OYJ6v2c9Ysa82y_0tJT_rH3t-6aQyDomNaW4iQjg_1KnzjTN2LeYs0gQwaRahxE-gzxZk8kQwCCr5lKZhSgq11dzdWtstIHhaeA6q3KHQ5igxbip8NYFdxP2Cnlwu6SXhrkwg0AnSHg3pkjloEi28UaVKI1rg.jpg",
-   "quando": "2026-12-28T22:53:43+00:00"
   }
  ]
 }

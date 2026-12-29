@@ -1,5 +1,50 @@
 [
   {
+    "id": "314",
+    "postado_em": "2026-12-29T12:05:41-03:00",
+    "loja": "shopee",
+    "produto": "Mouse Sem Fio Recarregável Wireless Optico Led Rgb Ergonômico Para Pc",
+    "preco_de": 49.86,
+    "preco_por": 35.9,
+    "desconto_pct": 28,
+    "nota": 4.8,
+    "vendidos": 429,
+    "categoria": "eletronicos",
+    "foto_url": "https://cdn4.telesco.pe/file/ExmQvalMOWZCmfPCIegoW-0KXfRiiavxw0anN5rFMSesM6G8CxL_CD7kUlEEMQVc8aCxC3QriGt88T_U5RrD4R1BF6aueLWxj0FRH4rhDz3wTF7moHbAIZ7zCVEhDkkYcQvUav3OCPVPvE9eRDCrXqnjkDFOhsl15FSoJbBf0Y3nK3hkjSyVwzjAZhLqlefwiOZE3S-j2bf46dAet7yZrszFy8Zwn4ovO2mO8EyABrdbvgEiEil-gzDW0RdhHvJ9eRL1jkK2gLbiHPPbB_MuGKmbbWUwKtqAc7PHzfhR5dOaoSVbzyaZX-UEaihr9EeBJX70IVWNGLbD6V0NNaTg-g.jpg",
+    "link_afiliado": "https://s.shopee.com.br/2VuRoa5zFw",
+    "telegram_post": "https://t.me/radardescontos1/314"
+  },
+  {
+    "id": "313",
+    "postado_em": "2026-12-29T12:05:32-03:00",
+    "loja": "shopee",
+    "produto": "Pipoqueira Elétrica Ar Quente Máquina Fazer Pipoca Sem Óleo",
+    "preco_de": 149.57,
+    "preco_por": 68.8,
+    "desconto_pct": 54,
+    "nota": 4.8,
+    "vendidos": 555,
+    "categoria": "cozinha",
+    "foto_url": "https://cdn4.telesco.pe/file/emCoAO0JYoMEL-WFtp4g5Kzw-q2LHCHMMDck7DpXfgfMr5CP84lEOnFb9utpHvuCOmQTTcvwBg2kKdk7B7SmEi7uACQ-gIaxD2ARKEOr3CHdAu4cR_nDs1uT8P-jaCTgRoUGOElCNB8Oei_a-oT64LpJQBtB5Vrhe73BddvzcZApala0fr1CrCof4jyFgu5gUUs5uXUCYIqOXSBnDd9KJKCdOX9hh5IksHeIraTo-Exf2V4sjP0bigRBNZuQxPaiEpSnKrnUJgWikZGMD7U5JDEiYtAwiSeqDXrVylGpIJPTI7XBvLHQJ6RHhhdZ8Qg_2vfcaBD3i63gFlSWbWl4Mg.jpg",
+    "link_afiliado": "https://s.shopee.com.br/1D6pygJ2f",
+    "telegram_post": "https://t.me/radardescontos1/313"
+  },
+  {
+    "id": "312",
+    "postado_em": "2026-12-29T11:05:36-03:00",
+    "loja": "shopee",
+    "produto": "Luminária 3d Nossa Senhora Led Acrílico 3 Cores Abajur",
+    "preco_de": 69.53,
+    "preco_por": 29.9,
+    "desconto_pct": 57,
+    "nota": 4.9,
+    "vendidos": 1035,
+    "categoria": "casa",
+    "foto_url": "https://cdn4.telesco.pe/file/HJnM9tBuo2S7oQzxwWGeiSVG-VQtGmwD_rz0X55KdvLMzthtZ0IXuFdhPcQ9d5zpL581XPQCoC0X29eXEVBc6dlXH5uJYgaZuSwYPDYQZ02eS0ommJGfzbg9IOYsywVeOVPOJOPcFLoRW6lPjJKFgu53vINPwTy8mFh8Dr8S4tZRDHf0zrPr898XQRO07HowtfZho2oHsvDAjaRBlwYgqSI3mda3qhSPazqBV73b-GLzkyWA-BR-_8g-JePwh6qWepfBw5zUr9CkSpy_ueMjThKNOWMagPmZf-OS8rxoGQ-UKA9XXO0PcS1ws9t4EUFPIhqjV1bVlHNCvCL4JOHwXA.jpg",
+    "link_afiliado": "https://s.shopee.com.br/3BA8XgIvwb",
+    "telegram_post": "https://t.me/radardescontos1/312"
+  },
+  {
     "id": "311",
     "postado_em": "2026-12-29T10:05:46-03:00",
     "loja": "shopee",
@@ -295,7 +340,7 @@
     "nota": 4.8,
     "vendidos": 406,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/bJCLueURYqaEQnR_oM2NVH7DOoCOVZQUUZwxruXOZ1PLjkUTtBwN__4H4Q8YLzDz0bvq_pPTsIgTcC4aiNHilXaCU5Z1b-N3j7TfX46OaOBlB2Ry5uNvnYywho9WXbyJs1HhIR4fky5Mcs8H5Q9gGk3_7BIZTGGmoxAsSxqpi1rWgq0z0XK75YUlTTnaTwqyCFUM-3vuBpx_tZFI9s1-aZ951VIpZvn_B7Av-DTgOF8FaDSD9-DiJOvyoDqlIHOtyzxzmbBy6inKIxmXbsweQ-SAb_jVHiCDbvEccBeqfKp4BfClFOfrXoLs5VckFiIFiXwbcB9rJxJcLw6Jvyfahw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/RCIPymHATUkLS4QAoB33aWN9XbJMUeJY-UsRjBYEH3BtmI0lAQ9ylZSD4owq7wtuFx83Mw0PsKd2BFSDFxMv0BY6lQZ9FfQQLZxW7dU-xZpdgbE2DmOfXNjQylqQGZGcANTXCH4E0_Ks6cTif2o3Sbnc8YnRkcQtCzdiEx7Spg8lySHS1shM5luQkJQIGVi22nvgDA43rSd9h2eYyU68X0sUzcAofW7OKghiBNTpOt4s-S2UfybrovBHn6s_rk6aWTEZHOsB7ae6DcAwplZlO6tvZW6wxd7nsSDjFNQg5QBQwZvn-U-BHUawNVFdyLYqV0qrtPB0QoUuCCWSuPVx9Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/2VuPI8Q3gV",
     "telegram_post": "https://t.me/radardescontos1/292"
   },
@@ -310,7 +355,7 @@
     "nota": 4.9,
     "vendidos": 818,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/qCXqfVoVBMzo1UJP_S2RM_mGkq6oVRubT5IHAhk2HtBq8BiALox4IaEvhF1VovahYfIa5B_7BhTDByYcwKp_6KwuamvpQOCz_oHiehg9MBMnrcsL-iqA2e6E-tkImnulQJYvVItWXEZ_XyVLIalACu9mnjjZXUps3tIbnUMY156jl-eicncuQPAHQVVO9jckEWe6HruMPDrZ8tF9rngUH-4dIb98qltpqy8LNuI97TgeszY-HFCuhtuzjdAMOjUt2HPslixlhn5B8xlP95vgrAJ_9n1KeB4dVXWYGeHjIfkfsmhgPYsIWC_VT2bT4XkhtIyHDTehf1QWhc9uJ3Svww.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/p0jNPCtuFkHRoP0fsCFbId-5d0e3Jw3FNClPrRXnsi4DMuwjR3qtPHMW84KH3TcO3Uf_vtt5zh3eKmHecD1jpAcJgUu7mcdzltbyAMj0IFbL4veWr5fzR28_NqRP3cCcbC79XSPcZN9BuCaxFEQMQKrNdL43MpkZVZt5sNtlbKZxklbscNkDprB8CYjUB1qyQWui3LvuYq-5xGrXxKyNRWR9e1Cd_s6wL9C7EtAphU289c7-VUFA8YAcvlZAPtS26LVW2ai5oUcGgBtjedh7ePNnxhrn-VKxZBRAwAAVTMiD3PdbYOCZu8T1f6MlX6bZk8boU_nv9WlIYFoqk4Ba2Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/2gDpI5MXKt",
     "telegram_post": "https://t.me/radardescontos1/291"
   },
@@ -325,7 +370,7 @@
     "nota": 4.9,
     "vendidos": 1055,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/mLH6ZEM9hoe6gl0o90sdO6Bbb5dEEHTOelWWH0UKFpQ1iXQEVkA2w1dZEITZGeQZSn1h7dplyImT-sCaIkE6akSCReqWrrFgqs6Nq84zRaXQyIxa2kLhMDUOATJ-ofbw4bOxV8iDh8zk0MfsAmnLwBHhVeXwwOzGwGXPuHp_DLx6a428h5k2_eDRnPdRRFFUuhoNOtW5T5k-ZjQylYWBFEVqgpqtslnw60jFMaSEciba5aeGcDRJF699qsAcSHuDtnD427OvLMA86ZT-Kyi4JhV3UvpwE-0OKtYA2lWRtMvGTUmPpxkhqgVdwc7AV_dFQi8WBzwd6lydNE6Iq_rPYg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/vMukhIneOt0xlCXpx6_gInFPh28JbrEb_mPzHtNKS4nOrEisicFMf9bJI8W4YN_0DmVPF4JCgpkJi9NNb8HLcpuvz3twHeQRsAYzy1_Zu8bh1AY_F9RPKf6TcXzRtTSIEXv2Eh2kGryWGlGELnOWCoJ1gsJgwVq0--QDeqSS3U4a74jHRMIqOPXB3rV5lNdjr9zMIZGodAoKKx14BRsqEYllIeC-aE7D2mkNFo2SuD0diwGJxsH9ZerI4RnIZtHwC1TgevCLlRvz5hIHMaom0QmYCcpQnTUjBoU_gLyuf_nj_PGt7ANLvGfrjeTJUKvffPy3Md1qUfGJ5sHZFsPyKw.jpg",
     "link_afiliado": "https://s.shopee.com.br/3LTW5IG0F6",
     "telegram_post": "https://t.me/radardescontos1/290"
   },
@@ -340,7 +385,7 @@
     "nota": 4.9,
     "vendidos": 7135,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/RlqUlmvERO_gEox0qYaYjPkzgH8IbWrsKXABd3y61Rh8wdF7SFNkNoVy7gXs0hAY4m3C9Jbh44XSiHdKpFYGQ_nxQHV7aB1rgb27hTtyOldKYqzrYO_lMTTUOSOrS1_aut7uNNEdRPjFFJmLbDc4wteK1GSaffOxLeRhvlYf01EE6GZjPBdpIGr6pLHTQH4CS5k_bd1VPfshSgWdalmUWWjikeBhK8aZgh6x68Rq7MIhRnG9Pq9LWqzaDjqS3ln4Y2gcNY1-TJwQIGPBaWRf9FH-cKZbu_LzRboIe_Yo9GYbwkKNKBjMyIBuhF1f6R_Uc5gpHFKD1Z6pIAvY2bhz7Q.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/XKhG9YIE2sRqVNSrg_gRCY7SctGL_bNMqtExFPuJnIecjeYjpbYoPYjOfDgFyThYF6sVtbcmIALXXdslA-gOBqpvU1AF0TAqT21nJTd3aP_vtTuVf1PoAJ41Jtq4LdF0yLk8WFfNAqxDRvW3NUnx-YS_5aJ_MtuQvf8UDabwWX8HtXv4msXWJDw_2gW77aQlnKmdRfxfgi_HU_gYfcHtO3kybPOfr_y8LkJNgMPRcrlwnR_x6GtQS0hbb8NbzkhTJ4JZZjzeJDHBY2UtpfL42Nu0Hf4ARPsLTIrcOgM1s6mAIwztGVhaouH0rhkNIjNemtukk3qNJqNV_nHHyG3Lpw.jpg",
     "link_afiliado": "https://s.shopee.com.br/1W1rpnpfQ4",
     "telegram_post": "https://t.me/radardescontos1/289"
   },
@@ -355,7 +400,7 @@
     "nota": 4.9,
     "vendidos": 328,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/B-OJ0mJEPFhUkS8MzOH-nh5bFU-cRkGlUeMIXp1D6cDlQDG_-Zw6CDnI1tiLmzPYG-QFUOdcxDf4WfGZVQlwdEkmbut4xy3kQWosPU3lgex8PLt950qy2ynsfUSxz7zpz8IfJM6EPMYt7XoQQ3uouDBfx_Qn-w0K7UHbvkwCKnuMUakO2D7PyYmkELfPhYld5lQ2H9ME-p4FDCBQMOnl2-P0yLrToB-5T5T6i1hr8-pZfW5XqPyQpW62pgSmHnz4iFvnhoc_r-_exqDcgqWjtH4iNBPCPvxUh6H5QmnAYQcJ1ObyEgj6m7mwjpg4C6clqgXEz5K3owR6lz50IwiXmw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/AHsSPENTFCL_2jQG9NFOb1_QDZLW8sKPbtGm0KGsHFJhGtahfEo2mdDJ0UlDrcqy3KzvB3Cuvnj8BCLoi0uYItmMkYR07W-0nNa6mH9xr0Rr2WJOAlbuz2SOwexOOqO1NriktJ-F6xNAJD_PQPkFkHqrNH5vs7IoBXEojiKqOnS6qisXHlwOwEu3D0lX0nhF0LwL9L-e5gKiMLYhSfJhZGuglmbQpXzNvgC-H2lTgNooyuJPJRnoLjEDY67F_gKvZvoKT32M0Sdc4ahuz63o8hme4xmchyTaKeFB4bTcIyyzsJTaKPnIbqtkSQ3oJkfD4c9m6hAB4i1XPl_jNLAxPg.jpg",
     "link_afiliado": "https://s.shopee.com.br/BWUBEeoqG",
     "telegram_post": "https://t.me/radardescontos1/288"
   },
@@ -370,7 +415,7 @@
     "nota": 4.9,
     "vendidos": 813,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/QTGfcJQcNelx9qphbtYCrYze5hsKLp3QmONzkuA3qVgoDuTlBDeuHIiiQb360cs002ymrPnNatl53yoJGc-HsH-psR6dBiuZyvZJ0Q4ABgjaqeaA5vs6GfeMbXWsxNbnIfpqcGwLbFF_CLDiuuY7KrFXPT8azsMSk9A5q2TkNgRA7jCMhIKse-F42mkyxzygBmnHu77EbK_lBwtVYbsDwa1cajWRePAxgyAAJbO7Rj34dr_6jP0fVsznjzHF5tEyy37cv5x8CQTtXKEZuvfdC2QyIbmyxzIlFv4L2HGk0VgFzHN36w-KfRmRH1MQ0vOHecw0jktDAKBgcGWv-nXmBg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/nSJqIVLE9_IFVzcQvVJEFDqt7oh2yGV4V3QBKW6AgDBGnr6NFv8b1rAKg9W4NzASlH-DYrNAugczGjmXeQqwJ50y1NKrKlhwbbNo9QpkN3VBzmkE4VobNkHczSXPiIAIYP8w5x9y5rcznPZfI7htiMJay4Uur9xae0ptNQhTyrxwU_2T6lE97oA6vXI08rzTkRxEf3TvVaMAIp8ZwgvAw3biHNHdfUNUlLU5VgO5SWf4rBO01HZZBIW012kJWtM1TJdbBnCJMTBb1gjCmFXf36xF9aA5HF9sa6cqopt7NwuvMFCzWaG9g9zCYHCDDaQ9OxOwjoDjGsw5tIgkjbf_zA.jpg",
     "link_afiliado": "https://s.shopee.com.br/20y8IU4vLL",
     "telegram_post": "https://t.me/radardescontos1/287"
   },
@@ -385,7 +430,7 @@
     "nota": 4.9,
     "vendidos": 4771,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/FnfJVG4jPRy5D0odeBU6lUWN3Irct2LmbtyAS8CbbHEBb0TFUY26W5DX_0AwIqXNLcxBGIk77jeh-sqDwkn_TRVgbQpq_ECqXPcDH7MVoDVhYIn50qOQES1fjeN9nXBhOKZmrpDgITWIVbFYEb1LPrqdqDYWB43z1CxfZambtB1KxFtglg8GJMn5CDi7vKzFordLHnSwWWzJiPGAu3Gf4902zKEbqvdt2D1RY7GExeVYXS5zhYNypeElvGqZJc2804POHHgrR4kmvH2k0wJoT9ae5cz9XbhmSjPiXdu0eVOkmBZEn29grSbd963W3cGPZ2iOlPJSxAZ0wJ7dV0g0Rg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/toflVsRnbYNC8iWw31U4bmjsAGAuIRlwddXTGazjVyf7F9IaPtqR5Z1MLDd5zgvmvAdI5IgY2WXxuWlL2WBiLh2LbZxwtnnPWtEpE6KWz-dagnm-Ghhi_e_CRrVon8CVnW7rXVpWpQQl79BQmTeZCs-iW-DnN2LPTGTNLfz4RLEcvhiNCILzZqo8dA3hyptVnHaY3qZUqy_c47TM2GkuVAOy8F8-qvM3K9ULqvLXToOuVXn9XsxfaLYw3D_kGjrgPXwQ6e5lLAVGJIGbX12R_4i4bJHSZNMoA0XuwB4jkeTN2jFiYqd5618mtji1jmNxGB1c6eoTrEq384UwA4NAZQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/3qPmQfKJjO",
     "telegram_post": "https://t.me/radardescontos1/286"
   },
@@ -400,7 +445,7 @@
     "nota": 4.9,
     "vendidos": 588,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/aV-vb4GjifCqmhbtXWvBnNfWKl7Qf4LqftC0DIXQ7gOkBQwyYKgh6UQR_ebx41-5-xpoH2a1dkFABYSZ2KYnc1MsWh95crJ3QMjEe5g2GIBtkwnE3o2DA0J_Boc9VNFkrbdgrf7kRZxb-l8MQm2gGulBNBwHWURew01PlNxgMW6Y7pOk6K4J5cTmkUx7nYiXevmUzcJJ_2fkJYMm21BUAIZ3yRvtpm0C1VBFTPiBxlkguo3Nt-WfNIIjGYCz5P1Pia-9OCNkT1e5dtxQBDx3eDLnid0Q0ucgMo2tYaWyH0MNBZzQoeUzen1okWF7suRRsXswX04C9u3qH14RN5nHOA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/TP9e7iQ5TuVUXh0XWE852u7QC9jHowd1LZOZ5jOi4ayT8zETONHOQKzQV4wYogjURp1PntZYC0gPcpVPdgSMcRYHKxu0F-8tBqeiKdBTAlOaCummgZdl4I82fTHfd9E6qagElFuULVLXdjsmDUTP0zsrWgbx6fuNqC1QXF858sI2-TDP1iC5NdxPilf6KQBzHPrMTUViaPOUXDe4cyTUB3VB1y7YeX1z5M8jKryYkzvfuowYx05nlyxEcqti_sdib89lyI41-HzFIZ4x1XgmOSXAFWwRHQ81E67m07zOmAzzCqUE6jVQ42WhkOZpq_TfPIjPmiAx9WBWZzBMBT5yFQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/AAJpvM4c8Z",
     "telegram_post": "https://t.me/radardescontos1/285"
   },
@@ -415,7 +460,7 @@
     "nota": 4.8,
     "vendidos": 817,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/Rqa_rQjFfbsX4zYBWDgoSeP7AMaHjZ7dP2e1qike7gdrWmZ0-0sCoOxnO4K2dmtWm8zYjSvD2eKd79DnIYBr7eFiM3WHT9D0ph-6OGmruEG1TlGlF2CZBYesEJhgtVDpGrxNkNKkCclGhpf13JGtvxAhPXr2Pxbf6RXykqvPw2fs-tRdDVSoQaATuWk8_J5Xy5m_54ZU-9iUTd0-9XKJecS_ru-PeKT5XkbPTFgK3iAKHr8QOi_poH6IDqg1TtNGhQ-esbwq5AsFDVOFUbbG7m4aobpfTCQDfmBlHiuvetWuv86CAt2pS5Fs-G9rx-MWoao49LhOnOdEwxcRADAOkg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/APBepbeOYnPJRB6BbdxgVyuLI-YnSeuYwmHLa1Gi0ILxHp1wVQbDl-9yfwWLh12az8soSBneZPsErRgEm76DyU9Nvva27c1_VPbQZ5L1oJ3kHSqKvl6A_zk9R3WXm00X2EMRheJsdHvXkJt_xtArIkN2OoKlJhrKldyVabt0EHniju0Yg6XpyYMxsoUVEhDJ7Q-KxbXpYzcXuo6wczvt10pktfU2xL0U9dHrDZrPkJeRllW9qDi6_CfXR0D2Fy44ZHGBUQ0qFyIf-ukKw_D-5hUn7IAW8GZxHJzKGDEMooXOXsNgOFgq363droBEomcxHDtgCzbSx_RleJzTW2BNWA.jpg",
     "link_afiliado": "https://s.shopee.com.br/8VBbmrRDLs",
     "telegram_post": "https://t.me/radardescontos1/284"
   },
@@ -430,7 +475,7 @@
     "nota": 4.9,
     "vendidos": 1812,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/vH-KtQru2jPxbaSHsUWF658KSoGs6C6DDEpWle-TrEAjBFJgRTF94IQfCh0bHozpH8pYsaq3DXIDFrDSBvYn0uBheeHk2q5T-qhLaTC07RZq4ROto-NkjynMx4MlZeSxYwZBOcgNhPXxiuCbIq4FY6rT9tm2x2sKD1Mxg7bbUnppkrvj0N1DbexormKTRdpfQwbuEhLYgCOLagwuneDOkJsCMRiDbMv5TNLb1Tuf5JJY_9vOmyiRN-WRoEYRnbCOk0l29hJl0V3VYZkszH_hyd7D3nUB13odwPwiQr5Zt7lKK-zHdu_PdLZ-bEBNS1-WsGOKfCFkOJPn8_r6yM7kgA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/p3HXqLWhjIxC7tTOgQGkFIipizfRWrBwjpRum1ncdp_20Rl9DySLuR7Ina2ydh74Q-psXA754JQkEZOf2SMAg3tlTxZ6D7ZiIoIPbXRlWORy2EgA2VWw_R5vd4IC8AYJJge5lfoQG0rIpnD_ZWyPqIAH7sVXP05uuBj5eoTy7IWIIwnfE9flSlfwITHxf0S9NC5wHMG_Dh3vxXvarv6UZde4ntIUef7J_qGAdM7BSPd4qhoomY_dIWXzZKyl8SuYKvcIhaZaluJT2P-zav96wwl7Ehb0LwC92rfoDxURYB8ETGpIqdOiFCcVvRobZlt9PZ42gb38iSRHQqDWofUnMA.jpg",
     "link_afiliado": "https://s.shopee.com.br/6q3NnmpUfY",
     "telegram_post": "https://t.me/radardescontos1/283"
   },
@@ -445,7 +490,7 @@
     "nota": 4.8,
     "vendidos": 564,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/TUJe3SdPIytDLTLEgDrmqFM9pHIGul8Eh-hltgayDiD-Ez44_8wS_eTh369Ny0sfgDrP-qaUVCXLam_0n2RdhMuH3H9QKcdos2-sOP9mXlZI8qEOhbqIfZDZirrnET5A5h8P05torggRv7Xz3dcj9jX979evqKwXqhUKjiMRdmfXmPK2Omjh2orK2_YoddufQHkBrN2ASED7VwSYwxCmtHmX6ne9B02GsWseYLNsUVBQ3pahpZW9KhZP_5gpuQiShD5_la19a0OsBEu5qMGwvNJG1GMTJisXoKtTXi8_z0kRBFlfNZaeiwUgB98pt7G7al6fH3USVc_5ebVOzm0DoA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/dc1j8fRYwcxx_JZkkNypb-7gVxL690rR2BaKXGzZyVrLB00MZXEvtGkdHr64JgE5UTsSN-mPK_L56kpS_jdMlZx6XNVAbZRTznwc7qfX8i4NWBwgs-N3xH-W6i4DLLvzDIVQJq5xYAINUgwuPhI3yj5D8c41tZ-bG2JKCpQsAkU5UChG-JR4Bg0M7J8_ntoIZW-GRvHJEiSo68kJCgR8IwGEAQIyRvbSCCOrYlhaC0h5gRoI9qiOeu6yHhVoh-JrWltE55-XevWKu1RzC12bVPe3CfcGI1_IOdWKXLImRsql6RJ-csodoDNyHNRBcBZTaWVY9W3ccuD3ptz8muo_5Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/2BHYB6ML9H",
     "telegram_post": "https://t.me/radardescontos1/282"
   },
@@ -460,7 +505,7 @@
     "nota": 4.9,
     "vendidos": 1360,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/v5IsN2E5_J18kBHEAEVbi7bLGjNJlAF4ejujmHi3W5yn1a54glF_bu_NYRFL9PBx72fOy1IwoGcPXvteH7gnXSKLd41wbtz5hpmsjx4rz8KuEOvncFcOnQO997bqpzGe0sKNXIh-7kfivJmKqwJmjSoWuOc6VCOjM4RcTwWsgOK02NgOW-kt8jw6cKu4mVWagB0zKHxvofcVf-ziRy_4BCoUec7dUWVBSEZ4iXucZ7AS0VaZK-kqbYb1vO1Lf3S8hZa_oTWgExf7BcltDQzzi8bn1UthSc2Sk8YVrvW9zAErYowaNfoYBPup_CysKJt6pumcu0uJ9DclYwZoZwGarg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/gOUlM_U44oamAKXnyq_xkaIctmQLhJ4alNPl5DBdhnrF7DXZRNRxvzJ7Dc7QfJfm2F271UP_OZEU4F_kQpWiwhf_yZEyM_FLYl1Flewal40-KcSt7xx1dClYJbs4vckqBzUtvfImsRAi4_bvflja2lAXMu4FthOv_uoDv9BX5rbsbxGtDx2FGE3S1TQNLY8Rh2m2-fxTYMpLgPyCV52-C_rt31eZezlCCtoWsoE3ejNEjR--YXZMYR1qzOyYFCCrPXbC32gAJDl-OgDETcF97AVF2uwaj-NKFZmRHmdYyyA0ioN4h3cTjSLw8zjIv4ITcIyu0ago6J81_Rv1EdjK3g.jpg",
     "link_afiliado": "https://s.shopee.com.br/6L774dQIEk",
     "telegram_post": "https://t.me/radardescontos1/281"
   },
@@ -475,7 +520,7 @@
     "nota": 4.7,
     "vendidos": 1581,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/lo2T34GgUHwJ4ImfYP6p-sbm6vvi_8vPCmaeYJhOBj-1yrPpLIr58ZtrL6L5fuTC0zbQOz34UWHUj-Qh1ToDI8DArpWLemAfBV5NAosUs13PmMJJTbusv7ZdMOPqArXHCoyfrVM_GTdff6ebmuw7Vp4WTWtUlWVvufca1pOAoox55pv07c_bn_N0FPN9Twh99a-jqrJTNcT_mJka2SUuSt1OG8HdpwLFW381DiUAoEZ0nO5NfHMekz1bTtJ0rXAtwNCMQl2oXzGpWOcbh5-QfmahXRve9mozoB6qmInDmdeBSbFDFTohiXGftS7EwuIuDF4D1iuZ9n2wyO4VJ8CnSA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/sDaJloyIk142AW4z5fPXFPtQoNYYGJ5wNw5_6WEm9b2GtirvrWxydUG7eQ2dxaiXW0iO8jPRuWZNeBYk0OoZgZ6F4JVOsEBMXFNPWntT4oseNM4Qx-bQ0ZFXN-lfCsruRV9Xp1I3L7DFUYx31dBVgRV6PnoMoiUfYZk5a-BiEwca_JSe4NXWwuU5ChQtEES-TlVPegugZG13cGdhkVImi6B8x4gsrr55PbtXzVfnwyHjSCtwJMsJiWWwWMai_iWV0U2YjWjE6Nyvchqq9TEIea1QujueCNDxhJSSvDvvMk6by6nAsO1T6ail2gKXK78XAvzgwuomEJaZGPyJ46P7QA.jpg",
     "link_afiliado": "https://s.shopee.com.br/4qIJDlgcHC",
     "telegram_post": "https://t.me/radardescontos1/280"
   },
@@ -490,7 +535,7 @@
     "nota": 4.8,
     "vendidos": 6647,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/VDLEDh-hOaphSyj-G3uw_04EtWu4Kmn97WeBesoU64lHFHt2I4rM5G4n2MBGBvvQWEpOdx1GruNZz0uGyBMLQYvjK1dF9BXSjVbbJyZj4CffAWMkzw7TeCXn3NZdUw1Hm-sHPEWCSIEkVTMawa0YP2Xk69-Hn3qK2-BoMS1XocYnsiIF0OKgjkIa3Eftqyjt1xKA2-mgSGcMNoMDGdTi5UTo4hvDsrq1OApxMWoTV-4q_00resDjE1eGdep5pB3AyxMgjJOxlGHya7vu0A5oErqiTZ5hIwKzpFJNJye52pTVPRAMICk97w22XT5-imIAXYM2s41BoS0zXO5grI8Kig.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/a9dwlcDtswOvEWpaslxmJVNZ17Iuc3dCA44jhwYzj9mtxoOywET4gjG0Kc0Y5rQ5MxgOJvIIT9c2OFHXLUXClga1oNlDEV32b9VfLSuzSSI2_Y78tvWyvaHeMD3B70mVDJNq-LpDx-hMQ8H5hhPBY1qPi6wLxee9bXmulw0PhKisP6gYmFPTMbXBdNUkLkOt-rHNs7B7iQkGWfrvPC4aHHfHvFZPWT1NOcsj3hTESx9k4Z5y4mrXJA1WiR7QEjWLzHaKLi_JH69iUW4icyiBHtG2sXijXG2BvXqe-u2FImGyhNhiYzFWndfuTB5dOtYvg0VVKZatDWJAdGutgLox9Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/9V47Ilv4wD",
     "telegram_post": "https://t.me/radardescontos1/279"
   },
@@ -505,7 +550,7 @@
     "nota": 4.9,
     "vendidos": 1709,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/NFI3qY17Pj7KoukRJvSCY3UV-29qt0xk-GbknnlHpUsJHNOIPPKvwV9_I9KktAIqActZ2p6BWhZ9GefWg8GKOY8L8-K_NGYkhoW-cMpO4sx_rq4gr5v014fw4kJV60NrsfWqomscG-iN9kMFE9SQDkyPLrgb_a9qMF8im_XcUBzrOTkc98yroTZN23jYrKWORd1u-PZKi_EM7Lay7TdsydcApHHQ-307TfsjlZkpcphE1SL2sD16jY4RMUHelYo2j4yMZbibdbm04fs7uqnvpp2RdT7d22vDRAGaoOAD33uo0NuMNIsYoJNXqQCe4l3d2f4LHu8kbwLvkiwjcxZZVg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/L_Yiqo8raVXWKk89MfUHDte7mGi7W63bJf-eg_Anh2ELhVVSpKO6Ex-VyIGbQo2U0mACgZiepMJf3cfjxc9ZQY0NAjLp0xkIa2xxjcCs7F-Dx4jmCdGzWMLtsTIzcwlU4lGFQPIFaUdNRbPuRbGw3n8px47_5ZE3EGgmVWTQvX0J7eXWtfv-j5fhzj6P7g5mnweERkykL5wxVvydRfqvL4ijhrUCeHLs_AkZ60TIo1Yp2Yq9j01Vds7BW_ZyFl7t5hIhvQYmo0rv6WL7h0Y_BnxMuI_djR5_IVgegvfQ6V-c4gUGUGmxk5HFl3rj4R8-8Os0V9oDbdQqVjLMjuHoQg.jpg",
     "link_afiliado": "https://s.shopee.com.br/7pvtFapy4a",
     "telegram_post": "https://t.me/radardescontos1/278"
   },
@@ -520,7 +565,7 @@
     "nota": 4.8,
     "vendidos": 2983,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/O_AHWA-uZrRCcl98lktdnVaYkVrmj0icDztUm6TAIToKdCU6RjThN7u3cNLO8TEn1CiYa0YAOb7mwRboavXvmCq31PO4lAmHZ9Nk6_zHPPkm0eh_IHAkDkyEoCg6ExrhyFsDS_52I7nR-ErIoDOvcZtKtTE3r8ZFbcdSnTrdM-4YlDasSdIl63J6PPCNcZd54NzuwxF_lCSW2e7TOcsvGrnsXGTcUaBExOFclxc8Uc-Jal7IplBnv1VJNPUSOX2uGi1U6mhyyTdLrz9_8D0Cu-XGrszwMgru49p3udMYNv-k85zH9CQY-QEsMh5HFvYboF-qwsNfloRLPVcK1WPXWw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/etZF9QcDacKHM3tCKYUcZ3fvRAzV4hjVe-ntTghOX8kx2IhsUPp2jOhCn-OPkEHrmV4k6F2wl5YL7YjW-RTLOF59vpPatX7dj7PSUVfTfAkIssisOeIqjQqYsEUTi8AAlL0Xpa0p_zIZ-gaVaHsbcnB47ZyGBa-JvdqLp3h2GQ5MDC8RIOHDTvrDGAkH4wR_ATrbwg8rWNUYQZuc9c9D35lZMyzsRLHmOVK6UetwAQcAxYsLj9pJJIbimsqLP578N7VwgboLzGfuRNLLHV6SEYDjV1XGZyU8NyttajnizMBQANRagmDkyzfaqwmh59wLRgk4j-RpspgxoqL0q9sU7w.jpg",
     "link_afiliado": "https://s.shopee.com.br/3BA3ctVXLo",
     "telegram_post": "https://t.me/radardescontos1/277"
   },
@@ -535,7 +580,7 @@
     "nota": 4.8,
     "vendidos": 416,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/KHl7BnS6caVod9RyywrY3LqGGxOKWIiBhQ0MLGGBQNHKGPIi7aiypxTMmJaUzdRV36sI4OCmCROVTFz7jtj65azNou5p2mXLK59JvO6rswORUQOhxl7oMX8jqIsyQG_WBvt-GLDtPw_CqwZ5cui4iSGlTI-wD53biOAL923ItCCVuygcVH8BWm4xTLRXhE20z7zanVsrKctpDsktaMpbmh0iCZbYd_M9vDspa9vSQtc_OmUmEii70TVTsp_HdK9QTJFNBPxGSsoDmX5BadCQh1SNaM2VAsYm4_-FLnF4Da4Yy9tMZnNKjjNhCTkmNmRB1AJptFK0FcLzjoluhHpEXw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/m_Aa3gcvaYr63IFBq2zUl9gVNuCsO8GoRnhw9T37uSA1QCkPSatzIWuAj2ApQzLOZuJgauR3vNdsSZsNEi9mfdRd2mt5I3_4oo6zO86IaciF-qfve18ri1mYamDiZbtYzIW-5CwGJQwdcN465L07ixZGM9OOEvWSML2cO_qlbcUyayaRKfbHXWzKc0ypm-uRffg2sgrJXv0edxSu3iN-oBG3oSTkFT42nPIawLsFm-TjUANsIeygSsWomHUZ__trnA3Bi5mg_aR5YCETIhoDuUxU7Q6ibtIKpMJcn912YkLwfNMfG3LIELQ8z2g17_vscAE_mKgSrNFct4_iA0hVkQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/9Kkgu6fULb",
     "telegram_post": "https://t.me/radardescontos1/276"
   },
@@ -550,7 +595,7 @@
     "nota": 4.9,
     "vendidos": 1023,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/M_5nVqF4lrkhEuy2BBRClMka_R08v2wYqj-4GRr6faVD7XB5J-8wc0FP1F86D_yDeXljzuM_zMgar7yufTQgujlyg7SDXGfK9qBSn8YDmJ4pXwb55dkLKmKo5GFwjuFlZLFXKIExsRhC1QH0GjoJqIOI4yE8HLYJqOhmg1-BRymnqswtyhaj7ARkaIzx9mIqJn_L1bqVPleNzQhdCJBAmOPF0RLsQhsgvMaXhbJ8QqEm5JzvsVJFLZR2yf7-hOINRUH_zW5MZPy8jlc7w5551ty1uYaOm8uGh-wWEceCf3kIJ01VvE3YJkFUOj8nVU--V2D9niFLw4vs-opLUArvtA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/m9Fg48UNUHTzkSwJSSas2ijyMXEFvthjDcmn7JUpLfP_yQCmtmtPXi-yBciBYQOfUuqeciMJ07zFjx9tFfrUSEoC4RJZ0fCsREq8AOxZzzFIE0AVI1Q6tWq0qSxM3bcpt_ElGmdVBsn21OdsgL4cj7KIZpfY0QOgCvXXc3sAQch7bgnVo3T0FN00n1Z4iZQWrhopp8pkGavwEC5G3tM2wPBFEYkD7JkdCo1VMN8_lLSt1pXyRi7j8fHI_HhECpLj2CbCR5rkJJpou_aAKvcax_JWtg88BQP-aDe1jIg_LjqQTNPCO-tgoSF5qgkDji7dddqf43t-u1YcpmLK0yyBNg.jpg",
     "link_afiliado": "https://s.shopee.com.br/2qXCX3Fw8H",
     "telegram_post": "https://t.me/radardescontos1/275"
   },
@@ -565,7 +610,7 @@
     "nota": 4.9,
     "vendidos": 1816,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/EL0ifs72mHi9REDpNd4s1SUqlxWgb15qSFz_Tt4iQgqZ8N_dN_XQlxvzLV8FHg7NIJUzxs_k3EN-v-udLF_X0-SjvySjDuqGPOHJpdJPoieqcA7pVzx5mErIm-72INqLBYdDDR3kyQTfegRBTpJn85tIjVb5TSttlNrJPr5UwZ8dnZLEvp5Jlvi1hJTADtzty5y0CREGT1HpVlRbtuaZR90vO5j9FOrmgIUQ3D2ptQ4hawgSPLLAfGj3bldGQlZ8sgCHhoOU9_7C_2TaWDHCsoajYb2VsdyuGC0h3JY-qvC-Qbnp7lp2kCNbRg5Kk7qV_jGQ8e3yzd3xVFIliZ67Kg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/eykTaHfTq_rx-pC6esaWuGsOMswFDn8BVW8-PYRiCwJiTjOPbGCb2bKxmI_48-Xdp64d5LD9H8e20jTmnBO_QrioHl4hQKxnxbvm7_CD8TlXqmtJx_Zk8jBVRW_9wq8hYM6t5M5sGE0xmmV0bwXfpDm40U-7JCzXFdCzBElyf-ryOZrint-gBAiksvuZaAp0FMHrpPx4DH1dgiVqewKbllJ4px4W3j0uL1ZoGfTYdEUQTUCmglu9TEwGqct2XjJaizUWJkWL1VQBr2Ym1H4tMh01sq9A-O9_ygT5Jqc3pcULeSoihqh5JPfFUxwGABNFCCJcuvh8hhm22KAOJZqpxQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/3qPjemdrNL",
     "telegram_post": "https://t.me/radardescontos1/274"
   },
@@ -580,7 +625,7 @@
     "nota": 4.9,
     "vendidos": 1794,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/otQiOkQy_okJ41PpjII5eRGhR5HNB28DhXFdSFzh5PK2IqMyXrULjxG4Am7AX60inz37IkEoKdtZ2TpnvIcR27-z_skghwChd97hmYtaw2C_VoHUC3pmaxx3dTgub1YJT4qI_zMMINIBsxpFNV7BubL4Z9j_N0W_voHnRgSM3H-_D_gTbKtXczx1BFddsqn2MaU4CvtYyV-q0SfbU6hv1ibBcyv1WiGoYoI7lav84JxBXGQ2-aSmus4AbD8Y15kj2e7rIllgxEk2ApKlWG6Re9Cgnk8UAPlBvLo76zDr43srnDBzM4BkC9N84jXJPbXvQEKICUeRvqRlM0uyZxJdmQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/D5j-mfM9CP3hf4Fe5Id_7ZUr4RgFonrnTNO4yqFPes6kTLd4lWMq8GGKXUEr4Bo-IBaketFsFySkWhzWPog2xMstOCYRYYKENPbi-ol2p_AZd3iBlHEj-k8Zsogrb7Km5GxMqsAd00L_zotnkDEI-T6vxdBh7aTqY_unCDzaQqYBTHkSwGqdoHV2mlvzYuJzCLDOUg7O-bDhxcB01PSY6Nd9Y7C0mEx4QRDrcM8xweLF8ZrijKq0v33GV_gJNzcxBBuwi8qcZK4g-zZ4-GiMY32Psk-jQRyzeEXJ1CJt336ka5uLVX7mJgknLJujaJkeMNMSQKWWpPQdj4tMVzqVAw.jpg",
     "link_afiliado": "https://s.shopee.com.br/1LiOgBA7if",
     "telegram_post": "https://t.me/radardescontos1/273"
   },
@@ -595,7 +640,7 @@
     "nota": 4.9,
     "vendidos": 578,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/OOZdZm-RwxtcCKbTe4s9YFD72wsMJOWJPl5LMlAzKVmw16vTyfPIytaIHL6FJO84QC-WrFqVM1ykd0X-aTAq52CPwXyvreFwqSQbq5WSRREffqKpl-3YSj7Q5MXv7Ockxf-2JLeOijIRrDJ8ZVjvfS5fiOZ8JRKlKJsKOyyWeTelOsdwVkgJBfn7NdRlMjwyQ216WAuFFPJQPr57tniCZQjv6dWqi1O7Az2Xa3n9z0pNoEU1eaMMiIb-0SEb1oDnhMx4hzZsTs_X9YaA89A4ERlUpMfBtDk9A8TqR58ifCshQWMXRCy6wb2rHQWQlvdmR9Dz4JpFU2VFQcB9f8V7ZQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ebD8XDikkzGtpBw7lfhD-jHe9uw98spTgpN7pOanljSNZ1Q8g7bwLlUKlerfJIzfG3D52fBKdI7L8-Hx-_V1dUJmlPfDhXeiUNphxF6SUztAAOEbQZUIhKqTW1WXbwHIDeGD3GjhXSPqUfKdbW-ggSna9a0ssZBuM3khvYcfhaUXdyjIW_jui0uDuG-cebRB7l9D2h06AiG4J4IaqFBH-lX28qeZxBB2qaZd-zly7jUYl1bpG74oprfnoHHaXz3IahUC2SeBMDe6Z9-PnRCbeMGprWBitrqgnNeZK12zKqs6q6OmZ1bMMnBP_axnXm5KzKf8dgOgAXNI-qr8WeLAuw.jpg",
     "link_afiliado": "https://s.shopee.com.br/6fjuxsZhRd",
     "telegram_post": "https://t.me/radardescontos1/272"
   },
@@ -610,7 +655,7 @@
     "nota": 5,
     "vendidos": 828,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/OERZKI2YpSNkLADEbsAPfGfmGVTYq2iEsQ0YA1XBk3TofWi0LXh0LsXvsZPtABA10jsOyc8VWRogj6F9Grg4MmHzk-GlVPh0L4SCUhDW2Bz1w_N6Tw3dwn4oiB9ISfEWfosV1rZvAhz705AnTjvU-RQLGEjYi-7AN2Upy-uVC-6GRqAduyi9MJpIjrLqkB_6y2aWDZrlDdbVp6e4D9qKeIPRjSBglrOvRd79Ygt26I5KObvXUJC18dAI5AdKtkbZyThJtSKsHj72oA7ssVPnkp9Jq9Hqc_PBcuaiWPv4eQOhch4jDVoaRJerJX5lo62oCs1NLhM5HX9854UETX9hGw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/pTRCGZ8u6nh5sfBG4RcGu5AGF5WYk8-b6QTJpAHL5O9An7L6jeSVl-d-JAGkfsaLHrJnVJ0_nsCajxT_khXYr-h4VMpnqvP_ZpYDN0IkIpIQ4rnN9PpWrlkIgyfQSGJkVrD-8wQbLWIMdOO48DpqLhjzZo2FFO33fp6LXd_RNGLWSTG7cRN5u5kWlBbqZ-16F-n16N5SP9dlEAJhVfm1ULi5Lr5lilbTuN9cRM0UznYkTWzdvuyMF4w_payap5xuGn_Mn4BZPp1eaIuM_outARKFQLsCJ_Be-2GiMhOeyvtYS1_d_6BIWnwyFZ2oJ6Qe94U0yIaUihz14PqFoGeruQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/qm819DUqn",
     "telegram_post": "https://t.me/radardescontos1/271"
   },
@@ -625,7 +670,7 @@
     "nota": 4.9,
     "vendidos": 895,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/bE5lZufFylSpInrhunmKF7r5uvc96AosUBoH9I6U85lWaz2G_vuQ-n5_IXZJcsD9nGHmRu7zpqnUpqXIdCushiXmUK_z9S9TStW-jQfbgX0yF0eh0DaXOwZE3LzfVKCRFbTa40HGA5R5cvlfbJRYB9dnY3uybjR7rsmYqPZ4tqHNEM1zVcQLvZ6auEnsEN8jBvCEHWAejn_fe5tGT5CEqx0Z60jUkbbZldblc0Y4fDz9fHNkuOkkg22YZUQiW5VVaFi9q7sgqM9fVH-IdGxPK7P1eohS_UxExwX6anr4MV30bJKvgLlOWdF9Ep8H_f-xX0Vp7wu6rEon_nYlQxyy2w.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/SlvVSHpq4ODaFc_h_yb9C6wYKLZPGNgsTihEpIx3I6MsVpPD9gBik65cnpIadvWCi2LwQB01m7sM4a0R01dJme6QSLFYx-D0cqIJD5a9W2DhjevyBPqCfT8WqfaTlyF5teMV0_vqXWT_M9wqBeWAwlwEfavdb27aJBnlgx6e0zhX5dUiXMPRBShQGjHLNp6mYkokmTT-tUUT_rks0WhO9SeJy5jZZ0rfU6E4qv7n6n4H1oYU3WzXRn4SCUVHeVW_BhkKhaCi9kHG_i5ejZl0s7fVXH5s_s4La_jf1kTSGS1k87qjUcxoiFA1N2vhiPyE8pCWJaTHpoZaVAGEQPyzFg.jpg",
     "link_afiliado": "https://s.shopee.com.br/7AgAxh88UO",
     "telegram_post": "https://t.me/radardescontos1/270"
   },
@@ -640,7 +685,7 @@
     "nota": 4.9,
     "vendidos": 920,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/F866mNF2ZOP01J7YXOk6yKYMUWzRfJCjyHCqSupXJPxtD0MTxTpY-paqoxpQCKb7JL7bowBldSXu2-U-kbl2vrrNDWRABm1CHGMWSAbbPimWuj8LBt9bFpJVNM70noSlkwoR1rGPX8JN0O_NQdGufylzp-gxwu6PZDp8XjZmQaPJlzgeiEN_c72qqyQpAnpNpHG92csIxDzsdLvr2NXEI8QPqZHdTloTu99Q7Yx6vuGtqMnLz95-h4t3tm_8W2Aw9vJtJo7wu0OWxl9IDUeIG6ianyVSQcq01h0d_O5i9NitJBnKAIWOh5KL1-DIsOE1onq3wtRamc0IATvEQ9vFWw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/rE7qrMW5fcDXihbnp5jy1ZU6yrSEjPHBCu7qxSDhIqUkjC3Xnjd0nYr53rXT1cM70myZDqvW7Jv4o47bSb42ZO5f2B_TsV0Y16lkCUvgVKyTSUQBx9EHx5sKfz2gBOY6Hz-pkLAN5RHVZzfLPPxuR9-9ZA0FcPukcXMX31rjvU4yZ4_ERW6qHon_DNORKLs7rgv5od88S_QF6bjjPUnJaF-9HhDNW3MwYdjP2BqahpbJBtokAihjUpN1Svqc8kPm3sa8fNhAdxmfUGCc2Tz3Ji0Dvi29E1bMqR8DApSwgBaQboWu5xlIMfgt_nxNfjgrKPDnV96C1uZ_D1lQRZYjkw.jpg",
     "link_afiliado": "https://s.shopee.com.br/8fUygKZN89",
     "telegram_post": "https://t.me/radardescontos1/269"
   },
@@ -655,7 +700,7 @@
     "nota": 4.8,
     "vendidos": 1753,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/n4LW9Rl73064zA08kYNndmR5M5bAT3Yjjb8VDsrGRJz_MdaSqoI5nylowBrMnRXcI2xZGr0EIxFBaTTnkW3uD4WcN5Fbjqo1h6Y_SPOlKgZtPXDl-9KRZYwW-1GOphwSFhmtyaUgP4yAN_Cq3XIfL-v_094bPcXqS3h8gMgVJd9vw_tLPx-rLJK624hzN1Zl2yV-XvpDoCdtggeGVAMtO2foV25wz9RBTzj4rNme7wkIPfu7gxa9uwZvo6b1hYVbCkKwXlWa4QDmgQObo8lpnXITPhFBpFgMzMLMkaaH0BqNI7Mb-YbW9wlGxjJEzuhUzuL5YbrK7t4R5jiJoCbwYg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/tJjCkQCibB21i3uAQkgap0ZUWwYBdkfUwnfw6U4Or010ZYfRkDSyKPVi-QuD149qkYbEyQInROlmzM5Rnh_tmtYGHp1GHU7P36xuxTxUWHGZg9Ww1GTsgSbyjWHgqDlSSzXlBEMUKbPbYkkhr6rTuawahylhKx1kqmPvYSHeOOi0nCVKsFVmPRHOE51MyvmUyI0GdwZKylUKahUHy7drpB2dM3NkQpdy99JRfBVXiPCif3z9VTje0ngyUbvt2Rl_NdMIy4jwcGQYuvroUtXblkNWugkg2e3LYDc4RJLZrOtdXvE1oo08CKP__sqg11wI72GPyW4PmZ9agUB6azlW7w.jpg",
     "link_afiliado": "https://s.shopee.com.br/1qeeTfVzu8",
     "telegram_post": "https://t.me/radardescontos1/268"
   },
@@ -670,7 +715,7 @@
     "nota": 4.9,
     "vendidos": 751,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/TLWIreFRvdF-ojIo_FRVc0YBHu6Re6Mz1qKAePmP1TczHAR6070i7NTrNZM0MtZvf38BSu78RTsjqYorFfWONdbPQ_Je9vz4iuFr_6SajYvap4nZZzilStg7ojBEg-NVKpbKAk3mxVyb8KbtD13x-S2Jt9sXxcyNOcqiMpuHItzDfgo3rQGcgMbcZlQsgcdMBAdUjQo00mVsPloNFM0PLx_1D5Q_tTqs0OePjSuAcZK4TVPNTAqgimIumC0b7esF3F5o82w5bGu-PCi3vBQCCA5AEB9e_FhgM4QfQ9y4e-23Co9j09t7vX83Dyv8MWeULwKv6xA6QpeyGiNd-kHpqg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/SLPUUcsN2RxFiYSSFF2z0o9hyL_Be7bB23VpiiX0ODyIM8KG-7QW27WWKjONfx1UGnUsdnL5y8b2ckLdy9_dmNFfLEeEt_M5LmKAUDQinkQSxhUvPhHi7spLeGyWBQ8NIK66QAEj9O20ut1HpDJY3LrrLbFOQOYMAOaG6zSIQ1omz4XsvCD480fOdm5uarbqWbZr-Hc1Gk6AaMAesD8QiPmlODFqVZm940XJpwC8gJ47fqry9t-ilxuc3WPG7GZuFlsmjvJDrJJJwuHZT26NYPs1-xgMFEtN1zeEmN4h-Ye7rXpvnHI4ZyQCMnieDbi82dcW0trgKXSNofbkktgf4A.jpg",
     "link_afiliado": "https://s.shopee.com.br/1LiMeRHtrX",
     "telegram_post": "https://t.me/radardescontos1/267"
   },
@@ -685,7 +730,7 @@
     "nota": 4.9,
     "vendidos": 376,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/MrdjDsesoJXIMecluKNPjwp65tod5GDTCPVsJkLev94JDQJclGGH_g-VYUztPsLPquBsZwJN8nPoneYd78en0sZAzkhliFj2mIMuHAKBhas7abTULnkATWPQlVyS7CQSt3qajOxsr8kn--IG1BMIg46If3J-UWb8u9MSuiHDmyfnQSzh3Y_TH-o-BinoKxASwUIP8-BzQy3Y3oCgQjyIaXqOlr8Cnyfq193-cZFBPcqBIv8Nmx2-cMpko4-gIaEJpRSJ9CA9SZtSyKGvJabmObYpgPQKC8yr82R1lZDJobqA-xgWh2VxNGsMLa5Ro-Gs2RiJ84gDpx7BAd4Qz6wZtQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/OnEw2nFHCl1-HjMUNUpONN5hHNONitAB01Uk3PXICdn2ztsSHOsIvSus0ag1u53oUDW8TJzwkc2mXQ21_hx0pFzbgMUPRhC2B7CytVF4eXBMQbkm-GFsRMyTUSOKEXYZOW3uI1vi77ibEfX88gxFyPf-pc-XgXc_V5cyguD4W-lpSu8CWnt9w1DzwOaiFgXGcC71LIzjkzsl0nrJm-vlwGzrsnLXomehvg2FYSFAFvHXYKyTzqsYFPgTM048bMuOtOoqy3ATJ-Z2sRctTZ3s8acVxXGbR54DjXE13P_0lRYiiM2A41u8G5Hrgo3JxN1LROVFnBkX-x9wqAzxiCXa0Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/4fyoULUpsO",
     "telegram_post": "https://t.me/radardescontos1/266"
   },
@@ -700,7 +745,7 @@
     "nota": 4.8,
     "vendidos": 2740,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/hI4le0RHszjQIOCISqGOyLlr6kmnRCPjEfhhMzRdU7TmvyWuTGA5-uexgDXtMgXkQOM-e_APTgaPJuJawplaqhcn4NbZd6cW1nL_XFjK-lRcBMsGLTB5Ob8f2Py4c-9Dfv5l4egvGGZ1hdK_1cKBnNVSI5FGFmOEPodV8qL8o7upQhpK9Kq50NriP4Wf0R8XeqOX_Q3FceGOlBxkZEEP1AIIsLiUE6lXmnuRKvy92XZ_2RGiZmh4Wh3uB4gcBD-dhwJDauR0U8E0XsnjVd4_xZy_cgqNtdOOph9kzhOsz5M5qBkfMEA9UAqIWo5IW6SYn2T79dGm3M58j3BMN3Weew.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/G26XkxFZobS6z6r95Sy8dq9BXsQ2UhuP7_II_hF6IoLHpX5iNOFMnJRmL0kVwm7KZ2lfpsbf1qmbN_DKXjmwfYTQbkfhd8cTMLMFp7iHqh3AACCL7rIYmfXMaO4w_aFfilPkyb84nCNGlBWIafKj6-KpytkgI3yO7mKw_hxkgW861S_d_zPblIf-JghozgJG7dIqXFCQVz62rBk92hKgMe8VB2jHLgVnuBqvWcb9PAcB9Uimuu_4O1EnXbD5dNzuZO4j0GLZbzhAX9TYybvcy9uUxsuj7RGY68g_RqoMeEQfDiM-hO2Mn7JdTsDAHDbBttNM1EOBJV2QCXmihkMaJA.jpg",
     "link_afiliado": "https://s.shopee.com.br/4fyoQF1aEj",
     "telegram_post": "https://t.me/radardescontos1/265"
   },
@@ -715,7 +760,7 @@
     "nota": 4.8,
     "vendidos": 320,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/k5aKb2cBa68YSzJUhLclMSqhsZdPjHCA1OxGqugiAoit8B-H_DZ3LsLEhrMQwG6u88GsSrSQjFHZdwn7emDeeXww-pdsfZhKesxg0WIAgjHiStJWoeprjqEP8KLp3xDW4zLx1W2wUViGEB6L5bZdASyh9AvS9o06GFYmDMEudM1coL0nv7DlZSaNy5044MF1fV7h20SYrorT3hQU5aa7_4u1jjwuJUc6Zkb6IMtTBrRWUHHpnRi4dUXWs6dSfSzr6lKNoZkYwluY9BZw1vKqkcuh2_zWNQEAkwvL95G0VcXSA7nCtjuDfCPikes8lkO9tY0Gs1SFJQkmHIXe8_Fy-g.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/p_AbHG1_NzvNF2R-CZ_etDm3Asl1cg91qK3F_2xZScLrXS6GukvtnvDZJQ1CjqWgb7L_bB9FaF__erNsxtaCpM_vkj5fqbqPepwdjQxwSZ4D2yB8Q7uVFKRlTafo4vicLmO-NWgAkGk9dhSL-TDhT8wgm-DdVlDS_DwkidaFJJ4Fc6zJJ1CphC8mmn314JZLWxtqZK4Z_iGFYidXG6S70YFfhk7OsUkO3W2ze_K8iPD_Q9kF_Pv66-GwkN984Lt8fVTem0FxAAK000Zq68-s2yRH2IR-CJTVzkDR5Sodt7MB2TExwvbnrlvo8-P5dxY-vD-k9d3lqJgLdtgigOJVpQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/7pvqC2pvpy",
     "telegram_post": "https://t.me/radardescontos1/264"
   },
@@ -730,7 +775,7 @@
     "nota": 4.9,
     "vendidos": 813,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/ej5spCW0SP-zxoR21dvgtN6jjVoORdCs6-G4JY0yuB0p69UwoLaRZhnR3GMwJ143bD7793wfKf5JuO9KqqX15BcaQ_F3UC6bf3YNkzX-jwcWtoHuL1lVe0-5aP6Yt4KR3QJGmHD4lX0ek_BxH5NtvQkxJHcoXPgvZ1RNGeTufanWXIfDax5QVGD-TMq-UwAk5ENib4BMopt3k667syldIfzYFKwk9t9qHzgsk08_8_7SHNsBytqkGjH6fJ67off6Y8uDwFH5CcsHylHCMjOnATvwFMkd69rUqHfuTjDSKKccfIDkSeN-x4o0Tdtazd0MymWBy4OUm94TqLWcDuVdxg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ElzOcHxLJDQcH4yum6Gwfs0rOHrK2my1FRFgwguD1tXLRYAyXq3P4mPBvD-Fza6x-ffP7gFHTzsy7aNeFoZS9d6ijGaS2aH4DH3ciVKm3fswoBLoh-8n2o7n_g7sJF0bgZcZJ0FnvWpPEhM5DJVP5NNbCRlE4qYxluw6gFpi7-FRJi5OabDEXQ4K4OZq_6i1fl31ht6xnrC7Z5Zauui8KEJllgr9N3Nl_ZsT3W24F57MYP9FAKhPm9N7NR29JHTNvPxlPNO9fHrA3eLQ10OER1IrFEOoT1pPeBQoROzg6mBVhkidLHUzJ8UWPAfHrSxHF0n-XqJ9ladm17UfgojKWA.jpg",
     "link_afiliado": "https://s.shopee.com.br/1CynXLQdz",
     "telegram_post": "https://t.me/radardescontos1/263"
   },
@@ -745,7 +790,7 @@
     "nota": 4.8,
     "vendidos": 400,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/AXThD0Q8XqubLhvAsbfAYtiA1hNLD1Fgdbsxnu4cUGQKyVeT75sCO5qfhIKhoPkDY32vQy7Q5CZYozasX3H_hjg1e3gesB1FjndrAFRWa4KT4SKDS3tGIAN5oUbXZz2-YHFckcSRRPy3TFnXhk1yHdtoxGZxUaDZ-qL35rBiOCUd1OvWjYdXkAKyscZcV_V_R1VR8VnF064dce5RhEjLLTqEOG3hw9xls-pEGQ662tSW1VTImMUEcyynEMZ-56Rp9S6ZRJpabSDYp3vR1iP6YT_-LDDGMypsIkf9Gbi12xQlKzOohrGAnl7aR5fMZkHt4MXLmDfsBmBFPGfeOm3p0g.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/WzU3eJSURTZ2rqXrvCNeqRs97-LE9EYC3YzDlGxnX7W4_FQYwrLGh5VmJdmR7DN7aaH_77HoRlch0luNnYpWkkWNiHj4ot23YQ7ldQYZ7uE1Nt_BdKGDTauumVTJ3kI6arbMuqxiGeLesj7egQwo9SigVawM5ZVX-avzdDvZ9tlATyhpu841OM2Sqv3LgDHtPn6QrAMZb3drvQwfrfVlxIRkcUMEILG_efXkCuaurbyvH4m4PrhrzltP0g8xSQ19mcTBaGum54R-G6mXALO12PFcv6EgyhhHKOoBwSdemh7DFjd1679BAhcBPGoIYvMCAg11um2UfuamT60s43NHVw.jpg",
     "link_afiliado": "https://s.shopee.com.br/A00KdmyQoy",
     "telegram_post": "https://t.me/radardescontos1/262"
   },
@@ -760,7 +805,7 @@
     "nota": 4.8,
     "vendidos": 4140,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/lu0cY0c8QxKSqaDyHG8WdtBCfgbNzn-qJwr1AqmsJ9CU3MNzVfOEJ6pf26tuXiVmJMBOGwyDAIZvacbjBLARbyNcKrGlznZb8vh-mUUAfCXNL3TsG-hH_Kn52Y2XaJi5vu3Ow_ciRMzwbYD4dxzz-TkX967n_DR5c4NvaafQ7lsJ5YXr7b9KWn1KiMhas5Uy2cN4Hvhvpjow1unYryRpNGInbqJRZ5cZjxQL1oWfZU2yBcykwBTV0xBbzzMh2M_EzE4jzYDpSsLKLU-Nyj41jrrR-_p6bzvvw34ykyNYhcYOsHcLcqEi9AdkNdlKYo-hWXRBHBi6CvaO-qCAza2egw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/fB4gK03zUtxHIrLbs1gA37ICwRt9lUJIRxnNHu2phgpxxogUEhYHVSIuSxGrHXY8lkEHi2N2wvMSaYqsvVuWEbgiOwM74qJbBa4Po2n4biw8AjJEu4esBjRvgKBUSkz8JhxivF8NQSAPHVzEC6yXVzYOz1Nj_voQg37auN5Mrh4pvfj3O7yqJE5xPnOUzOFwcpcYzc7Z7ylVZIEGIjcnWSARSBVQqNMrSG7WvF11w67S4sRp1w3aYDsmkgje_9PA5s3PfrO7YuO3fkzutaaenL30erDu7tkKGEkXMdWJRnyb9D1e6Q0z4kWvdltHpJG8Q1-yvgTiW8RnhdLouTcD4A.jpg",
     "link_afiliado": "https://s.shopee.com.br/20y33CpvQY",
     "telegram_post": "https://t.me/radardescontos1/261"
   },
@@ -775,7 +820,7 @@
     "nota": 4.7,
     "vendidos": 984,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/atQubwiIBUDDX8uu4x_sNniFyoUTibft7egLZytBezjm2MBU-7uFxRlrhUlpNygTEUxec9uRuwKTCJc6IKLHcyEtppO1VGWZJxSKlvXWhfox_tnO4LMzVNufUYCQ3-hoRC45ifUof5rIxNZCm0s_9XywM-q0c0EOkAXgTTVlTC3__3p4mT7mBadRc4MMb2luVBn0t0kWtWF93IB7CfddlYeubn7wYoHF6jfbl3PEhrqpQPoEE3TMO2xhfaYQjfW1QKNAJzzCu9ioYs24xGR7uC0MzpOG6BG4cNw6m0NsRZcU1e9z59Rniwl0dIGw50xAix5YuLhaw5FtQXmEvf-g4g.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ocRy6b_jCQ3d-DsSqFwalFhXqasQMR2zb7FzsHITHeHJCnuDZdCjyHaQZ9DT_19tu9SdXZYKWnsm6KgKz8Loq_Fl7ctn2_YVTOz2ygCvr5fle_7HfS_5kaSZ2SXZHNB0sb2uZcBkhg0Mt2UadwX13QffMTFnRdbERKEbets9AhlWMZ7FQb-Uj0wkm22MpLVpihmZFO7-CBpbuPF6jFaAwMzlvaGC7xDYrh8mvAX85yOOWZo4z4Vp0NlEscyTOkP8WX7CvOoRvtX_VE4bPJoB4akUVIca5V3FINl-pQu1DXKMx6hqswrg4Aoj9Gv9VrPXBbWZVTuXifurividjQcZAQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/3Vmqlc0kX9",
     "telegram_post": "https://t.me/radardescontos1/260"
   },
@@ -790,7 +835,7 @@
     "nota": 4.9,
     "vendidos": 650,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/mCWcYyb9KJ1XkRcKnbjnXgI7y30sKf8OSQMYRrwGLLAYudmJWCacOhu3aOO1l6P_JO4GZg8hWTZRdor3908oo7EP_PT0Owem2s5qdsTR7WNX42uUUXdHYQ7EyBXD-2SxT8wSQ2aWYJWUJAbNDOhPcqda0Ivhw3GW4gePlT1VXFBWNI8zdQ_XaYzV3KM0XAUSUodsP1oL__B73ua6OiNQAOjyl7tovwvW2iuyJpVSG-rxL4tiHsM2SZhdhyjlEl6tZLTvXpSOOslHq-F3yzqP2oG2s0LYaA9Xgi_-klIKLhl06I_YasQkJNkF8942agAKXehcOsM2yE0Tvpe9kXHzEg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/J9PT8fMNTYb8MiOUVL_m8uPATbK4aQg99-rlQhGTmsdHs9iX0w60O8jhhs734nrbgh9_oCgQkJcZ8B5jf2YaCxb36icHCSPNEFS46J5gbz3MeWI-ll3wKZPvmwrorem9BrVX1FqGauTs0sb0erQdcrYECUTuu46O8i5Ua7vP1cFfZIDfWOdQkiG5v8cbA9V0DsFJH25d48BooV8ks8O1bAyRE8KueLy6YZ1Y8-mDOonAe4deg7794q6BVYw4plcdSvG2EfUYpk-GZ7SIB52WND8HjbiyBm_SMmJJlF85908_1NlpoFLpCF8l5XpIBVJi7rHvW4riwrr_3WG_5_Ghpw.jpg",
     "link_afiliado": "https://s.shopee.com.br/3Vmppvp60v",
     "telegram_post": "https://t.me/radardescontos1/259"
   },
@@ -805,7 +850,7 @@
     "nota": 4.7,
     "vendidos": 766,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/uLBVHtPe64jyQR7WsPZQqB9t_MND2tvReF8jpB1bXGzO3vc_WifY1exMikmZo6snegMwICM58a38R9tYPBs7GTx755XfUOEHQYulbxWGFtDsxvjZhhslpY2PPkLXA5zM0g07fhvIWM6ChGuOqDLINTtrRrkzXOYU-J3JqtphOlu1GzejDeGJZ39-6KKx7YTU-WATGQZYXxLQkw9rkjp8e9mx_UqP5wkpWog_rgjDVYwo_czrridz-14cWREJ6yQYVize1_Ma1XeErbKgHOiOA0Hk2Gmn8ztXMC02ZMv-FyEK25KaorW9THVbqBIIR3nJZwsMd0ZRqHc16kvMtbNvYg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/dCYJqLUkx4YPOEeUShQJ2-OYLjfP6Ymkziyw3eCQHAtnujHI6MeVR9njbHsompMzdIGUzAPBWRlNs6JNy-JTmXAJi58H2ofkIjGx_jluRlMDP29ONuZLkEcaj8r3_2n8V-0Bc6kp7_A3bK6hGF0E5BgU3xBN3crRpLYLa2S-w7CNxuLdmW3IB2MeuaOVzXP1V3PDG1R2SBR-3Qr7TEKpx70KOxbRm4bgFwtFmYqV60WjqB7aJuM2Lf4MJrnkVxpSMNtvP_4JfsZKcsNWrp9VDsBuTSBfOJZhyDKQUpZp07savrVCiPiG4qI5atDm8FNCRu2KUs34ObeR3Cf-7iDXRA.jpg",
     "link_afiliado": "https://s.shopee.com.br/7fcOjSB3Ic",
     "telegram_post": "https://t.me/radardescontos1/258"
   },
@@ -820,7 +865,7 @@
     "nota": 4.8,
     "vendidos": 309,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/R0ubeKJ4JBn0YkGbchgoI-EwAhfw8vNIQy6zl0OhHVNouyG7jVLpofEFgGtwewAdOg0F9WNdCvztW3KR_MItqSGk-67_dcGeqDqdI-Bv-rb6Z0Zx-U8fS9X4rSfhLON9GeeUGnr93K9b9LVNxoHl2BGmFYYurN83Og7OrmtxHsUkdHAP5BN30vgEsFSNvny99xhvw-BfQMsJF61O7tIOd4p7hZjZ5xp2OefwMUxzbU1Ida_BAmSAp4VXg8VXMHNqG20ZD7-K-cYW1mXiL_EnT6w1KHYvyDtlprcXPvwX2A4zi0Dky9gU-YEN16moLeYGaC2WdPWTv4m8w8HqFgwx_Q.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/sB_Bl4zYXY68IIZ-mcg-gUqxWUtlkP4YqYcT32rx4wazhg7MqnN9rAYgEF6cUQQXidKlqNbNBHEoEZByDtSkkqvDbH9zGZ4EsKtjqSLiOtDlfl8spANl5XvA9nh4tfUsrsmdRF_JS68JKhWcJlyGg1twRZ0vHl732Vp_FCJzpPxx0V8QFVSCaXln1A-sJYb_OTrzuz8RD-h9HzUanPZAIU9XhQzzg9QRyOjGhhRs_x0thq55LJG80dhKZ0X_OVPptcDkLs7O10J5m4wcA6zigC0mgobnZMv0-jHT20hy4grlgaL2zPvxrTKGt3wgCCdvJVRx7tkud7AAEIm2x7yzvQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/1W1lK09ShQ",
     "telegram_post": "https://t.me/radardescontos1/257"
   },
@@ -835,7 +880,7 @@
     "nota": 4.8,
     "vendidos": 11799,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/RWUPIeYS5CBQV1F2oTVD0a5g_XhCad7iGqra4t7UMES_MeXE33VNMTfwS_YBp5VkEBiK3TArT0ODYEhOyZ-wEhGlBHlzHGHXYBy9VxYVZoJt06z2h7srhtITNPZHzMI3ttTmiJI_thB7zxbChk3AqBZdmzfLWACNky7Cg38xBJLb7d_WprBiP141CO-BzFHC9lkh9UJXd2JXQeBBJt_SDRVbNeOU3TaeEKZbChr_UrDU9BYvuYiq62TvUIiJVU4qfRWXvwnKs6bMz1OTHjwxq6j571J_eyuFjFiJa0GUmqN7y_U3G_6I2HGMOrm7sgY-juLSNgd9Qjv6vxKfnq8zxg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/hpQJx3ZTYl1NQhU5AYDzF9tM5431EUDX2BRmq4i-Q4dayDfMIdC8tU9K-sJGVV2aY0RVznTrCsnWaa9uGnIomv43k_-upS-C4_DRBi_x_luXWeztAABWoKQS9HIZW0CmR5yHHGTsnYcZsfmfDhKYnL-tMx93TpDZrkG9YlnzQgL7ERi4Q2H0gmR8RgfbygB4tA1mmLj0gLVb15opnp3eFJs9JazHnlD1XpAfJ_a9yTaDP6Im9tF9Rr3V5Jexu0QbKgnX2y4B2mvt1hCigsWuo_VXAOoLNDQUOeK6eDpVduWnA6d1Xi4VU4Qyk58Z6Ig3XRAHZzaSa94h8uWoazq00g.jpg",
     "link_afiliado": "https://s.shopee.com.br/9V42maLIm9",
     "telegram_post": "https://t.me/radardescontos1/256"
   },
@@ -865,7 +910,7 @@
     "nota": 4.9,
     "vendidos": 731,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/SpcTrtnrgj7VPZf1RHG60nx5Q3sH3nNF1c2j6hHcjg-I4-zvG9W0ty4wM7lZhzb_eWi-KlPjTV8Q2MxbXMWCAVisFf0a2O5dQcKDBE-4X6OL9_1OHCTZDGdRFUCiMaIFhB8KKpfm0sS1XzrtT3maU8Dw4IN-BypW_LtNw8EgaJlJvBuOvIyjZDVpVo48voAgwbFZ4TIx2g504CxAFi6RKF5icVXd9x4scPkaqY_cn8KQFM2uV0PEu3d7gAttDrBX8aI8cN3MpIvI3KwmmKbY3Qd6NCCn90EdWRd9wdLJUuzeDSUjz-qTrFYkvWW9l5AJjXY5kBu0lcVMf52o4uI1ag.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/FLDInFtTpINghInsSeNqWritiOMq_vgRYX4uifhWRFWtRcpgLPSUAW_6LEPeB2oW0vpokCYaXYrrC_q9jBRibKoXrFmJUtocSfIzxO_ZD8BFkmKdEitp1n7CLqWVfxUy2Ias1n3ynstFC-vbLcO6qsZDCI4GRAOMgYpVOZxXZp2_rd1AOXQY2gb_P40fxcSo-AptXDBP7MeMH2bLKzpl98m9KxogwA3hUkDjxkAL7YyqxSddW-lIXNRqqCDx-VCXN5trMQ8TsyUZUOtWOmmVgN26Y32WDWZ8W9Yk8yVARr8ZetNrpqbeCr7EHLvAH_GKVuvnDLDh_tyeaBcFcQaxbA.jpg",
     "link_afiliado": "https://s.shopee.com.br/7Ag7s3lPjb",
     "telegram_post": "https://t.me/radardescontos1/254"
   },
@@ -880,7 +925,7 @@
     "nota": 4.9,
     "vendidos": 1278,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/G8_FNf4gSda3e26nUeVLkWUnzZSU1xbUU-Y8yOUhqBAI9T9PPV-Nnc8RFedYiAhBWIk5X5UOHdRpFCZ6mFJZUadtzJFzj9ghfNSOvYGesq6bBaFZDzBgvafe1ajzB6xdNaXFtvzGdpn57pJJYF0VwZ3_Up0qMsG4BFhjEFGXViGnohB_TzIMfSBkC7CJ3EmVL7hkDffYWEC1MTdX7MtLIzPz-CijbgLgB42RySP2rbJJpcwEHtACyaJqktEnMsZuQa7Q5v6idiDInlL07GDRRzt5DHq0rCUet8EgGV0KxYfonaLKS9QqurU3g4VraQnQNhE68T_N6q937v-z9f-2xw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/bzkoFPOTrjK9WR-xZyljGs3NIdZLtajVKepGGtsMXmyGi2kEtWP4YhJ312QhZKvLetUy9Q00E-wutWon4YvTsvUDhlnArdoDsn-EEo8AvqTSKY3VQqoSmqwmALGjLdBH9hHd3BvMx8wkMBl-oxwN5awNkBMQhNtvvfKRa_JXu32cSq4hFRRmCuGjUeSw_6gPLDnlxKMDuNScIA9MQZMVSeGHUuaZKFbo3lwn-yMReDeiThKEUPkaMIBBztq2fAKPGcoSPjX1QrkjbNNkASEwoK5qHeRDvtKBQu8TNm-OXy3no44n3t8NsgOwWbHWGp3vYmyx92-SFX0ph1EZcYdgAQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/20y1eSFDMJ",
     "telegram_post": "https://t.me/radardescontos1/253"
   },
@@ -895,7 +940,7 @@
     "nota": 4.7,
     "vendidos": 1708,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/YR5GnnnQLjjfHVlRZYFeXC0-r1KSmauQrdPflOdfU3V8qxz2gNaXGPfig3b5fRCHZ7S2V28rejqU8_GMqElAgHpH6cmpKk3iaa0nfRlYk4-WOjZGg83ObFxLE73E8YT14sLyfiTLFnBEj6atOrfLozs1p3nzuOwnH7ugBWmSME2MmXvd1xFqiS0eQ7GV0TxGR5ehtIei6JPdDFDmlo7EwlRtZW_PAPN3rKzJXS35_b082y6FeVdwjQnhzGuP0HDvEB-f7hgn1fQ9xb3cN1cK-QekV6nOGi54F0JzCGbewVdCXNoGxHoZxdV-rvtVRQSsI9LOpI0VpnhURCBfx4BAMg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/KbCKKp-yT_Lj3pDju3ePYSB_-3wsgasLPFjzjAJMQVg3UNm_aaIy-2yOk67dd62841EC8kjKgkZp2X14HUp9HaAHLhCiaCuFLbbo8r43Mjp4gHyZwMMMsNJBXJOrPQh2cCmIxUqL__pW0AO54jwcH7Ln1SZmGM211Tg40H3E29w7GeskskN08WgyZQUKseCUVNpVoyTaYHBKQ_-2C1m8dh7fGVNDI_RNZDhho05Nfktf1RkTm9Sc_SJ9nbWlCK3Cpg-FuEDHj__6Wn7L5WwFrJtbbWlDYrcy18Sd4P7vHPe-gPPv-Qvj2Nw9AYGBKQkQgjZQD-XLd9DiXb3pQIVF9g.jpg",
     "link_afiliado": "https://s.shopee.com.br/AUwZm45jtg",
     "telegram_post": "https://t.me/radardescontos1/252"
   },
@@ -910,7 +955,7 @@
     "nota": 4.9,
     "vendidos": 625,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/UIs4nY-016Zm-ho2VIPnwpQGUry6ppdHhetpxGCvPwgME6vpJnpCgPy1PJLUivuUOw8N2I2BHX2CxMlo6E-IEzgHpMWav4G2wvzwWDYr97t0r7r9WP4v_cODngCJ9gosm3WNoa9dQ_PhDR5T_LRmfplEhqXY7BCU7tuWaQic_aPrXhz0pqgMkriGkZO72Mejclw7cg_5lAcMKkhz39_m7Sg6H6nzN1qMCzdK9dXeJ7gBsPikKEFda8-vlCJPmTSOqB96Qwn5PjzQbs--WB1TxlW5pk4RPbe5HAE9OohNefSVcvbC7n2HaDbxGrZIBMXreo5FmXQ1V5DYSf91dNf6aw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/jN1Hbe-1D3tZw1g5FKDrwVcnJti3HJiOF98vT4YJBQBjLSBtGgDY_SrZu3pDeX4O4wKfDewd68yqXxsjIVl8vB3FharQad-cTa4xIEYGdifUsdHOFfKpMZFUAZ_r9D78144LdQmaktShKbjjTeRTPT2s81_FxbNsUMQk4Nuuzkhh48IJda-Qwh9DuBGTSyzfqD6WgNxsE-QjBzl9WfHmVstxhPjhTOft6JlYOoAoT_teMVuyy4xFKb_Jsi4Qp4McczPPGvRB7wbAPs2SXF-whSYjP9cd9g4P7ZoFx8W94N6Ou_JK-fhLvkRJI_ZZYLzpe1Yvj7i-iJtdbItEzPs0jw.jpg",
     "link_afiliado": "https://s.shopee.com.br/A00J71VilZ",
     "telegram_post": "https://t.me/radardescontos1/251"
   },
@@ -925,7 +970,7 @@
     "nota": 4.9,
     "vendidos": 543,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/Ee6FOeqZH1jfg3vR48-rsJFw5WpVB_Jv9C8IeIaYoCkFkhQADtOxNiyJNWP-vq_icA0g2NdjhwXsoKKLBgUdhYbcmGdM24xW7AOEPARSJmjbPOFcsgEYlu1do-C7iFzXERm_0kRVqr5GtBuAjEtMIKBq2ow5jDW_dvlqn6tc5A_YhLzEoujOcKKIC7ISaShgfrjv-UWyhMleT87u0cJBX2xKiNBKHVyk-UPlEiUAG6AAa4Q5fhv3hEDAYE5Y-nkZEHL6M8UpiX0sC6djMeH2WQWCQvSqlVrLkJZQDZ9iPcDp2OqIg74itzJG9lLejeyCuNBO1XwhoKyAgR6qzgsJWg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/OMsRn_0EWWsNY7QIlFKrnxCMqRJ3gr6EMxqWVKxCc4nbEMe76v1IonOzhrVe0L5wmShOek1Msqh4R_f01cJ6tadxobb7OHtPxL6fKIKpyUgGW09J9y06sUWtRWoKN1KTK6L7CFn-wc95tg7BztqgLNObzZNmMm9lgJJoBHubJAa-WwdH_RzTear_r8RAaZ9OrWANnlAbh10KwS52s1DO3pyoOEj3Lc5TZB9T9ynTJ6l8ofVoyFMg67vKXosHzkZfTtnlRg4DAUqpE7vUWz7ea66BnqiKOCx4VGA42ZeJ0X716Ex9_jlfMZxAxqBec1ZsA0DU54wG2aJmY38wa8_xSQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/1gLB7a7icS",
     "telegram_post": "https://t.me/radardescontos1/250"
   },
@@ -940,7 +985,7 @@
     "nota": 4.8,
     "vendidos": 662,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/CksPLmglXVG7OB3NYMXzw1evCcZD50u93MHrpRU_KlfGs3D9z5ZPuW9bzRvLitB_VZlqaS1fXm-rgNRft9UJqT6ubhHovOtKBdfbTB-wDhl4K2QPXKxYrovSYqmW_WUGQEQ5L9JONlc1RT-2UA0CMgUz7kQlS8gZgVQMUIyAwXq6ihwI0ORSrdLcTd1_Ivqgd9qFpNbzHJx53QG36a0j6UzjmxBXMlghJGS7H2DYA1cr4xKvc8UdMQ4agJhne91siGX4lN7xu8cb4BchbqtvJ_Duwq2AWSmqv8xZiFQ7kZUxxjlc5Xuzi-NyB80ufRBHbOr8DPTYwJ8Z3tQeOprfbw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Fpe2QE9E2IviTzu2MSPclIFs9wBVpjXsgM2mrsqoy_Cm4SwUwMzQ43d1Yeiu0milQjeMf68k7h__Kht5xsfeQsEQvE4dpxDt962qUBXcB8UB8j15H2sfUGnaRddj7lpeOMNMgTpIIXIlCVuSN7w6S8dvPKIoUSX4p3ezdNpSrCL02ecc9ewqm9BoOD26aPoAdo3-6Hs5HDAatbnlHrNmMBliNZgBUxP1Kwssah1sUzeRki-gZi8e3es6F1xpTvwYDkvoV2OtEtRhzK_ec0L7o1zMg1kjOG4GUmpWLwu9HV1OyB4wMm-Wm9X7GH9IxskNta5wKJVqIOhAspujLtgiOQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/7fcOCUIEgl",
     "telegram_post": "https://t.me/radardescontos1/249"
   },
@@ -955,7 +1000,7 @@
     "nota": 4.9,
     "vendidos": 683,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/jxqR1sFZKo_lw-WdoMRb8znDVCP3O7Y2J6sdhn4vLjAYl2qQRaFKeg6TGfLwcqrRI5W8VMwxBPoGOy-pLeFo_rayNxSccWRENq7C49FiZARdIApuTRHOs6-83S4DOGgRGpayhCT98iRFJc0sNfx5MJoVYZLpzUsfuoc-a7Fz47Cxxxjvma2D-JZZGXwQ2Gjoh8LOVbpAQ3IsW2FGyPfpGr8tgcAu1Xo_VgSRhc2DFld9l1cZQp4nkIGRvZ3qSmE3fH2h48pwlgjhU-O5ZEeVdhrVZExILxmZ0l6Zr4RGGkzC5QE84upETIGkD0R7x00JRoqw9i3wbrtJ74UVqa3oNA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Pfvw6mbXPzFzWg1lzJ-XFm-F4agr54gbQbp3ltNrypN6t-me9mrW10fWTapa5_pbixzgsFWsyI-9UKOKtvoxNWy0COnHXacjzMB_aRgX3y-4AL77b5lLBUK9k-o13OcPx81c7o29aSrQ_LrDbFjrqIDkfK5Hq1HosDCYjQraMf5RbiSsb-3ybhtA1reM37903yRi5FSVOVoK5et62UWTPpfXVTv_nAyYF50vzRHwCbmzjjd5nFqvpioWyHfFJfcADzQdyi8VszZ9sueP0_tSg8fNG5EB8oe1OXJ9ciXPQ4YA1_vBwZP18uJcMJPVlz4xag1afJHs03_9BMwNawTmqQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/3VmpAjZVWV",
     "telegram_post": "https://t.me/radardescontos1/248"
   },
@@ -970,7 +1015,7 @@
     "nota": 5,
     "vendidos": 1434,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/Z5LBuR0_BlWf2V9GfovChBrxl1T5UdkfqMk5P6kPL1siVcVqyqlKojRqEFryIZcCxSMnp-5sje7NGlWWezl3Fvk-J8cRAyhgB1-ksldG06XzqIxky7M5j8rzGLdT0iWMb15s4HHy6M1azSVdNpGj4QXbrQyT0Uh0apIUEgMbdiLSjBObGHPje4kGxack7sV7OZL3Pe7so2mxGYuTqFNuswctytfgUMqAM8Q-x0IJhh8bTAU8v5vW7J_L3a7OeG4pgHjwk6tPChCR0ciyom8_v10s92-M5pVnd2b4PB7AVvITdHTZucBILY5OWpGlzibSLXW3Ccepxp4ptxh7m3zYmA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/vI7r2f3tnpvLYmNL0rN0UdG5P7PElX_XuPPGoOnRnzl_ER3oJmOclbLnI3EoK5A6O8XmDcF5gYruriy4-0YIpijCjY6oTRPqvOPgz9FHmXbnA5i6MMG2ZPmhSPJYQiqoQhTVgwlGd1iX69oa0DH4xes70BE0vYL397z8PNWU3Sj2HZf6f_7O46z-1JVGsHkiQPzxgW-8PQRP0P3nh92knbTRt0kO1uCt5GGNt1P_p0Ej08sk68jQgguIekeEE_eoy6YZoSrxtX8x_iXnEdtRBwETKO63wNgFjkhJpZ76UkONqd4rsVEimwLCXYyiEc6ox3FOm1RSfN5N6MS8suPAqw.jpg",
     "link_afiliado": "https://s.shopee.com.br/9fNRmk7fJS",
     "telegram_post": "https://t.me/radardescontos1/247"
   },
@@ -985,7 +1030,7 @@
     "nota": 4.7,
     "vendidos": 498,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/ZtE6gq4DT21gKRzLsByqceezb1RM6PCHiaEX9HFN3QQfSSpOSj1EQzatGEWkvBWOgwxuxKFU71Aph7RiEvjzhK3gqhI0vhlWmUbUqb39Pxnj5WkyQ4Mz_t7uzq7D-TLUbMUIbxy00hWNboTf_Idynu6MBPm7FbTMrFWi6f6cklI4mgvshJNlf684xFknACbh5MPo7vTfieY5j4K6Z8pXdioTLNAdPlm7Eg_5Jxn89QSvp-t76cfUF2w8LsOOMu7Xsrd35vlvgkZohKXp0bomZ9e4trpGYhGy-PQwuymJXJDLynYfrcZNZhFNveTr3Rku0ykdypnfiujXvfdt6CZIeg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/kLM8sX8az96W1P21Y6ZLC1dkdB2t5JbqPW8HvCveG04lB8csG0a9IKgE_4o2pMcWQrdDH1BgyLNc9eAUI7RTym1Nw4epNtz0flxnn5LazOHRPFFUJCLBbsiIh34emR7PNm2pnW8210OmEah6809NKJ1U-1Np6TbJQjdITNFORbilzwfwTOINRb3Y-8Fucha-tVMA-LvZIKlE6yxT-m9I4ndz9GgIaskVdNCfv7b_Oeg6AtPDU7JR7HFnKhrKyWSWq0m811NU570tYQCU14nu--mjA7wVPYYnDD9_oGI9aSCk0X0NVEnHJhsLij7rWJ8tvko3dHd6KgQ30qdeWr9XuQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/3g6EdhUymo",
     "telegram_post": "https://t.me/radardescontos1/246"
   },
@@ -1000,7 +1045,7 @@
     "nota": 4.9,
     "vendidos": 1172,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/CL5gl0WdNzaPubaRtr9sQDRCmYunwNPi_ZG3zSUzxnTVeb8f-1XCACqLIm6yX10cMWDAdAc4mfHFxCJFACWjxdVM_JHWboOkZSVTT7jwoZ99wDHHtgFyGkQqisHIQTxFMYQZpUMTRicjGxxp_pqN9tguwOL_bULQGzF2lc0k5FGudHpdwTtHETMoutCjT8jmcMEMqbffEzCgVDw90rttzO-NDGU1F71bEkoVi6dNnt7TKbpERYK36NnioPBOZ6_CnRv_NUOdcQybCkeuCAsw3Y-G4CwQlo08ZnTDg77fXbF2KuDGcxj5_dRO-TgcXQOmHK3XO9t4uzvaUvzyQ3vcew.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/tWMK-rePgsIx02T9660CuiqxIbjiLo_6_P8FbHBnllTCTuPK-i7eUniVUL8BpPcXJbY34Ax2DuxFJPWeVNRwyJLZDwAcde2NTODJr6xOuXprTD-NBvCMc6LpmligtspkCr3jyJrwzO_PA2ofwyWuHL0Nqsj09Y1KVNRBJx_49nIEeNDUlxduTFc-1QfLihhhBmuVaobK7hpOyV5mftudtXAAvxZwdKWSUr02OMrw0WPbBYmtyd2yhyaPXAUZP5ZC1pfAJFgWch3Mph4Nu3zDWiVIFlW61CICWNwtesYsXeZ0DcuU31nVipVIZd6PeWAuGcwFd4l04_JmhXwcKbPTRg.jpg",
     "link_afiliado": "https://s.shopee.com.br/7VIx8deCKB",
     "telegram_post": "https://t.me/radardescontos1/245"
   },
@@ -1015,7 +1060,7 @@
     "nota": 4.8,
     "vendidos": 797,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/ltrHTqsJiUEDuHRSx586o0mR_6Xmj87-0si1o7B7cy2YiBib8iVXZzeo_jQbI5wqK7CKg4SCZvID1sy0H702nFarLsSUVOvGNMRlM4LzsXWWmA6RtgfR5yGPOQz6rFUJ-GyMMZYFHGNDI6xbgTmJJxG5Ty4ulCo9r-ThirnmZH7M4g4gsVHVLg341Yd9fdRXCXgGiPb5LISB8JhZqckHXEEHNRADED9dSG5pEPSZQ3QW9YCFhoicAopat9DyRLYO_764csJKnFIJQ2oPv0LDvN7bfhHd7udToRD_ZKeDHfx_Yz7QgHg20JgU-11ZomGv_Bkdqoozo2_vLP-_i_CYUQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/nn2AmcEHKhdUF5pGPLYd5Ltws2uV0tItRy4loA64GN-m3EBqivcyHtYxBLsIeJsfxiELcarpg7toBOwyV3JnjsKf9QwJq6Ocb7vNCOCsW1b43vHuP7BqGw9CltB6YXaZN77aIogZdh0dA1_g49cULWct3rOERlpO-0IMWVn-n8o_LQ3h9s-tyZQoFmgSKYGYmhDQsNUqxUezPz28BeAlVz-wZSGeW_9Ri7HKgcFtQSqFfYJUoBmxtVM20JmRc7MH8UUtrMIlSmyKggRpGW_Oytvz1FNCq6Fj6YtpKM438IJ0FpU3cIDsHzSab8RV9itUieVo2soOqLI5pWy_JGEZ8g.jpg",
     "link_afiliado": "https://s.shopee.com.br/LpmbSN0Dg",
     "telegram_post": "https://t.me/radardescontos1/244"
   },
@@ -1030,7 +1075,7 @@
     "nota": 4.9,
     "vendidos": 585,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/HgtHDg9q0wWuqHsxhRg-f8GsVsYPltAYFAxjDgpwvzGzJAdCjqX3lOyNqdNyDK8kv0wcb9bYQ6-geEyy0pW9ox4xOr7cnRjUmYSyuNlVMDsX3g_Zmp-FNR0m-MAbaF-xZAnWzbUlnHoNDX8ouMAL3JzQY6ed9lzEPhbNrpRCM1_dDlas47UksJXw0VJkL-APysVFPP0Z4aLs0qJPprqCnLufu6D4qt-vj7i09dLkj5zh-AydyCem1MhlsaDGGUrcucTfouZOjIhyqfL0wuoKfz4mY2r8UfwPdbn7hXGfwqp9q49KvhZbmphzzX36rg_tjKPpsbt4RtpR6yJRP2MuGw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/tYfvKTmHPH5DHKRJIQvhM_ndNmoTwpDTJXutw-4kV4_gqvuhQ3cvQAG6cAfKp8NOomj8JGiuRlQX8VtBwbxtetO1Eb0SJFgVd93-PStHrzLjNegwtIIRD_C2n_6XxOkpNmRttUJoVBBObwh8rHUewXzJvqrqymUnJzu3g5qI3u7SO4YqFbFWcITULAGPud7gVGRkTHkULrGdGayOpN9n4rT0J1gm72u7TEpJny1rjq-fZUw15H7sbrVwc34q-hMtflr5Gzrm86fPY3TFAax2HPyT3TFMOIVV_UzEBgaPRM6o9H-v6Oy30sXqjFK7dlJf97QCgrFUYHVrp0UJv1q4Xw.jpg",
     "link_afiliado": "https://s.shopee.com.br/4qIBtcyTvg",
     "telegram_post": "https://t.me/radardescontos1/243"
   },
@@ -1045,7 +1090,7 @@
     "nota": 4.8,
     "vendidos": 861,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/VWp2J3UHluGEe2ZxSf9obPqZd6m-9QhDwXQ41gdJdbgb3kCmVPzapK7hITdIO4iWQ0y97lipjan0fu87rOQB2-JqWa8cTI0zKDSVzt0rBEzo-Amq8sftZI8QKySpWkeqPARZ3P9jjuRp-ZWNBz6gxT8Du4M77jyUUQdGYzfWaft2UIsAxkbpwA-5CyANuM7DBMuaAKnR1z7BG_m2WAVYIjsoNE-Vq7wYb5I9vfQDrZDGcVE3UZM37z8jdwZjztrnydtpBF95uf2bhofh39JrMj4yfYDXvG9g_ICGc7PgM_LjmxO9dRY0_XrDmelc_0UffDBquVBHQfEtcmJkZSMWRw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/inZ1aek-ocVue6R7vkIat6gPCtyxmpcn7eHhaNAnFDunIuFqRRpk7w-ODwgoggizZpPv3wyoVCGjLfqCpO4neVmpNqfSueMG1zLxtmJCax3foQwwWX-CLmXd0pViJm73Eaq_xsURaqsweVjqaazzfmGM9HxByy3dVSPugIJ4npESvhmNewF58ZBMyGnKhQr4XsJWxRlzUtqiRG_ZqOOXUDXGjqnYPDcMjetIe_fLJyhkvWj1FKgJSeBnwWGXKfkngGa_-oXb-KfeKtA0WuSOA1Nqv9Na9PeT0-kbtlW8cncpQazOI1dqLZm-REugNc9lONixG-rYX6jq2r9jbstwKA.jpg",
     "link_afiliado": "https://s.shopee.com.br/LpmXKclKr",
     "telegram_post": "https://t.me/radardescontos1/242"
   },
@@ -1060,7 +1105,7 @@
     "nota": 4.8,
     "vendidos": 903,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/D1QNVWPHQr9xd52p2V4WFtnEfp-4It0UO7UQUCYwatMuURyVMXO62CAc48EIfNDMLMJyNPeAfcLE5BK1y_hCFWxXg5hlqHHoJdxyeW-hRm9ewmTazCwVeEIK4PieedPIHvvjD0uO7Fqjgr1zKfvh_OduPc6kHgJhRXfNItO6Nvf4JBlUORRsAXpoQZO9ZQZl8nupnZwweRoGMcI1WzmbrLKlHB3NegOgFGsRtC3QP2jnXyqFyK2KajjeFkIrNvIFB7TUSzjpsIt7bSDOMQwz-WuGryFkpLE1iVEb3v4p-D2HsxRFFCBPKvD2XIjVEj7bByJa-_yQ1fjj9qS997ZIaw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ULIK3pHsmyo2m7Mv9hzYnI71qp5FDwNJP5UQM_8PWA9ojCr_qgtd_7kHP0IAw94BwySpvjNPsJDF38hovkfRTwLdsaqdyr3sg8G1HcMbsd7rEjhuKdYGQWX7jgZHN-ZfTt1RHDTK2OEKmDq01tEVEhThP1zYR09ncCkjl_q7SwB2y15vbj5kpsNEfLv0VXFa8IkzPnA6lzvj6EiybU8ifC9VedIOrIMcSfG3CYYxtrukGFIgbVvkEWVwVzuEqm9i0ldg438W_sgpmIH2i6bvv8jfTR3iGoLaW_p7gkAHpRUEbUK-VRsQIwPdMpGfM9hoVppi2b5MYZNir8OzvNnWyw.jpg",
     "link_afiliado": "https://s.shopee.com.br/7pvnOzPlT9",
     "telegram_post": "https://t.me/radardescontos1/241"
   },
@@ -1075,7 +1120,7 @@
     "nota": 4.8,
     "vendidos": 1500,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/UNRsGKTmruBh7JEelWaQyDV5AecuuwFSrOuqmd0Ndzlce6ugJegfZO0ila4dECX5wziNKOr-DGHH1km9o-1pk4bz8uI7h-4ZN52pUXy8jgNy5j4rz57K38uHnglB7rKHpOxhNrP3Jgc1DC2PJGZ7m43GfhCPhobaCQ2eM57knTPRTBgvplMlHDsZP1Yg-g_Jkd7UsfrPUIrxHDpfUvjcuuXPIo3P-WUGwqFSC9Jf4ZB59xwEpj6fCszROX2yzZBjEYpgtbeOflRbRAECMbL3_9oA9_s8__i2mCDI_3Ct_LT2EtVegcXsBU-QHk3XDh2uFo_8Qir_poz35pbCk4Jpmg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/SmqXCZfBz50x3e1I_PqBJ-9D2jNBQ3yrnFqtKkEGInz65D9vgvBMUc7LbBzfolE6Oe1FcgpTMCEHnzSHiJwRQ-Q2jQzf-1EnCxdDtpXB_JpL-YXeXHV6RVUIdQfXyv0lI1K4UvkG1EGlirmK7GsucJdsnspWrAaTlMHYyqRndDEPCzltJKt7jB7wdN3xQ23YGaKtzVwVqHLvU31OEwjVY3coXyb7ckRy9dkb-vcVFfAPs5TPUZVWd0k0z1bRb5n73q_dk5iIFxC0o5n3J5LNDFdOfKQtO_C9-k53U1LqlwT7IAAPtf8biTtf6aKKDaJy1JW1K_453w6TK_sh9MIr5g.jpg",
     "link_afiliado": "https://s.shopee.com.br/5LESMHWhAO",
     "telegram_post": "https://t.me/radardescontos1/240"
   },
@@ -1090,7 +1135,7 @@
     "nota": 4.8,
     "vendidos": 348,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/slyU-x0C_E_JhLNzd526w6ViCYbAai_1See3iWz_7kGrRX8zhV0q0VW23_yajMRe13K4JQEn9gZcPxXeoE8mDo4U0NwdN2PbC5Sf8pacli_ctzd7BuwcPlOhbXw4qqAsQfQras7CSUcv8JeIbXkY7Igl0MviUdVsvpNw0ZFZSe-3B38bO1xSNLlTBWna7ZCzmTzu5CK5iFFIAuWxB2z3fvqp71J0Jw0eLpg3AqMnI57b19VM1oS6iMurLlZtUM54xlSrv8Mkk88Muq7u3fvGP4WAYWmQyldnViWpaZ4C9wHJRN_sT5Q3-ia_GVlhxz-ZI_7a2K5HriyTr3WeWutybA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/DP6_6lnZ49339d8xTiV1CjAKEKwT2djqekjXiv6VJdwY8apFuCjebVkvYInCuCvObIemNXiYVjnc2Cbsm313bP-GIo0EgZk4KpsRFY4gbA-L6C4ULjyDtVy7lXbT28vhL3TQgfgYfLoJYX7T1HbnRFDhUGKxyg7qy4ZVF2La9iq6pVvFdjUR3Q9P7KDD1FNE1eGWU70ucgVcrWE8HPUF53bUB7uoqAtofQvr7spq8yOOaC1YS9gIGXD3j6KBRn5rosW5FmGIeV1Q_x06i_ghSsI-m8nDcgNdn4CPt9xlC94bXt3gdK7I_5wv98Q08NDnly5_6DiioEE93X_YUaGndw.jpg",
     "link_afiliado": "https://s.shopee.com.br/6fjpsblIXe",
     "telegram_post": "https://t.me/radardescontos1/239"
   },
@@ -1105,7 +1150,7 @@
     "nota": 4.7,
     "vendidos": 955,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/H9HNDDM7ixl4FV2skHs2rTxX3SOoTZm8ndWna0eOHGzxQBvARD4Vyc0LJHalhwt2eSl5pqtzsM7hOaONA6fr5RZEbS1JLo8ov1FBHmiGDc9eeyb-XZj41070jSHn0oIet9UJIWDa6WUIWcqM7W5S2k9Xul0ZAtixHTrOGRo06-cztMwAHM3wZdbYFNzy4yEnnzfXke9bUhtDcupZmOzdHdzZNi-Z78jiMNcAQcUZi5X2Zn5zJXNYCHZXx3x3LKE9rkdl-VMh95bMcMwzgnA4-OzKGSUBm4TJr9K6rqqzfzR_fcfuK0u75iHEoHmw3y8dXmjJNo-2cY_8kM_PqSXAOg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/uQt0J71AgX32m0lU8VxXMyH_-1XhadAolnJKWI41WYt-WL_kS6jvZN5R95KF4d_2kJ5GdEvkbs6HnSz4Kudd8-QdGR9GQM27aPZqtO5dIi2tAZTtnNsPiO23AxBlYjcgJtXZB2cR6SmpNtJnl1rW8AlnVYerjNqUrUXAP9a8oQQq5wceVDWJ2cvVKlD7vtUG0TiFkEdPp8VYZFO3PNGxSPdJ0HOTtJHPpnLjPgdmFqswFrDtJdWkuhQRDrxC1YRWROWMwxDxqz17MA9ZqbtsxtNg2tUssgHi35RL-VAhp_K5Xi4HLnSlIGJoTovKXCt8Z6rxUGpSj9_PLlFUWB-_8Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/AKd8BEUoxm",
     "telegram_post": "https://t.me/radardescontos1/238"
   },
@@ -1120,7 +1165,7 @@
     "nota": 4.9,
     "vendidos": 3210,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/vqxPV40CvW-cwvd2UKWX1Zh_Zs6cOBbbgOMug3Tb3vDVoW2GOpmn-tN8vn9Z4YjJhzn9lAuoeW_GCMnNJWcoFUoytBNYlqaJ37ZO-5IwwTlQUdJhfNss-YlaFZpqufElTR2-h2FboeVZIz8oBs6jojj1Ww5S8e2Hazw4B1N3CLiVv3k5RkiJIoNj6JF75LGZ7AnAvyI2r9H2wiGxoJVlbZsoiHh-ZvmlszXOxW2ZIIRwTIsJBNm0cb0LpszOCA1tGOrfXA2CnRU3MswRg6ItVbyFVCxj4ROxrzd2tF3Gzu0UzX84XQJ3b8k0LRNxA7oLCtgaf7tWjximkv3NsFvj6A.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/g3zOsY2Ls2X_DL77c54tcUUtvTnBKI8l0g_KELRpPPcYGml20p1A7U-d6YtUr1bpi89zqeFjDX8jjWrUcpObpsJ-4wDNh5OfkhiMRiybD8PhdjKFf0M5AvRHWOtujGPpJCtknn1CcQQtgyukzCPcIx67w1s7rE9tE58cKBz6WcjR4WmD207KScMklFMKYRY1KlcMlu13dHW90HDVEHZaA2c4kyC4H7V42mJZWUxNalKYD-xH4ogJxsmREVrSetT-SDonsXlWi4eEbO55HLe0LAR6OFH2_ty13esv4-BNLxQlkFJVBC8q0nFvRTXSWO3T8K2YIWxCalyFEzo5GRrcjw.jpg",
     "link_afiliado": "https://s.shopee.com.br/3B9xZwXWCo",
     "telegram_post": "https://t.me/radardescontos1/237"
   },
@@ -1135,7 +1180,7 @@
     "nota": 5,
     "vendidos": 939,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/k9aB9BIMFVsHEWjtxUpGHasf6eEMl0RpuLbjo0_es4sxQhHQ5T1n_M2os5nJtr2reC3JTEJ5pQNf7fTEbBjgHCY7MwMXY_Ij62Rkw-bCnKCErpEXz4wZQYlXMiWMMLBxLiW1C4cVokaQMH-QHcUr9gFB-6CSR7jrRkzPIfKb1D66EyDLVWinsOPBTLZLdGRImC_PVQb_BM4FKadeQIPPfF9vy04D5FrwlIP4Mgpvtn4neWM2CkWDJaGKWWulobpW9x_AGLNt3E1vN5vE_74QuDm1-Bw3-tmhq90pEstIeBRoe1hRImNl7Tk3wpjPgYPKNb39Y8S6xO2StCHYAxA3LQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/qgKNSj_vmPU0Y88BABlXQpUE256Qi-CiQGyEB-e_GEj_LWy93FUok5zad8lKqx2Ll56XIMnOTrwED2MrL9pJ2HCSiXNHURsxz6NOJQslkGJf5HNss7MZej1DtGaf2QlYY-2u1DWkWd2v9pNzbCxF_Eygoe7c4lAo4NYe39_UBmhdKFkZ-8IkL9f96z1naLrOdcxSz4DMKaKl2uv8zizRPFxzpkjDZWVPOnPd33Gb_Q8PsaTtjsTyuaN7e0yDl9qWSr4BDlysGT6eS3WX-5H7_Qm2FydiEgMkhXARx1B_YfaXmn4wMj4bGZEPxxe7W0RU3XSo-UiRYEFew__1UtHgsg.jpg",
     "link_afiliado": "https://s.shopee.com.br/8poKGE126d",
     "telegram_post": "https://t.me/radardescontos1/236"
   },
@@ -1150,7 +1195,7 @@
     "nota": 4.8,
     "vendidos": 2318,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/viqlAriOBLuOqIqAmDYFOO3Shq8Br6LArl0T-wN97Vq4fVPA6veiq0R8gXc3Tzy6PSu9ICNK-2YrjPQZbK88SNH53Xs-XkahxqNmxxQiKUH1qtXi366i0XmqZhB6rvwwlhX_E1DjmeBnhyCoOcxnS7qztLMUctoTHRU-_BIS5gXF6WLCIzJ4ZEtIsp4L7tfmz1bo6sYLgS2IvG-FiNDZxYp99YuQe1feNgbadZGHmoCZ-zjgcxOZaqfpiZO0KsqN89aWaNhrAWaK8AYSf8DFkYuWC9EobIocutgnF0s1xx_Ai-1SFm86o3mZNamX56DUjnWPu9xuyV-2pRZqRDd7bQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/pL2bBgwuGRmc3IMOePDT8Mg_sF6Uj6aZBVrdp_aq7gZJEN6T1af9DHOmi3Dx4bybeTmTFU2FkGV1ezNM_RyqmXLNaxfwklbpuwFuGW-WidXbq4GVomjPCWxnyuuv2vJEaAGZ9Fd01q9B8GUImc5P2uqUwT2q-c7K4gtwWHrBjd5_A0XB5DnXGDrk5tZLVUJjXd-KZ2jdTSibwl3ozUGgx6oChZfVB4UlXkuxBT4wTLKEhtPDO5geru-aRnsjhYTKPdgRfZPwz2aKowcZ1AKvqyP7U6Cm9JRVvAkaWLX7eeW4ofg_os1MCH-m7Bj25tVal_RkJJVEygmMkI3lV1HlpA.jpg",
     "link_afiliado": "https://s.shopee.com.br/2VuGeWcwaY",
     "telegram_post": "https://t.me/radardescontos1/235"
   },
@@ -1165,7 +1210,7 @@
     "nota": 4.8,
     "vendidos": 861,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/B3ZmClqOz2FLTr-I4k9vjOJL0oPsi80nJrz1AdbnuLWpT9ucWoZeLPyJgOdZBWY-hKhhYYxQ4dyqaILMYFu14SFqGjfpKydG3EFUQFNeKKk06VJ50IFWZv35TguIuFXnAk3wftutjIjCc025llCu5V8kGlusB2cDE6PbKO82NzYYYVDljh8tWb7l-a3hCt6kVxBaazC9VqZQldZajw9Slw4nYd00qkyn4ybtyJ0UB45i8lqi0raR4Oox8kmofNjDV5N4tx0Qa66Na7vS4kUqSH4acQTLFW-cXEar5_zH_hDfqn6JhqoVsECtGDHoQ0FA-UGz8tS-br8neqEf0OsfdA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Ij9j4y-r-qATIK3ClJSZMWhNa9x4uNsN6J9lRxPWjTCKGa8Xx5k6xovQXYyl2XgmhNI1X1ngC52NPwgZo77pqg-WshFvrRC05qZgrawLqIGpl7DQwRo7GFZQxxQ9aOYvtOIgAFqdQQnoe0koff3ct3cTOdT3Y7kcB2dHr4gMdOIV6wVsXYuVyeaIhhskGzact4lneqSGE2n2zl1MxYMK3wpUFYZ99XEZFxO31WLPcLHyLoai1InO9LoWjCyI0pM4zmGvTfaQ2Xz3rBqTInXslif8Enc1NUPbNMI8ZHxe1y3ttA1fzhcrgAmR2Z-DwV4_RjWGPw5QbaYba9uQizfMfA.jpg",
     "link_afiliado": "https://s.shopee.com.br/AUwYBBVhNo",
     "telegram_post": "https://t.me/radardescontos1/234"
   },
@@ -1195,7 +1240,7 @@
     "nota": 4.7,
     "vendidos": 1994,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/jmINja8KaPLYQTwR8dBvlqUteeu7URdm3lat58ZS137ZyRXYJwCEuohRnpC3H1mRhda0w6wqP2T8DtCUFcAN-tegH8LO6Rk6tqtHEwa3ZP2rpFyxrjrZroqmv3tgtza7BlVGaUSMzZufiJwyjuekDM9sURNI4JN7qUcQN-l_1hCgeU7F2_zSt19_rtPAWhQfAkv5IhG_u5xuovD_LZtn5_fR1i7JoXlG4KFYpuq7VRCV3k51eWvoI-Jzb_oWvafQEqwWW1EiFXDrD2nUS48QJtnSIgcid3t5o_aeoIEfmDCQiIQ_LHL9KODZ164EmHQZF6GgZkd3BGaumwkTdtBmeA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/WY3XSR4ywDKLnDTrUDn5Y86JsbQqHdeoH8-tllSflMxOHaXzmxYeR-YBeGfcMP6xQs4-TK-ozz-OVx3Y-UeW990Ow_nHC3rxUAYUxsgN8b9NcZ_9u3-WE9EBbDfJJyulH6C4kmDEynDb8_kW4qES1WVecnZYeDkEkqaJPzLD2y8qjh5Tv8SqBu6CGL0ZZkWm2mQQl6jFIPVLDG_9NUv1T1kep86x3NFtF-DzF5gDrD3wzITx16jbzD9ze4BMbJ4gF4aT888p9NO9vxg7p5l-JIx3sUjotSgk2Dafqf58nrpR6aTtmEZ7sgeHzpNuAPsyk5A8L3KsIW6xMM_mE4u_pA.jpg",
     "link_afiliado": "https://s.shopee.com.br/1LiJ85M9zK",
     "telegram_post": "https://t.me/radardescontos1/232"
   },
@@ -1210,7 +1255,7 @@
     "nota": 4.9,
     "vendidos": 3405,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/QxadS4AYDGLIDuCBCcL_TJoSDrOkkZPSDr4BOzxwLnzP_Gifjn9bUYx6QtYd5Xs2kyVCYTiCo1IjW34EVgNYGKXQ_apQaBUJwyZMxzj8jUhJXPlR3vBIFgxD4G77pMREinn3pl2eGnYpsMD3FSYcCf9o7muTbxCj5SvGeswkWyBYcSEx_jAr6g33yeIc1QQS3hZuw8bY2SnB6dtGuoptZ7bZSFO301Dl0JcSiJ7F5eQANmunJlV9nVk2YWIBKeFDf4JCgsKujlNPCejYeIsimMBfKU5ej6hKv2H6bYhXLY-05ni-Wu42zSAHqrRPaBN-2Yy9JDwrXNjpATOCM8wxeg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/TjUYU-dZ4cdKAN2jkL_AlM_R09LGE6iE6KjaKqyEXv4wFO4_h-1kf0QQdNN6eff_H-3PD95iuzyoOGRARMe6nLS5B_9FYO6zKB7IguWpN0Lfg805zpddc0tkonjLIlpW9bkbk-0OfDD1YbFRi5c7QzfZWT4TJ_rcm-8O5haRKgWXalRsnaf8sBkrcVZGDCrdiMlRyyb0mSN0jWldz2zEky_m0AWG0U167f6E0g08RbtQ_xf7or4qNnQz5DSK5nQN21OZC5hKPvUEIHAvstDs7TiEH9-kFZira6cg48mtbmYYazlbJU-fx-ZOxPGwypuMgYNbUmayOBLpI6rtDJiLGQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/1gL9SZnVSc",
     "telegram_post": "https://t.me/radardescontos1/231"
   },
@@ -1225,7 +1270,7 @@
     "nota": 4.8,
     "vendidos": 1151,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/t44swc804ljFxZ9J4gEyIfdTX4fwYYCwsUmnNZ_6dDRC6L4-m558MFo6GOSGFGdksTBI263T-eh3xicjCR5dHU7f63mvyi2kcKwCWp5WWYHZ9nV5qTJKKlydIs_N4j3YxIWhh-LlOWDWYhEUr9a6JWviz_6a5WyI0l7WNEQQfJZe0E90S8NqO4jryf_S2BQJZ5cC6BH3Mx1z9zHZ5Yi0-rZmvulWgT_DM9ofvpGrj5kSiPaNc86I676rmm7sWbl83S6LPhQheHPjYNWhMCJei7jL-qb0AUQVxTdjYhGyVc8tsqJKj3LcZrLpsbWAIseYPcVIxgG2NnnZwygWMLa-JA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/tC3CykQDzBW9AxQrDHDjlj8Fy_6bWxCeqq9WgeVt8RNUc3FGB4-qUzhny4jEH9zm80ww6_ClaT1tlTHUFJbWmsbl72Y-ZDEoqwNwBLcvsJmJ8m6XROsj7BiC1uD6Hj8lhs4tC6ud88AHvWPxV4wStn1Uu2gwMPCJfNFLp9Dla5YUtfGi-WMw53nJ4hFfXpkiFvg9d5xDZMTZ1mvDx2q2Ci-t5Sirrp2SVH7e0WHG3QAjDpwiT9MGC4FqpB5UZF--fMmEc7SVf5iHU-BMoBdn0rCWMth6rfyJ9ppAcUPAxSRWK_SZPD5_FqDXMSRoUb2YJubnhgxoCcfO1OabVF3yNw.jpg",
     "link_afiliado": "https://s.shopee.com.br/9KkaWXvK1g",
     "telegram_post": "https://t.me/radardescontos1/230"
   },
@@ -1240,7 +1285,7 @@
     "nota": 4.7,
     "vendidos": 1166,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/a2u1TZSsWY29WeW_gCA3srgqp4aeIpz_DrAHu003gFT8QQYAd7OXXzEGWHxb7bACu2FBjooI2xu9eLiGk6XdhuT737Ms18V_bVV0W-cqUqd6TC4JUw7dNRraFSt64_1dNitE3R23jbde90PRvYVwrVeh_TVtRYdVv6oVnxjOZDIih80RsdESGoaO_2kqdWWJSKbyHg_48hCBR_K-M8AZtcrq1_A0Z91ju5-s5apLtbKPHbQWX05xxGr9gfo-y0-lO4gV7NatCBJJ9qywV7m6m6W_D2QxI8W3dKYOdBQ7eB8fyacqnwt0EGxxuQio4Ph3pz8BJXxc9On7Ocs3AhHyhg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/vMjgeaOOW8TBCi4fNg7598tmifVWuMAtv6Q_O0fogZfczJHh4nYBT_b5VUvdjz__PGAcgza6-mSK4uD7BuuKX4GPmqa6jg20h0lBZZkWjyz0pcMXSbbhehWV4U4yjDFEIMrw8kv4rfk0x1qEVOS7OqoDNjzF14UktKY1qx6B-EJHHPWly30FvR0DhlpofC8qiBTOYQ0WK50q4kwxPZXmzYzGNnQfT1Gu4_aE4hz9PNdTLAjk7rnZuumUwlQWEAC6oIpRGgjLBNQt0b3gY-kUludAcD5mx8W9HJqhfr9ZMKgW4Al0KWT6p4vMKUI_t_ViewhA6EhQVU3kBcTkuDXGuQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/6fjoYtPtha",
     "telegram_post": "https://t.me/radardescontos1/229"
   },
@@ -1255,7 +1300,7 @@
     "nota": 4.9,
     "vendidos": 591,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/lqUtixeKUhyqIW0uUkunDFMdZYtzZSctHs-KajkngKbNI8Tq94E4wlOnFCzf1-gfhY46H-aNDzAAX1OG919ViWE7UElD3dD27_tnYMoU_Jn7IE21yaeP_b3LOk_eNT8pV6hEIF1QZVHI6dDx_RWJffjZ7YCLV2pL_uz1sp8XbNkWWWfGfOI1W3cRro-HHz-r-bCnRblSeV46bcLWFXeT7DbyuO9t5Zj2TkMeH3-5rbcycWfpt0YaTdhk_Msr5XMfZTLNhI-dRlYbFaxve8o_JpY-FM4MDuUiE8DJg_acIJdmVSDYIfKEkMokoXQS_V4U99sFWGly393q15bxe7Wpcw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/hzqzsrErwStulv8-2a7CK_cJE0Z5JFijUrxDQAEFD7CNFg0bS_LffL_pLdmf8SWX55NCtq5OYb1MkWmxWKBs5wk4JgMhvz1bAbM8jg1TSMkSohulWMhjeQ5jdkcpodKHwde18kQCREQkfJ4XgcoLfmDCkhWxUSzPwdDh0ffghDUqqexLQYIcAPfPo1elKT_D51_fkvVqfKpLT9cLsQX9RFcv-luA0wv6-b_yD_boUBbaU2OxjK8Y-nXxXVZHKpMQFPUIFDXpOkLLQk5D990YvYNfBc4yrmb6mBc_HstlKOgGnXPDsD1E8RzwmN_oSDnCXMDG6WpF6Ej6NsDsjmNyDA.jpg",
     "link_afiliado": "https://s.shopee.com.br/9KkZjmFjjD",
     "telegram_post": "https://t.me/radardescontos1/228"
   },
@@ -1270,7 +1315,7 @@
     "nota": 5,
     "vendidos": 1300,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/kU3F-iizGXFwcQTbnt9cjvZxXve2lKVaCOIAeIJOZY-FJwEejWC2Y10ptNIorWMDE2NMbaQ2Cbd18Jk7eLOccPs01fp9Sknbc7n8vVfIX7M4WMbsqicW6wjlUMxUWQ7_lXXMdWJm91koxO0-ORSrqsHZEZixyUel5QEUMNiOj5s9itVnDgnECqRP3zIr_QZyLGu9YomgXnuF1b89TDLLs4ryBkrzgPtus9mT4WroycEiIOiQGJ1PR7nBM_Jz0gj1f3LXJ8x7GACXnFb5PJBsVRcL1vZ_1AKf6oF-4UIOoxwYL6pe9nJKUW76o9cM_FPrw9yBa3ifPMUWHFh5zRF5Qw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/MCEaBc7pt02nLXyex4ss54nNRJp4RLZurINB5J8GsvvMrNjfOxZe95XweqY0dzypF92J5djXcoqMjqPvz3yw9Q1_vYa3MmGUsa41Be6LyrZY2tYNgIcTHpjTqMmQ5yyS8RdHbDBbX6gD4pqPnJpu3pj4qF4WppGEHXPMU8adMKR4Q3RuDybrzfS9svi8Dvo2IBfkf3jiwv3dQjwifdGtPYapgEWvtyhp3Ba05rdJhJeq_6bv4AhLNP5A4UGekaQbnaChBiP63L2rfwerjrVzY7_lizbLkaXtJMF3DWI3A859F_gwBXpuZYGhrzbNpbp2qtRRivlLF4zdVa3BHJIW0Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/5frHJaxM8Q",
     "telegram_post": "https://t.me/radardescontos1/227"
   },
@@ -1285,7 +1330,7 @@
     "nota": 5,
     "vendidos": 4032,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/jBrrOdp-v8UVK_KxeE_Ty127yWxZ9Epokg7HeLwSObt-rYPdjnoGLmWmUQGrgxu0SOBBRWxJa8XTeKF70l2q8in3J-0Zc-WI0IniYSzCGA-7_3C77RhLVIBHSGymlcfxc-V0p70PlC849YNEunFy0rhh7ACZcoVb9YV-YqwnKaImqczFMTF1CiQrLmPQ-_UWuNJ5Y1DDAGj2-3WLF8tm5psEoL5UWQe7RBNuCXZfYwoeMBwKe2oLiIbLPuuzpleDH57Wl7gA6T1OO-MPLUDmleNeCFliFVOQrxFU3qbtnrlv6uNM5cQiZiE7zox4WKrb4NxEBkqmynlMA_acpku87w.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/MfjLi81TXilf767RcLBocNU_3CWjSXewAzsGpgaoK96rKBUUwYfAFmyXMuXb2nomFW96xJixemjQsml8aHBmPJBtYPSGLO1sdo920lZTbZ7PdpQDHuZjUwLJtjreUmS2G-6Pp5Q6feXTqZjjM6pXPPRV3U0OZaRtu0dQirDAhLtO3wDJgJO698yIarwnpH3v2VmWFp4gnaq7bppTrBYY9FVgRKxJI_JA-IdlDbxAKZChHS3JTwqfH8yrGlykXg73x6ndJZCbKi4zHSkqcr5AB5ACUpfUwpGYQiTnhS7zmHa3raLcMqqvek3D0PBAPzmAiJ7e6q6rHsnC3ECxBdShWw.jpg",
     "link_afiliado": "https://s.shopee.com.br/1BOrxHoU6m",
     "telegram_post": "https://t.me/radardescontos1/226"
   },
@@ -1300,7 +1345,7 @@
     "nota": 4.8,
     "vendidos": 743,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/pnijf_LqI-la4MYDko8Qk2OGlmarxlj37vA5ATZJy3SVsHVCceQF3QQdZ4UOlsgrXWvGzoGu9Xty5C9NShIfNSuPxtNeX73UuTMVylP_YTuRYqrylFnAqbY3G3a022sOkS0Z2BlPQJw1-2bPS1MZKPKxZ_krKbSwg0LrrgfFEKE3w5vpllq85TrH1YGDv7eCrnvFlFjNC23plT-JVE3zkev0yioZZfa4JfSZ5WbhqJ710iOeOanQ59j7NypoeeR9gucqGYTEM1nY3KBiWQAnw8T7tdsy7DaXKR_7T9ULbUYR1MOTEmqEbuNIhFe0Z7OaZ6JFKtqZqBDmeHfFCoR89g.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/rCKHj_VNOyOcpr7dRe7PFoTjZuWD79ab6wf9bL1kkTOD5k8XWXCA5TlYL-UG-8ZwZH8wjHRelIHgAdEMgDfOZQPtYpzO2uzNgAfz2KxkpkSn-rBZS3ow3HcBH3GssnOd0bEiWHEAfR9sU-6Bt6qZ1mw5wrv-NeNqJJS5ob3AbmPVjPJdYj0qZ-3yeYuG_0rvOJAwUtRCMx9j49MaIMOydRidno1ZtGMgROvS5d-vIEm_nwZGvRvL6FaSLeFSbBggowQK_7RT30MRNdLZQ-e-zz9dxNRncREIKJSPlJp8tXuuSD-kZ-QWl9LMKeoZEaeX6w04os3GnhtafBCluoV9iQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/BWKggt4lT",
     "telegram_post": "https://t.me/radardescontos1/225"
   },
@@ -1315,7 +1360,7 @@
     "nota": 4.8,
     "vendidos": 696,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/PZc61mekyFMK5PEEL1q_P3B35p40nqtU5huLHpkE9xTSiY1ILSpPO97eX5KyuBNyVzc-J1alZP1CCWrjvsmGn90OOX6GIfql4JS6Zh2VMshCe3vLqnTeEkYVutjL301hELr2L_Et6KCc8wi1Da5eWsGlk4b_OuFvEi9NiizsZFCYSff7VSx9cuTuFpLZWh0ojTz9vnDeVq9DRA-EJgw5JT7yDmjNzVC6ce6JmE860eCcPD1-_Xvgn0ZMu_DILILsM7fHktswd_jNxyk1lJm0PS6WYOOqC01fbF1OLUDN1j7rJYMUen_DbAEIuOTZYCSI1mlJG6vh7a8PvCHLqmbAiQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/OHXrng62sMfe6hXsOxcjMdhTdnJY5Y1F5eD8Il-U_9LEedBdu1JIkM-VO-Q6U2PRxt92uv7Og9PQDD7KsmAqRwwRMusK22kl892_W84T1aaoSV-XVwFu5DzCiZORWBYDoRiEdEDhEX_xssm0A6XtrbdbrVPuIAkqIa4ztU3UoXKC2F5799-LD1tnxfY3xnB4LGA3mskKRXMKo8YqZIxe4ObWbpWdOARZZNq2vmpIRLd-ktwvEZrT5aX7xhQq_heO-oZskNfb4bjiugSsp4AdxgK3fozlXezA824FvksKjbEy_lADjLueVMB5I4uZee7ZwBgDHCwZgpgqiPcBV8BQWQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/8poIwUxZ9L",
     "telegram_post": "https://t.me/radardescontos1/224"
   },
@@ -1330,7 +1375,7 @@
     "nota": 4.9,
     "vendidos": 873,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/OnBFPqAXz1jCvPDquV8jyxQoYDa2dDYr4SMPNnp_dTNDZwykEQ1uL_XnIoAmLcpwq6EVtO8juZi5EKBCh8JqGayAVVGiWM0vQx2vLy_IENzYXb7wIH4--G05YGBX3pOrgXqurMw5ZW0hHv9pQRTX-BHZU1gFDqkqLz8n6JrL-NCfVkU-ptJhXN_ocsPYcv8-uYjF3c_APiEsXWP5HoPlRp1H-WI_D915THff5ERUONcp8XvBj-lPQvdZaTkc4MgV5SFyhULDVWFanHB7IgffyUH1erJ6wgF-TfvgFMzNqI6kaiHFrWfL_6VJCvsj_xmkzbSCEgWtRPkWV6iDWgWBNw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/dGxetYM1gTFDaM8axuDvaDiuxbhI9eNhG4WM59wthpdbGrUgBFebEzEkPyP4jJGGB6Gw2jDc4zYsPt0FOGzYFKSIgSqCUr6xuv9esu-p7u6aRxNyZwejmBaKlsEq2fOsd26pauAKfTfoLs9OMfQvHDW0KJwrZCtzrEJ1p3kfX9-kf7RhDqHCXxSZK_NZtoxgxZOw77cdZmyPc4sGZ9H5ViL6MLcJco9ZZeJqnYTCx-eNCPDsqCfoYjgG6AjdrvPaO5LQMdTEkpZzaMzVudmryhe5W-j9XCNoAS_FIqF5YOO-U8R2RQeAJg7OwjcGPGMQ_svG3h2Kbpl3GbRSmZFFuA.jpg",
     "link_afiliado": "https://s.shopee.com.br/6fjoIPBxTW",
     "telegram_post": "https://t.me/radardescontos1/223"
   },
@@ -1345,7 +1390,7 @@
     "nota": 4.8,
     "vendidos": 719,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/QdlRUS1XyAy7D7YOd7D43NZvQ8_T52zBPraiLaA1w7gCm8R12TBpccIyPgihG_lrzom-UIUl1rjRGwC_jWzEcXs7gqkUR-zzszoawzrncS4uHBgbm6-7XGazpakP89oS1PvEhZjolNXJjTmMhfXimHGRL7Bgibl6t8ZVTf_l2R1s5T8SDgLHYJxaT_Npl4cJsWixZqXi3k2OfS_z1YY4uUoxqMXcjgvuk4JQnj16m8XyrEoOb89LnSajx41fPltjjHEKJe1ExpDJdFEsJ2XNaVEuJN1_Q39HzjK8iSu8xF3p--VGCRfN0DsbH9XCuK3WTLlbnbnd6EXG6HpMsHn2kQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/EnD8zFDckUgEiiRGii9pkreOVngs_ULv7P_XfyTD5YJ3-Je1lcaZQoyzkeAQS-_l1_oZmlejiu9kcjCw7eYBn0cZbRaKfh5onl7--VcK21km36s-7RQL0uPfV6P74-6cJNktePT0sU3Z3f6brotkZ8VfKcMy7NPgmceoVGxYiwhCRV_oFotB0EL0tS35CcuDwGii1Ma9M59YoU-kgXXON_97SHnui9P6bFFIDP3_EF2_FdYiUoYKB8PLt8Nc_UMpqAq-wFrLc4FgqOZJTwjMHdgwiSy5xWpUEIIBrsYHkii0Q4u6Ek-ZaYQwLKxCU_nvTzYThkH_T1dtJ1xjXOcICw.jpg",
     "link_afiliado": "https://s.shopee.com.br/1LiHsTq4uK",
     "telegram_post": "https://t.me/radardescontos1/222"
   },
@@ -1360,7 +1405,7 @@
     "nota": 4.9,
     "vendidos": 859,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/wBFlyGzlS4WTSY5tnN0rOoKkAAe5UqCLdEpGxAMHjA4AMFQxpzw25zCi1EmlX16XAPVmIFbSeLeuOKqKeTQ3Tr6R-4eme17UfAMfhzDGT_7oQMnt_ZiJhs15JTKGWZ7MeU9xr2IvfCjWz8a3mgHIPXeZgSU4VyANrTcvvsGfAT7krkl_W1I48iFgeOrBIS6DW3JxMdDUXCOdyPnfRiT4KRdxdFP0VOu-yQe3XGnsnWtoh9JpAvoVEL4t5PoP17ag9kDxk5_Fs3G5-MEXqWFpme5eZ_nvsKn8GZWUsXA-b8GiHrwUPkGHexuTMdbPfHG8yWI84lf2cv5as8bs4ZGtWg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/lrIWpz7jrXSOQfkmeVUXWnKvzf40DHodSpPVjFH3oXc__HMlxhh-TJb7Vxm13XhpnKxW9Vt1C62b-hVqXD5nQkpalk4dpq4QtLV7shUSYEwk3iK5fxbgOgx6YmQwMmaBJsAAWjmb2nLxewR8NLjoc1Dxe_GlIkRa9oqNrFnz9kv9dYXtBOqlww2OG22me4J3cqiJ5fLGjr6S0QGprjj_F4PLI6d5Sy99-WO03dm4N--im2-cutLtbPgR1fj1gnp-eSdcgIaEgslw1UGiZ0UXPlylh9qFHuxSHWn-n4IISTJBOy7fyvapTV-tUDH6OzWuIWg8ZubIS0Sgz0CXkxHPRg.jpg",
     "link_afiliado": "https://s.shopee.com.br/qm1DR6zCg",
     "telegram_post": "https://t.me/radardescontos1/221"
   },
@@ -1375,7 +1420,7 @@
     "nota": 4.8,
     "vendidos": 3208,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/l8PH26cdovH4AP_4mKGgZUq4XtfKY3xVSsMID5mVlDZpAVBaZTh44BQc7mKv7kZKE9OVdzIfokrisShiyjEjFAuuVsh4uxu1jaTXf2sX8CbhLeJKShjipdLcJk3kdGyx4e-iNZniRJPzxsviLSrFTNUhcUXIlWfziOGM15sKyf2XhrS6D-dD-2BmGJarY2QP7h5b081V6fjHMl84SKgb-EuBNQbBYHqSxtrXihFue98-P6TinqIK1pufWVm7ciAPhLb2GGsBTcmqFoLQSeFY0RrkQ88tvtYfaF5xJ6ifC7esTw-dFOEKkEUTC5L1L75QT8T2b3EyJPFc98BtneDpSA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Y57Fv2HTOjFNSWYJ2WsgewsH_fFd0UTiuawMOT5f26S1YBWgTiL-_N0ep16BoJ-DHmQNMTJsqOmT3R-Tc1xMuRuKE8DvP4WtkayfHcIN_nSt0IhcfovxGXkKJrYn4ayAbn19Uf2Xve0eaDhw1eD3ieXp6OiiEku8j-IWZRUay6wpsaC9bS-vDmkt3ECPNLmShk_5JX4r0tfT63p3nCc5ry3WnZ7DykCM6L9U22NNRuGP1fYQM-6Vomj-LLNhGIzdaq-rNNrHOPdK53vu_BrmMJ048-by9CCdzXN_NcA9n1n42eLfc1yh2j5OHF238KyYSYq7InPqv-P2dvxbhh4o_w.jpg",
     "link_afiliado": "https://s.shopee.com.br/2BHOjmLfHJ",
     "telegram_post": "https://t.me/radardescontos1/220"
   },
@@ -1390,7 +1435,7 @@
     "nota": 4.8,
     "vendidos": 424,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/pntldhJUwtqkvg5Aok-HVo_244oUvEUWIYvz5SXg0-Z7lWONb3p3lWjADO8_jZ_OocVOc9Mz14Rc2OtpbazUBHCM9gKOw9O9-vUb4SuQ_migRD1VpWS5lNnI2jB_qqaJpLj4VNW7eYoeNpJvsX6ZD1OdCsUbdRhUk7rLZ8f7ZcEcpJIUVioL-jjFOfU0XRgZ7bc-GRWCc4tywO_ZrSUdziW1eUEiDNNFmmjZ4St-mr3OwvxEPbJwZqjCCERLGll1_ZyC-4XDzT0-1mYr1XKz-b_zzcppsfevho5OtiNeIOGF5Zsy8QMMfYtrVVcOQzhCDfY5Ep4oWiz7GFjDL0bBlg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/I7qofYiyHxz76lgJnNz0kK209Go41ljXHTLEhihIrwYVUEz6FjP1tSuOR-32lnvllZY9cLZobZcm01fOSdThdkXMnJfGn13fWXPkRDl86Gye49yLhOYk9kn7XCuMW7nNntaU0X3gUWEgvkCYlo8cqJuEs8HK9bHKMi8jLIqRZSrANVixyo2jgVJg5ezOFPchum5UyYEY44-JKwJ1zUs4ABtxr10eb3oCTwqtOXJQiKsVzQ4OPP39CcDNFaVXXM_pu7t6C-KPcKAloWLqSVapukIwsrtIlzLtzpZmv483wN_YF8TRM4EfyPvv8AWSszeD8aecwkuT9XTbF5G4Q4h-7w.jpg",
     "link_afiliado": "https://s.shopee.com.br/40j2r1UAdE",
     "telegram_post": "https://t.me/radardescontos1/219"
   },
@@ -1405,7 +1450,7 @@
     "nota": 5,
     "vendidos": 2651,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/ezHQ5j4ZnAlLnwFt9DfzL7wuZefOKB57WHDstFaS2W8w06FWc8pmNNt6ApnrM4UohoqDQdDQFdSV0G0EJLegKE2PtmlGl4n4tXho9X06Bvr9eYpxCzXtPqCpyVVnRDUs9d0xWtn0GTo6cgyblDmcBsp1C7oFPLsLhRo3htOhFnOSThlNThetOmXd3mG__rSRNfsyuCE9MOtUDZv2NzT_HdORk906rJNwaLRT3vppkQpRy8-_a0DO_k2hm2AxMyrLTMaD0WmCZ8hxvyJpJ2SOczZuP7FjKmXmqhH5lH7HQFfAURyvDGeMZ6OFK2DpnHo8MgXbW7mwSPPcIR-brnBBBg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Qxwi4RIdrbeaY5d1kK7r9dvtDsBVO3Hl15oQr-jwy6OZQSlA0-OAw91bqUBKMMJ7LtlMNPMz54a93u4dlBEDHV0xxXMw1_TP7JrwAGgeND2M4t8uzKTHvqV5J-XMptUQIyxKlaJvaf_METokMIGZNgN4jQBRp7bLLNvvxbz4y1IcvZ2cuoxCpUbbeo9lHb_A55TnyJSxKInF_-Fe30I6tXP8ZeMTX2UHW1XNacrdWGsKzSIL3c4veIM6k_1tjTP0zB96wRitLFX5a2M_Zt8IeMcPemXOgnwAMOQGSqfFB0UF5fBccpGN4LhYMTqRW7C9l85BCPJtoTGE1acmrdpUfA.jpg",
     "link_afiliado": "https://s.shopee.com.br/3g6CSOrm1Y",
     "telegram_post": "https://t.me/radardescontos1/218"
   },
@@ -1420,7 +1465,7 @@
     "nota": 5,
     "vendidos": 841,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/HgsypRfxMg5H4VkUShLCEjyC0PCndQ4c-4B4-KYtbT3zZzYSeNgpwgZEbhu2aTrrxx2fexUGshf_oE8nOVZXtK9COIzviiMEeyTQCc85a0k5WD8jYKswozHkEjVTbczaLTHJ4NznW0MuJ4Y8eTSKH5potZfoRFrh6IDWXVMue4Uafai7iIjWLVMV-WVljLCUpz4UxqqpcjiSGafW_Hn3WTOSgdZfLrnGCZdly6Gr_lpl3Lwt6BvSVDRDfUEHUHQfeX_DNa_S6-BBRS5-8ugoCc6L_87ApbuZhn-Pfzl9XhvEQeUpvfIzvVGld2te8WKboMlbnZ_eAdbWtr1JpTFFJg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/MXo4YhvIcJYl0NxtWUJCCbVm-Yb5z27Xqf3EAlOE8rjxgTCGH8zrDD61vXJYqgIPjVNP88ZH4G7WXGQFROtk58rOg4kzmdV3ZNqJVhPol9--TP0n5yrgnkfpKneTuuwpAoSw_y5HgCNhP3ys_xCjN_8vj2sEChjrPSoJnu6j8b2OU7OXOUqP-NyxjTN1ZTstNsxdjmlevQIJZXQ7iQRaGh1Y2Wo6UMLO2BIATr4B_h7zEf9WWxJ_qaBQI_VLZ6dOOBRgkO3kb5YJSPrgEyzKvVQA5esHgPDvj7nrIRFQ7nJxbjl9xQzIv84IIfMDNm4m7gPkrDnr8YTr_fscfacfvw.jpg",
     "link_afiliado": "https://s.shopee.com.br/3g6COIFea1",
     "telegram_post": "https://t.me/radardescontos1/217"
   },
@@ -1435,7 +1480,7 @@
     "nota": 4.9,
     "vendidos": 612,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/nzmshS10dGrUXF3OLrA_wQ-o0pz9MPr4AA7PNdSJdbG-a1N_Zfd-Dbd33YOaSChA7eRiXJ45dPYfjMkesAG0ypNUVJJNCkh_a4Df1DgbK3X6phx6mKCQbtrKy2Yv3mBrvca1GOPLuHFtinMNSRRv2pfed_IUlNqyngAxUSus2dkc-pKIjHBSRzr-bTsk9ey3V00qum9zob2uz7vk-4DqjD3TGz63MvXagj9jZpFKIJPyF2DfES74mvj7OcU2Q2IaRxtaZ3mlLEw66Gl-zo2lVq5Xec9nb8biJkMTpMzg1WBKsje_yLkCIjheKfiili_RgmayZfMLtBTySO_nC_WLiw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/jHewejhDqc85pjNYYArwWKPpQujPx7TnJGvYLM6UC93wx4Wi85SvO8yLT1PfTZgU5TwULnMMOdQdnxNAlgMyn-Zc1-tV4J4zSCzVK5judqKcMhxyFbk-8kFM981O-zFiHNhRxHwLZeCQxg2umIjSn8ibUME5ixvr7wKByTSaoe0J0WXhScLb89zPC_YSuvQW7xJMOtLflPOq2HE7Hhg2tSqExFjx3BSnp0WC0omXc7YvQH3vaV1aI0Ni8ZGjRMCP5WzycfTE37gUpthK3eeubJsYUxRJ0uYjno84O1XD4yBQYA7whOv8aurRtx-_BRP4UCpHDtUEtIu254IMVJH-Mg.jpg",
     "link_afiliado": "https://s.shopee.com.br/gSake7MUt",
     "telegram_post": "https://t.me/radardescontos1/216"
   },
@@ -1450,7 +1495,7 @@
     "nota": 4.9,
     "vendidos": 1263,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/i6fuLX82mKI0v975gS2CjzxY-yjX7DufAKY1pF_wZwNn3vI0kxb2LM_1U3B-LNwj_k5kr1e8MEelOLRPXj-zufjMUFlplGbtXSk20z-tFxLfxehxi-6HukSCWh6rWVnHlR93a3hPLPWkg1vPte3aETYw5i8Eo0KSQ_PhbT035gvi8B42oi6FSY5GGBhcIhgrLQnmg64Q8B7mF3gV4o1bJCmtxhlmVNtEd0FYKOyx2xgXNxxod5GwMemBZkKE-fNq3MYhs_DSyssQsZGSvF1dSUndBRn2OBNotJd2XZ-Ln1_gSi_60aBnXyGlLTjnuLe5zW6YW7seBJ2NMJ1Rt73S9g.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/JlkNkN84MF8tRTVxzxZ1-RmTmclRTHewdS7W6ZkCt2_oGgTDSSP1tkbmcbS3wzOsGoun2Qd0YaHa7qMY6cRFemtA8AReuS5UsrC8NlXCAz_1Ru04WiMHIlDoe_71JbbskyCW4rCVy3pTO1a37L3-wvFWTXYZ5YTiDJmM5n5UdYS4zfjdreBqKQtlTWoKu_dDsDH37f95o3co3Ym79i5zYdHcpDKnwQbPI4hW1Tys3aFgxHi_XS9_nDHseTdRfTxH_CNRL2FGCPBw3iiL8HqPejW7UNvE1ueD3_Tn9dRBvChZl3IMdhTH2m0LLxwpefrf2K_9JD3I_DT2xRtr3-WDLg.jpg",
     "link_afiliado": "https://s.shopee.com.br/5VXqRPZAyc",
     "telegram_post": "https://t.me/radardescontos1/215"
   },
@@ -1465,7 +1510,7 @@
     "nota": 4.9,
     "vendidos": 1389,
     "categoria": "natal",
-    "foto_url": "https://cdn4.telesco.pe/file/ODzeHayadkB01NzQtZuhJs2GBXhi75H8mVwa9BpwyxTZI7EUNAEyGfTKrN5PGlksc0xnCaTOWdTR6sv3fX12yxzjD8UsHr13WmWOzdMDGmf9aFs0ZuIY_faJ874oHjLc8xYR2lOLv4iKBMLWygWus2AJi5f8fSHGod6pdXjGtehllWLPd_4Q8DenDClSGDdXI_e6qor8AFV4VE-99I5S35RNSDU5PvH5nPM5vyWNSBM2dbIGRiIxAO5icmpO6XoF4fY8inQZWPs-Or5mHMeEAx0e51Mg_cq0Ryidjck_zGz8wqeoiAmUkpsTuEUBcyK4aQozJ0grTRTDp6-LnHpyFg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/AHu7_WSpE-8O0jX7PMzOAQfcZ_ZzEmhzwIcu41wT-9FvXY3rq9bnszf0qXOmpg_Ne3ZMvDvob4UCTqbYTdNvSZHFdEALckSm_j6qK9l44mgAiPSroyRX7TVUCt0oCFHkD2vVvI-8O4_oaMvM4sNEzWFnOaxUfEbDmUw3Xo13mIzAVH_QVLno7llHJ3AH7mPeRFH8vNAdcFQEIZuEy_pyXXG6ELB1jHJuC7x0EKnKk-ZQjBWoAH9JqUq_jNv2x8d-_eNDBWZmS--fgTwSaiApeTEX4d-9a07PqzOKfNEszPQdh0G8ysWY8d6jwdG9vAEkDV7s97_M5fpK-Rjc5e50sQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/2qX2nUiwSR",
     "telegram_post": "https://t.me/radardescontos1/214"
   },
@@ -1480,7 +1525,7 @@
     "nota": 4.8,
     "vendidos": 3496,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/KFC9grNMFXt2uF-5ndT_PzIsEEsD-cvcSVt7lEFuMZnPvdb8qS-8LQk2IHlOUoY_aNYQt06E1Ds0-uKVHfvOkdMEtyH1htLaqbJIYYwLgJnKSg6W_KMR-RLEPp17R7reO5nxVQgNQ0LMIOgswGXlMY6R55d45EM3eRL8KFliZ0zz6YLQF_6ypCAoRZijq8yvQvw8liLHJdkhA0zFkta4TEFKg4NqgjP5iITBAbh2yZoJGSaJjiq30tN7pXhGcwiLtSgpwu7uDmHuAkZzf9WHWiok6uAOxd8F8dNQs2dEZmJnPMQI4zIzWeJFN4w8knK-7pGjy_VhjA4JZAHAWbIwZg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/lXmEeH-tuD5n1kSDWMJMyO4lsaC50HI-VZDZXY2_fDKzz-yP6skJ_pVdVFPTm_cmIDymuOSi_hFAs_Tk3TcagP8G6UQlhKX_D6i1p60Nja1GYpGg9hcC0JTYNDim8DPYaVEi2dW_jJ4qw5-jjuTohxDjbvP8A8Ane2DkKvnvZ2nxPzHoF6bQDO1wXxPfr95e4PRYByw0-6pvI_S85u01-mQpi_hpyBjTTGycWX032tMuyDAx8wnh_Gp871g7vQ8KFoCcs5Pr2zyL8SiVeZ63CbEgfqoHQi7cJ_DN170oiDpyBAYOIFfsIMDULtB55XFGzuUIgaKtQuIMZfhgCKQuEg.jpg",
     "link_afiliado": "https://s.shopee.com.br/5AuxZlfCqq",
     "telegram_post": "https://t.me/radardescontos1/213"
   },
@@ -1495,7 +1540,7 @@
     "nota": 4.8,
     "vendidos": 520,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/ILwHufkJqKLtrktkZshO_1DFPs7pDv-iTRlgXKGZJBiFQlu_mARhSkCGDBlBc_CXz7U9bDhqBS5C9J-PivYXpzzNnEsPlR4WcsatPp0-lY836b-prcokPU4OoA4yMc_Tu9ouvFd4nu6AdnmzKUlYF16wx4SW7-kzO-KZerSsBKI9qfnnirTi3vVb2rxjBu-hs7qY5f-Gt4stwz2gxA1YyKF4JnFqalD16Y4JCWhr9OXDwkINQGKae3LdxSv2oHLxKwdqKJIsIAaF-ZkkMSns1vBv8YHCkWrJc6MS97fM-wSPzO1M9Wr-UFNAcL-GyDjk7YBNb8Fa2hEEhsAookvjNw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/frJVnqJPpGk33l2B0Ou84lazB0Cq5wrbaOit5zcXBfgjLS3ZekWTPGT7FIj4zPdOq4z6vnuJWtRA03yUDOFRrR08XxzbnwuwuZtm0CpWGx0HE7mL8AFoWsrxySxUlrnnCeE2ZROvrdG0VIxLMyVSGLwEXpEx06UhE39uNlAU8Gto-uU_kENM77UuIroxEws4I4XsGrTrNpp87LqoHqZOBkc7D-bdi_T_uT_0tlxy8zycp_WZXAMpYPj1r9t5w9Ob9bEbW_8KeeqSdWt4mag7Hd1PBdlU_WBbKO36GR0UQN8XalOfwWeqk7xAPaLw78sQMwLCiE8IPKHNSi1KNusdUw.jpg",
     "link_afiliado": "https://s.shopee.com.br/2Lam8Tr8Si",
     "telegram_post": "https://t.me/radardescontos1/212"
   },
@@ -1510,7 +1555,7 @@
     "nota": 4.9,
     "vendidos": 578,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/ch3txF7F4f0MouI2XRbHSYPoVfoDk3R9t24UhEDE7yRpEeTmkdWGBzKLH34wNlZzG9HGpEowdZ6dGUoiMm99iZczS9uwqZVUJxeh7q1ZnDRE9f6vbGJwdtOfRDWcplNZ6EhYdm2sl_lUBparRhXELHVz8uNTxFRy6x6mLrkWnaai9Or1HFEncT5xTZzQK7RK6qFlDKkQ52GbdcOIMpeGlYrBvWbFyv8obSfZbS6oZH3JvTxxgDZv_r-JXcgeJLs_crAMe3nQ6NuZ-fc8jvTXdph0nbHK4c2O5RlICLzyqPok5IydfhUvExbfw8xeWwfMDMD0sMshokdsBgNtmjoBIw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/UsUXE0QZSH4Omj6xTMZ6J3PqJDGv-m_VBmRqI5mElX8hYZdIHjR92Jd5S3r3OiGYnWpLEOGr0aKaI3ISL2JdvtVrFP2Ec5Br2oF28i9dnCY1tmoGPOp_Lt1n89m-tEIa_v_eSA7fBh3AQ-V-H3JoYmQbO1O4uRqdlNIcr-OiQbO7yKhe3PfTzhF9HqHM1elOeXVxcOHdk7w5b2Jn5zkxdHIxg5kT044c6cAxgfoAMoiotbByR1iuy9-MenPlwa0QRcgkQkK6Ygg-Jy9K9We8K_9o82Hn5bJiM7piORCzl-lovJambvFKTVW2S5ca-y0nmY3bFwS79vpLXOSP971ZsQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/2qX2jOBZ90",
     "telegram_post": "https://t.me/radardescontos1/211"
   },
@@ -1525,7 +1570,7 @@
     "nota": 4.8,
     "vendidos": 1013,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/hDs8gOkmpoLczpD9TjK9PYuWo4vg1sChD3lu7YY1jFXbb9ZKls_a4qZAzDuf7wlU4JpO3IgR1pnZPeDPDV2II2og484xS567t58ZfvjWwT7YKfrv8oi_56fO1WOOaZv_8bnJzzmaOZ4f0PVn14mC75CkMy1aRlC2S9krpLZHiUiWSwGyUVrd4TilHuBCL4SuVKHdlneSO3yhnGmJt7yNingOD-HojypyfAjxTAvWtSkeLVMUpUqvJYH0DXbDNiXZ0GdoMN9YQSNPcr2IFioyEmUqzJAa__neCNa6ovF8TsHh1H182aNRvQWhLitp8Msts_YwjW2SXBWbzoWc5m0r0A.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/nEyyr5HTei5lIxvXRI2xbddHLTml_93SoCBqKfPRCyPEPVKkNhhislIxyVNREpWlTEqmy8W13Q2wJhjjX6Z516ylJ6jV5Z6Pbwrxrq0N6VKVbcDp9wkKLItoMKWjaijAg1CSonNbUmkZAU54_K66nDxQJOV9G7ed9HL0m9slBP2DprBuKNW62Rr1bY6OpQdrh6lSRYh4hcYP4B7da--M7kUW4a54LSPIZ5bxPWn89h5dbt-D5YCMsjKrkyXIzJv0E75pQ9zKa7dJPKEl10BfcGQ7LdzclnmeQstPR5bHmNNLTHLHFS7vJsbnoiUhoFM8vTxmZTzmZKjS5MoyP0vovA.jpg",
     "link_afiliado": "https://s.shopee.com.br/60U4R46Wzd",
     "telegram_post": "https://t.me/radardescontos1/210"
   },
@@ -1555,7 +1600,7 @@
     "nota": 4.9,
     "vendidos": 1476,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/XlcM-jFzIaaRJWWsrcmwKCSJa2sJcf5meDw6CD9fvGUyQH9O1ucJafLW3ClCpRq0ntSgufT6HIqdtAE6Mc5KOOWEAeCJ_X7eORxaugBE5OknXeQkuuAuV7GgSQj7G2IBSeqmE9b-J4BqsjKHVdx0OHq30JNHrnXeor41rVx4rcRt1ta27SUPlYqJg0650GGtgQsB7oJ0R-LscZhWkAMIuI1y1zF96GRn4sb7gpItt1SmcCMf3w5dvBagP3ic2DUkteQ85ctklS9nSDqIZ5F-NHRj7wrPMTh5IAViqUHqs1aX-mE5cT5WkUAEvyYNMn0hGjppwmbbHE93b_xksjj4qw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ErNWq0La8UtU0XlU_R7NA3qrOKTlqvBJPuS0hcjszJOsX7DdDfyor2c2Yn0DvfOIRt-HXdrO4z8aoRgySpAWwLasdbDWkeDyCKradZ0DUYmEKaZaTdQwJ8A4wVV7YJBZgc3vNq6SodxqlA5HeXBemPeVD_ZMNGULy9w7TBqtR0FcvtZO2eazRMyY0CuHEUuj8joB_Bz9KI-tb41T-UU742RHdEmNDwNLo4h-REZu8ImYS1HEGAsVI7GvsFHqf0cqKG_CwGQnPKk9v95SUL6-Y66-WwPEn_naIeYLIKyXrGo3UlheFoMNWJ4BI7R-dYwJAnY6svunUbNHhCP82Ul7kg.jpg",
     "link_afiliado": "https://s.shopee.com.br/8VBPJANPh9",
     "telegram_post": "https://t.me/radardescontos1/208"
   },
@@ -1570,7 +1615,7 @@
     "nota": 5,
     "vendidos": 1979,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/In2ssQvUWOgycqsGGHnmEJvTRcv_IbWx61qSCw_o9kx1M2eu96Kl4HscVN15mPg2MrAkwUcOqxPCpzhLRy7e7QxAprHQM0-DeTVy0qCo5imHH15-liMb0Ec2wmrSCFajY_0MtulPDVHvLZDOtxtAGmVNAMhIK7FPrHJ-GgUvlyMmbGZMvEULdL3nNcEBDolCg2r_g6e_1cWu5rH6jn1j5oX1oM-bkR5Cs6aHIbgJ7CmDOcvDmIw1Y6vIc_T2dDfismCmZrRDLY8KdaRcJ9v8cmP7m5XjtXj6dOM1EV4s6OxV44fXW-DXVNGs9LSQOPt8kJ64HJG7iEAiwLnJZKTpwQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/bTiBrQU7YPvc2tRfEqI0wkpXS1UwtvOc-kt2b3kf2gIHpfCQR4GxuJSzVirEP4_iHLWVUaMWJs36LpMVC-ZLS52pfoslIt2Bmah584qj0T4yHtWoM7TNnqLwCqR-FZkKOLTekgRLfdt15QagH6j_CHlnxgEyXXD5aKH7ZNpGjY1TIcpPUMaVTB98e5-ZwC4kRFtAKmuM_ePm9Fj-S-1258RXonkjboiuq1fb3CPoAC8RfcLfwDrIGeACWPaOiasdkHtkuoYjoF2t-fbMa9C0Nf8LFPC8COgpe2w8ziaJtExTrX5f12_QyChuYFSIZPl0oRktJsfqa-Mtv_raNASygA.jpg",
     "link_afiliado": "https://s.shopee.com.br/1Cr5g05Uk",
     "telegram_post": "https://t.me/radardescontos1/207"
   },
@@ -1600,7 +1645,7 @@
     "nota": 4.9,
     "vendidos": 313,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/bWxEsYh8pBsysyAsB3FGdbiT2Lv338-bslF7ifBHPeBAFBGhqKNynvqLrmA7p1DwbczNbV-hJOldVJILOiVgCkU0sMWLBuKzszHeSsegCbB5IBYe_RM-6U1W3DYGMSJVrRhOHjOjbLET3k9X_dwK6dAiKW1o4x4hSwK-OabeMq5Os9FT9g9NRzH7GJ2R2-HVJF9_5S6FzEAvdoqhW5aaktdkn5-sIpfZS1poNAFykFD7eDY7fSjm907kG71a2PAiynXDswnvswg_ywsqeKHJjj0EqL35gEl-6nIyNTqEpHjyVx2HUm0pJ3H-K52GzJBv1idafh4sp7qUxOWcy5WAEg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/LKKsXlISxxZ5uDMAAE3ckkb-Kp6E3syPy1Jhyjt_JQUc8FdiPkFsXhK40MkyQqtZMYHcAYJnPGXC5N_vq-SX8RdaK52oOvy35agCuxTH0K5eO9gJkKiwrZjI66ujNWLdeU9Xx9EGyK7YpaTwB-4xS1jeczdt5r9hcjq3Hz64Zttz4pCZkP3asQ3V3Ww1EU2XQvlw6Q9V-zoJlwKKY5MsQUghtgC2wERRnyjGjf0VljHKQf5JckfVmNsqFjYInNm9dwZX1q6hZkiSpPDGs8SpGABd415mWDpGhdeXwGX7GfDT6sSK0KsIij6yuI9LLAxqeWmXFKccFto89_gNx_Rhrg.jpg",
     "link_afiliado": "https://s.shopee.com.br/907fh9AgW7",
     "telegram_post": "https://t.me/radardescontos1/205"
   },
@@ -1615,7 +1660,7 @@
     "nota": 4.7,
     "vendidos": 1183,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/BgLc-5wVro4iKo4tXy2uK3FRO9p710QxJE4TB6awhyK02wXExEpch8cGXdxdvqAFpl1hth-KJV6zBNy_M4CEguWpNkIZPMZ1U9XqDcZcshG3N0q1rUTEBF2hSvaPAuyNaEVy9zADNzUhvAD5kmO9PPD53paAM_clXexgKfJBe0DKZZQHNHNJ5OHzBpeM6HXoumjgz36vGuHyf1OoPWZVdSiA2pkZecvd-P7T6WKqq-pEnLEIsUz1iz_EvItMVlum2L_F47LCbokR8O7XTlNUU-kLMwpSu5EW9OTrlgGlYTTinWKnq8WHuuksJS2lbBvd5dDXb2pcesoyBcJyMECOMQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/i40FQ_huJTbBmrfDDcGmtd9ZncDz2ffQpnzZt8QrxwtLspgzHATYrF2-oW7kH9PMMUxhFUVg58JPPTYj7w8J6XeaDSuOjvug_5VSlikjffVtr2FG2GLS4Mh1HZLeeZJa1OMdJ0fDirTVPWKS1TQHnMl3nkVwy-xSxvNcPqdbS_9uownHMg-CaGfV-BWu3EWnfxFy-VrAApINHlqyY0tYAjNCyDGdtMwYJbxltfJ-PT0tg1fvZ0rQrfinyty5clupnMs83OuIGSvKrew2pnowG5E1GnSkYETB3oSiR7VaA9vIXfAlUGSQ7xE7nRLKjf_6sZM7ZVmXMM59fdPkvHmY7Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/9V3w0QJwMd",
     "telegram_post": "https://t.me/radardescontos1/204"
   },
@@ -1630,7 +1675,7 @@
     "nota": 5,
     "vendidos": 366,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/ku_KGlM8PyTnr-4jETKH5wTP18gsBt2tOBI4XKewpLEo-MiTLUoJuLo4q7R39otgtCJvugGSFuU1Fos8ojMmVgBzNyGPcAYZghEX-mN0shrFVoLRiREazxLh4WUd-OEq6m3p7ZMeVW9CEl0L8NupaSmhVGZjDxILkiYZEzUev-80eMKfwS0X5jsd2YbNZMFxywjLvoDy1YoKzZHm9MN1unhXli0v4jXFtRxJ-1NCcW-WM3tsNQEXuq-v8oUl3cSCrVnftk4w-kzg5MjrlSWjBNI0k5eAeNy3sOFPmYBZGRL2zFNlweNikg8tGN-_d5pO2LBzWkebQYQisqRhbYKCJA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/PuJtbwoVreMOrynlpZBMCrxDydD8_8QG_OY-NFmbUVP6SMTMOJof_m_VfB_cfWm2DdTEXFj0Y2t0PSBocJbvB-aM21Hv8CpMRCfRRbecVa5MVBqPZ40gdqgdpaWymxJIH0dVjX7IV-QCbCUGdpCzhcod_fR6Jb8QytiTMiDRB5xw97nMqKEMPCMAH7GqOKrNiLzNhCD0UWR5OZtVNkuOWvp1riLmIu_VAWDsCnXBLvI4GQlNTdYQhagdeFnISP3kBXPe1dLLhU0SiLiXKDEMqlGcGVW16jVINSkk6UmaMw4E1sDGYBJiKZpAdDH9msmQbtZdz5QPtlkauTX1zkYYfw.jpg",
     "link_afiliado": "https://s.shopee.com.br/8fUoHCsR5e",
     "telegram_post": "https://t.me/radardescontos1/203"
   },
@@ -1645,7 +1690,7 @@
     "nota": 4.9,
     "vendidos": 1049,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/effkPuGREmeJ1pUkJFHmbvZWpwgMLMBL_rvUt_24m6nBGP1ykAhB2hCKQv730x8VhPybOziy_QKEcIL8rCxARLFCFtp8Zo8eHt8YJYAW5wcmakXhFTfgFyNT-UrJgS8431-uxTrRJV7By-6IseIgvfCd_WOf2gBkRoxhK4tbCHVwmvyDVo8k50B2yak-YXL--j7pao_x--HbRsHAPV_AwvzEMB7yNiG0shy0VhE0rjmPT3u92Y_PlkSpYvBclawBhTJxMsRJkU_IAhAy7r7vqRAtbNd78j_JnNaka4jM-Mgmp2x-t8E-1MBdi-NQPU-T35fg47h4CVEQJM3mjGKdLw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/A5T9bAFl-88hvtBxkB7pYlBXkf0bk78edDB3jca9dO6PA6rr9g3FZQh69FbG72_B63J4ObPwcxXSQhFe3SOYAzK1WFhUpqL7jWngX11FPStbkI1somKmbuD8KKV8_UVxNwPHXu7xzfniRajm-YJWy1XA6cmIDuoKu3GJ47wACjVFPK0RPIGicdphheeymVDLWwqvN9mtfCMjVsYAwaQmWAQBThthIWLOn9qtrA_-9_I9g5Rv321Flxg4g7qsSCdOTgQqU-4Uca4L-lcPYmgNtWZldjYgL_UgU_q9tGU3vAEqU3BzoMZq_8njHSYK1Mzmz76wXSvBpdLaeuknO8UFiQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/2qX1GM3ani",
     "telegram_post": "https://t.me/radardescontos1/202"
   },
@@ -1660,7 +1705,7 @@
     "nota": 4.9,
     "vendidos": 305,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/ujkCpCOzBzgxeuLEyV7LfDhGf9wfHVVoQ7tsIzIP7kiAm158JDBZjWyXX45Mm7ahxrJ2jfW6xAUim6vJPcBPRBLQ0HsV7R7ZzGlrzwaPoK3tNHBEX_7EZjRL2nGa0_Rl6M059-EE-cMxGptYR3o4k9R0hw9gQHA8iYAJw0XhFuPgPp93tUQDhscaChABs1ZghcDkpEkaUviPjUosTcLUMpf0haamDAoiZDBEXK5rI1MvnhqlyvXpbNj2DXywLtjqt4dpl7YegT9V0CehrcbhyPcqEhWiz3NkkMLbTn_O9NRVZ6U9aizv0ICnjj_yQUL3VNzvLtE4i2F88BnJuIvtXA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/EtTrNWAU2WVz1g7ISGpBWknpwjEuGpQD15RMqoXgfcfZYDo4shuEoGIb5b2_U2vDvb4_ysYaS44lo4YzwjxQW-63Xhov2MT1ofkYGJpRPzU_xDSCqwt-UH8__2EOby46tDzhIDj10-KiYMYCgzTtPe5lmQJZo7L69g3k9llJK5MZ-4b0YnPI6QcHTTURhuCMGNmX5BJii5CqdtLqh9ifzwssPS_3YYESTnPm1TK4ElP6c3zTcQ60_7dLCzwMs6qtKM2-utm0zE6hi_LKRH3GdrUKquo9_kGh9XFNL2wzCLZv_0b7sMtvhKwn6lZ5fJmvl0zjTip1sPKs68yN25vu0w.jpg",
     "link_afiliado": "https://s.shopee.com.br/70MaDy6bpd",
     "telegram_post": "https://t.me/radardescontos1/201"
   },
@@ -1675,7 +1720,7 @@
     "nota": 4.9,
     "vendidos": 1048,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/l9Ysxa9qyC2by6O55_gTQ4VVLTOSS3PzIGVp-3DebtJjxEyuWEGSCuBs2xg-wSAtrO-smHIsBFEh4iYqxgWQ1wh-MmbaF4FaPuZ9c3GfxfYBrbWA_eAcOJc8V5SgO8fUjE7fmFAesrGsPbv6xWSOipdvqlTDqwPF0fp-2DYazbAH5YaVBlTYMnSPBLJQDzusIFGEZvZQSgLPyLWnRmulkQUdwTRg8ZV9QsTP23EKGFf9pECbhKWT2bhAxDKkM6KMu0MO8RS0V3b1KLnFqP5-my2HKtBV6eEd4I58egjCUxMJnWsHRedJCL0PdprP_k-k98LRRdFXydbbNd4huVWE8Q.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/tvqs2lApGW9e1qhNiC8ScyRqZMHajz3pbccAeQq6SebBEIbzJeda9ZgxJemmvnlTHgJPDavPsAekaieS8DYmH4DlfkM1FaOkKCLCyxBMUwFe-bZKPqnipwPBWppr0CrkDwZIQAdDd0A-Wk4Sp1XzI4SJOhwkKvjb2bwlAYXyLHSvaqqJsvCA3ZpIWnvmnFjYf5TO_tLS7v-ODmC9sGZxWW4Y8QQmXXwedQ6xMs2Tbp2a2KZdGn4_NTu4HRV_kmvoDw2ApbXuXbBlkuw6rbTobB-tbn4VGlnsHQ2WIkT1OSoyLtTq9LDFFnSBQNRZazeU93oS23l9Zfop_JaErQkwFg.jpg",
     "link_afiliado": "https://s.shopee.com.br/5qAcliGmbR",
     "telegram_post": "https://t.me/radardescontos1/200"
   },
@@ -1690,7 +1735,7 @@
     "nota": 4.8,
     "vendidos": 2932,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/Mh7Z9tRebBKrKnDgw2iYgwDpHLU8V-IW31n4Q9uwieKi7vUtExkpQ-AYL26cnsrPLSFBZssZkpt6NBnGVfOkZNdS096ASkubKxBwO9pAmUScGHcm57wI5XZAjIlidgpwk2goWA3IV9tZUebdM2AAYtCvb2geliBbmYOwch6MItOVMo4JHh9pzOJpmFzFpHvgagL2-GVvfZvgiN3naTIIh9KWD4qVhWy5ebLCoXglgFo9C3JFxi66jJ8w0Vb3cl6HLimYugyjYYrxk1vxOBG2v_qN4nJWm8IZvU7b4iGyDXGUH1N5O8Y63Z5SwS0IbXQhY07XkUSfhWY4nhNKu2rNbA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/buiFWYTVcLnEb94dwsqps6BAVhtWf80wYjo0eQcc-npnNJvwPQ-r65mFNt4xDjL0fCL4nthq3t9cE5uoX-YtS7REkc39cZxkMbAnAgDfeNV9tJt7U7giCAmaFQl7whlVHRICOZcEWqyGQb90bsBis_g2X3URv9PxJECIDL4qh9wg5-r1E35khrnaSvBvJAPXpKZC7B1NyQVpuaXu-VeAjLeYCv_qO7tofyLwc1Gzsp_fIgI5axccFOMWYAx7DGsYDzuvM0ajwPWbK0M2ePXVYWpCA2GKCma-Jcu_t7nawznQSjdzuLzIcCSmLDzPwmOYf-jehLZRb3L5WBS1pPHu2w.jpg",
     "link_afiliado": "https://s.shopee.com.br/6L6tMc2Z5b",
     "telegram_post": "https://t.me/radardescontos1/199"
   },
@@ -1705,7 +1750,7 @@
     "nota": 4.7,
     "vendidos": 361,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/q0UssB2cZQMEAJnhAbN0QcZqZbQC8jfekiHUqkZW0rk99ZHhq5ZzjkOjEPl9tgT4n4r5u5caPj9wQOQbjsQcg2F8rh6QlJKYVmeB0Kk9SXpcKGUyuWRsUtO5GGLLbovnvIZxEUEXxymvfWgxFWxs2e1Ygf7VFtQTouDLQ32o80VKTECUqWmwH2FXaipa5pGmqEe_G3opVSgmINnpFWYhOTCGgmK_vlsLbWOF9Tv795O9Qq2PFkfR9SRGZYY7kRG9zJUdfvPfsFmL1kMittdzlXYd_OtDYm2yVJX3g3SpTa50fOU-axQK3FGg-VSlx08-8qg67TTjY1Yzuv3WtjImWw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Bavoj5lAjsXRQOxSTgnY4izX72mCSOFFW8gzlJ5VG1HdQHkg0pK9P1lg0O9lgUcAn2wqHEi7wqXwYBC4B_fuLq1JAR2iqzkcESYzGcMPx-MGzx6yRSqrmmEWgNS_DOTTGZrC7Kro5l6R4g2egs0qXn0xG_qLyJIvKIAT--7TFpD6ARHgkI7UQI85pWevdd_AoGxeiiiQQ0jov5gOrGS_Q5x0T5QWRhIpx2LmWh0U3nKOfIO2d2f_WWkED11eOai-Zi8y4hgajzHGgDoY33VrLjiAYsYfssPUlFSMjqtBLegwhrOaMFyyuUsJSRDR_i7QLdFmWlQEoEIm4w8ULXomBA.jpg",
     "link_afiliado": "https://s.shopee.com.br/2BHKKrOEgZ",
     "telegram_post": "https://t.me/radardescontos1/198"
   },
@@ -1720,7 +1765,7 @@
     "nota": 4.9,
     "vendidos": 1279,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/reuG-QLG-rW5QBzFT-rbZ-JoSR2tN2Jc65FUzfHTshkH4V41Q2vevjgWVh0_fVClgwzuHr0x3-l2b_QaBXvlIbi1NNWvIdx4zJ0Q6ozrcpsC6mZjJ7V3MVPEKLwbIER1KeJZnlIkETJbdpdy9wUH4ZrNafjPpWf2VREKJI4DQylPEpE6gKG63Q0fReLgWBDTPrPOTaGioFGnbejTbh8qdQo9ZtHsvQ-nXIWahC-ldmOfDBKwpeq_JGZN--768TZx-_VZqGHAhxhE1Z1KJ4DpBy2xIEhBvExeF_WGifkjZEWxAl27ODryz87_6eOZ4eE3Yf3eR87VzGmEuqbTH2rP0w.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/WXKyvoWGA--yOVwR7IJIbN90Qhqr6kz26z-lbHOcRdW-i5dDSa7UaW94JlfFoHUqlqHtc4oYqwwTjPgzQ8HAHce3iztMSi7Un88WQJNzb8dC5NFVs7B2uAAIzUe1sVi8ChX_qCQAjJGdWZ__pQSwHf-09kwxQGsuZC_blavL_Rj18qatL6vBhgZb9IrTWdaXwopgX7VQaZDxxmiYTqcMbQDcxlXZ_Rb-SV2Rpc8nNpfLGeZ1Ep78XtCgzZIvUrJdjSjhcpfl47xgpPmUyaKNZHdQtqVXibtFD2BlB_S5oCjcIPWfaovNV1XsajJ6BuI4eoWyUKbbGQtIZlGUao9oRA.jpg",
     "link_afiliado": "https://s.shopee.com.br/6VQJUnm0VO",
     "telegram_post": "https://t.me/radardescontos1/197"
   },
@@ -1735,7 +1780,7 @@
     "nota": 4.9,
     "vendidos": 1062,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/Yi0OeBQTur_mk8bgsV2fgMyu7wVQE3yIurVr4IdTGrsQFEFpe9lkNGpxR0Yax3wnHeGBqTCVLPnmeslcG0cIWCR10zz5MwL-qJ3zmW2fIqe6pwTg_Ys1ytzDgdIcp4Nzp5Wqnksif5IXeMWL90I7YKMl22jzk6vhW9B69xkR3qxq-2uXz-KcEXeyVrn5Guh5xAO3v8gGNIo1EpCKKpVg00YlcGuQrAH3Lzz5ze1t8o_-bsCo2B2qr94d39R3LHLCe9IsTCB2B_Nz6eINa_FsqrP4Kq8-yWCn6UVkv48ZSl3AM0B_eklLYp9MsjUsv_JHsQS4do6woV9BCSTjY2IxzQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/jOxGpL3CGWbcCSWWpOfzgf2jk-Tw7LSy9B4ZV0xeCzOvbO6122w1NWZRUcjdxQurrN0ZaMpL6ABVmHOBShE8cduaCV9NAeTQsWKsgRZSaVH4t-9jIV9hzVh3hN91ednpSZWN1bQqxHVeP7C2MDTimT9f1u52VCz6Lkvh383KCr9bjh59KKBDJq6QtBA57FD8TaH73Xx5oZpwIab7rdDiU6L4iVQIrVHsYfWDwQbn8T_DR425UblSKlb6vY4rjCAjvNllgTMu9ZB55x5uwPGljdABuO8LFBR5NW15y5UdjqFjVhvs0dJmsVDF4u05iaGu-jJlyIn-gmtNrNGUQN227Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/30qRGFwoY1",
     "telegram_post": "https://t.me/radardescontos1/196"
   },
@@ -1750,7 +1795,7 @@
     "nota": 4.9,
     "vendidos": 305,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/G8SqJFqpg-wk5HW3GJawnEnonqXt056CCOy_Z1oNn9qCAcXpqJeMNfEgVhbsw6Q2OBopuGWkNCY--bkNq9L8MWnH9QAdIeTpDpwllXgQYOLZ3hJChkxcw5FUkGWXd453Y4nFJkC8oTflExhr-KSqS17AXf0U9oQ5hVTbEEAT-IHWcheD3NVyGVMxLad5bmIxNG7Xr-J7dkMWLarYor44-qP6hO3F6eA9ZukjtSsvQ-iZZL39uzw82uJHbk7Fx2Bn4PmYYX017iPSD_szUa3dtv5JvcCCUJYyR2n1S0LZGRbmoheyXevRsV7t0P00QK5uvYdpZAKpaxltV1n8zS5hTA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/kUa78vwrVl1SHFn8gevNleEXXbio9tpzbLEOcyvU5Lkkw6J6_NwfxWvAw2cw7D5yzQEMzv05JrhnGoCLggGyHrPGryHQzIa7vprnL8gXNRmv9HVbAX9VCqPR4j78fMB9TLbciLGqdfLzFfxQBGXQz__fvl4JC2Abgur3Cp6hNgyTwcdiXzwT53o21T-c_VmVykrR8tfqITH3uhq6FmKr4CWlO8WiYUm1DiwlsY_EtbtxqA7V2aE6FaMp-UYMtR0x_DWH8oQ3WuPGQu3y6bC_Gg0G5OuBC9YK9PY9_ae_7foppxFSD80Yclnb2PvwlxMlZ__qT-chtHU-qt76eskUoA.jpg",
     "link_afiliado": "https://s.shopee.com.br/20xu0JtA56",
     "telegram_post": "https://t.me/radardescontos1/195"
   },
@@ -1765,7 +1810,7 @@
     "nota": 4.8,
     "vendidos": 688,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/p-8uhvG-MidlNKoYlGxvpEHygeBFyi25GsvYRF0xb_zsilAhI04BLy5-pcu2rhQVZ_Xpz1vP5RcXqGUM30VZJxCC0sMfj9aSXiikJhyLQyblu-z76bpElk4wz81CSJQDLyWrgjbR6_daC-zkdHXh-9XDjQ7oftkq-7vSiLbAWny8gnZsks4IaW6AoFfHkdCZq-syTLgfN_8Ro_TsKIqjZSksu21JNiDbKKjsEXZ6Z521XVtaHi2TDSsiWNUY62VFcAcwtPmhW6wZKLx08_9KAMX6JJQdzPDH__rqE8Kh6XZAVvCppNkAuXtdZ8RZGKRAo2yCF8hpYGdrWwf_2iyB7w.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/J0EmckrriKd-DmbyRGM0n6tqQiRnyXoZe958LTop-ZhmEsi1RSgB9upvkMIShyeFa9TExG4ydguN-acVZeSxVPDCfF4CPv48EnXiUx_2_BOa9KdJC3wKbCPZsotcYSXsXvGefapZsyiZEHTIdMfTWLg0RDz8-yTTod1da5iTvN4wwMZMpLQACrV9GYV1LNlDbCnyVivG0qUYVSFs4iXUGu6iJ6DWHg1fdFKetomz-RFgA57qVGJyIbPA0uoRYB2mW2AYwb1_6m2P2fj25mg9i_EMzfu_OtiDCC9yqIjP1Z6n2Cs5bSiGDBnX07MjqiRkKueYD-TD691wAr9Rb9KMqA.jpg",
     "link_afiliado": "https://s.shopee.com.br/5qAcVDPFLt",
     "telegram_post": "https://t.me/radardescontos1/194"
   },
@@ -1780,7 +1825,7 @@
     "nota": 4.9,
     "vendidos": 463,
     "categoria": "natal",
-    "foto_url": "https://cdn4.telesco.pe/file/AGeL_hi-NbUjfFRiBOK_d_N44wSdsBn0Q-WMQLFfnHQZP4jHlD13_qakd81LNa4G8ARb8CwFvGgzJAdf4q7aWSlu-7ZU50Sw0kNv1SUaGAs3YqVbD-0WrNGbnbg03SB9ny-TI1eF75W-20nmMNB7VC7llspZGU-m9kTRGozGma5hohXMYjj1yerwcITfL37Sn1VOuuXIeYh7kVEI91XgAqu6sj6gxDKwGgVRMK4iOz5n32sXN1nTDzR6RkVondVtCfD8ry5ucDTrlCqdMEbe0hS51k6qRU1y6dNWVbcvI0Cwgnm1v9LBi577eCBD7pHwIKn6_0vi-tuOID9IFeY2aQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/kQmM18CyznGFAnla6bl6CKZowgQSYcL_hXc1BLgroZKvOmqgwinqPxnuQOCv-VaAvbX0jOGnpu9Tu4JZz9ga7rcHOBtNl2yZQSKwv0ExzItsTGiszVW0jhZ44OUHeLH-tUC1VGK1tyfMVcpoTHVZ0bHKWw8g8aOw9JGoOUHtyXE5K1gFjRhHK4dBmNz1GVmIs2foMRooQ6OjbSI7xchatcflJGdUS9ZX1rnj4raKdKetOFl1k6VSJy0Zh-V9PKlKeFiWsTdUTq8MfXqpAiMEyS9faFjtpl-adsvtC34HywEm4CsvTYygk4ch8Uyw4PhKIXD3EgjJJ5ta1GgBWcFj9A.jpg",
     "link_afiliado": "https://s.shopee.com.br/60U2dPHcsp",
     "telegram_post": "https://t.me/radardescontos1/193"
   },
@@ -1795,7 +1840,7 @@
     "nota": 4.8,
     "vendidos": 417,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/k_wvBIW2lIeEYZXXm6xq3p4IXwFb5BtlRpeuyvsVIgwtoHDE4eEBgBp5iUZ3zCUK-6dFm9rXR56R6D8qF70FdrAwOySxwV3TJFo5cHptuA42ZYS1nItpTyQqeBpiCSC9AKLRbiFThqRd0phMrKQ6B5yFZgOrrVsiuRcnD785OKH7_3KVOuBnvMLh3Th-aipEOoiE3P_bKWBLkKJp3LdaKRctlxLOHcUsB0X39TTU9I5yYziGC4Y33ZDbGhwJ04mTw1STASkR5A8DLEFa6_u4o6k5hag_hP1XPMtT5lb140cnmzee5EvvfMmEx17hpz2sACdN6JSaoanKRn8yu1qClQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/AOVOuVwp4DC5-VlRZ5TGe34T5hsswlZMCsPlCgL5pXzofnCBvaerbEczEKX09lgeFymtYH6hwIvmXK5vWj5F2rnUnxpnQRE6-dfSnTzUufHJAELy6uoPs6tnLui0trj8gOUGDrtFxWhRQAdpGzNqUw2MgQLJsMeYEkPwBGYyfsWFWcn1mY3MNgL-j5H3TRlHluhQaa4YJldhGsts9x_lM6808amy8XbbZuc_jXf80JXGH5Si6Nhn6AMNIMNjMyP3OsDetG8Fcpk_GxaFugnJ6V6WOkEdqgnLdf1OAbHW8GwCXZ4432HSqSeSThCVS6noQpvqrkiwbIWaGkTAeiSLag.jpg",
     "link_afiliado": "https://s.shopee.com.br/AAJbWvmNiw",
     "telegram_post": "https://t.me/radardescontos1/192"
   },
@@ -1810,7 +1855,7 @@
     "nota": 4.7,
     "vendidos": 457,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/BzMX5iRp4oYw-MwIuYKKVMUQAp5ClOn010r5O8LOpoJvGF3xn1J8jQRJ8NH9eM_N14a__od-lsJdjobPbCndQ9GcvIY1Qc--LE8jb_ih6eMKah_ZvCdOf7XVGQh4iaBUxcGBj8Npm54tjKqACUjXB7sYUm4y3qpzMETk1mTnrk_4ze4-XoJNkkhQ-NbZy0W4X1q3UvFh00-ARzIkF6-2Xm0T0ydX3Id8Ir2GwfopLZu1gXdSKpjCP45Pu1YOyl3hxo0VHD-qqrX-Q58ovZXuDyQtFJHLzR3WsNoST6N0wOvkG5MQpRCdO9w0_fVE2RahyIdzi9pAsFUcwl64K8OWYg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/pWVNL8ydX7VB6G_BPVQu_9Zv2F40NFhqTa8CRTyl9IUhpVcLn3MyWFcj5cZBP7FcZ6R3f3QGnMwg16WQUCB-SBjTcHOIDIoScjFj1Ko0B56AFz2wStNzyeYVHjnynHiSPeNeUP2RmquzFOECwFFOkYihjMRS_goZpGS6sVE2OnUzvRO9zVxoB3kbNxu5IMcskgt3s3mFQiouVgZgwrREsGze_PwIT2ihAPDqERDc8sBJ4N7kTSw5J8gZ-yl7h4av13wkqhkDJECM69J1j1Boil4G71Lrt7srzCmcbsqFO90b4FCnNAUBAiT-HQ81AnmZbqjfXeUgTL0_QQSb3UfCyA.jpg",
     "link_afiliado": "https://s.shopee.com.br/5qAcIqruBO",
     "telegram_post": "https://t.me/radardescontos1/191"
   },
@@ -1825,7 +1870,7 @@
     "nota": 4.9,
     "vendidos": 366,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/rqtDzOZ7YTEfqdCExZ8V0eL4GQKFp9wJ5w7fX36hLqDzjN6xOL15MztzaMUcQDcal-B9-isK8yhWUx77NhQj2jOZ1d41OfgdQ-6cCh0upVmgsoTKW7lREKDjrOB7s21ynRLogHrSBv_upWNv8m4LzGQTQKRiYnNi2_ZUNLS4v0iRhS5zZU_uFM37WT1QXmEg1lS-sy-uKu0_kDMn-ZGeBGh0QfEXRsccieZEM_8_iflF1GeSW1Tu_8J-5_BR-yRMpPxVS-PV2aD7ghx62c-0bhQSWV0MdM_JI6T-8g7nagAA662Pn9EDp5oXRJv1NFSFe2N42T8vwPGM2-ItahgTKQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/MjmZZ41nojoHKXUKORi-odIBPI57Tuz9767BjGQAZk7qp98usFOmm_cUN9RVDw6ZRpvoT9q0ZjpdoIAJafEHrqQAURRajjBhEOO3vhOIyPSo0E_dmoEfVVyWMoC47Iue32TrNqTs5IlsXU_5HPkfZsn1zglDMfC7jtLns2nGDfTrKrKaSePa9Im1hmwEg_nF5bo28sfe2SbzGLx2hSpb0CtUSURW0cMnF5qwrCCeC3Kk5LLA_TIsvT25Vs5cgUInv0rBPhr5wBUhYhW9jh2jq9OPbRW6MuWXPMphOUSi_DLMfrSae3bD95gOEdR59pO7GLf7CLEAOmUI4OcBcygwPQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/70MZct6wcQ",
     "telegram_post": "https://t.me/radardescontos1/190"
   },
@@ -1840,7 +1885,7 @@
     "nota": 4.7,
     "vendidos": 508,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/aXeH-R5o_BP9OkQ3NrD713r5tFewU_7TvF7G5OptIuTHavFSLuQSTVzTzNWsGXjWi55mqjhhyclzwIIohRWoqXSkZdQzZSwN9mFsLh2bKi_bg1hK9SFjqKq5qPoLwdAI5nJ22HMNzkdfm2WmDrYr4xW0z0IcEM39KjIfzGf5p0dT7KEnJQZA7-Cz4PKEnIARs_7sQ7FmW8_svS0Zit0sIv9yEW6IaIPPYweWgI2d2yUt1Sy-tnnYrvWhw0w-dKzudzF01SYJ-O3alIQrgYeZsNU2VOXZofGGeZgOuN6E6CC7J3ZTqGpKARn-y_HIvAHaMp6_RcVTBjzgqfoAylZkaQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Wbqf1LZ4c_gUj0uhtz3ccNZI2fhCwKmS6M0wbKbi3OXnVHm3pFwj6ypJ-keeKI7hukF7RSwoXCuhG6q7B1U_eNDONYNETmmaZxa1uyI0zkRx1jQSnTIBSCe7Iqgw07UqqrwpKl5iEar3dWZ-l10noCNTl8dwkxMc1HAmV7cjwuPDLMx7GGe1tDidkMbgKzO1vnQ4aPXbbKCCK_BcvIl4t6-YQu5asFEpp-hvxME8aLPgTMSrC3GJmEufEKcPGKKknL4LDHmgJPS5fdRyvET5Ro6Lugnd9M-C0ctnPX7EY100cEdNLEIMhm5rChILTpTnsQMFF9822aImMbxliyE8fA.jpg",
     "link_afiliado": "https://s.shopee.com.br/BWFUJblHd",
     "telegram_post": "https://t.me/radardescontos1/189"
   },
@@ -1855,7 +1900,7 @@
     "nota": 4.9,
     "vendidos": 1375,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/pedmOV5ds1sLdwu-vDzQwikNh26RmraYxpFbGsyMnhjfpnR_Ksfm2FmliSaZC79uOBOO7AuDxH17NuzjedHH7E04vH8WKM8EfqtsVbAe8ifI27q0jD7HvZaxwMIy6a-jM_Kkt8tFmmmol6BaQtsoELWYrvrN3PFNwciT4KdMrl0cneFVMGe33Ohbjr9WSVxgjqH9zhZRtQig77ihge3jR1BILWQV60knzbpLlNSMfFRFKN9sKlgDeo_3kICzoJHKzhkAvV6Rm2ojGiW_IPAGqyhAFiVOwWrNXL7er7JxjGSdExumrKBHJw4Ct1LR2Wjs8wR5cpujbeOxqcL_3djWiw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/RpfhmpPxpqVN1UUAJ8RtFqR2JWlNfIYODtkenXadEfLfkRrWVQj9qywho6NXSL7NKUfFeGA35qgyxBx7ZCm_MYRMpDu8upZFvrE47c2BF5oMbYaLuF-ZyxlhNxw51G9jD5ZQLzUrXqNAJK617vFN7hf1SRPM4BYOtGnrkQq-mX63W5XOAaDMQxDnT_OKrJdxOwqcP1R-Bo7iMlls8zgFUdW-PnR0YBhkX8TMnwvSCmmx1Oyz4InUGAZk2IDLxVi-fLzsXpAHabnrAgjr8Myz_e0PdJmCtiVVJGzEWxbegsSwoxzpMb_naYEUC7PocuiquzDAWVSTGy2HHcwDLjwtsw.jpg",
     "link_afiliado": "https://s.shopee.com.br/30qQnPoeNI",
     "telegram_post": "https://t.me/radardescontos1/188"
   },
@@ -1870,7 +1915,7 @@
     "nota": 4.7,
     "vendidos": 389,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/Elz0P1oYAA5BBkJIvhnh8PnVtZv_7y0yxG65odtbhScUX1z-hfi1_tLVR4XqU7VVOnfPP6-796ewGFFEa_Iix82oAE4n_zalQp3b9LhzXjrWFAkDo91I1j-516i6FK9JYTbP9Oo4lUZYI5jU1xJZEm77yIQKT4dM4-bF2fX_NXWi9_S51SCJmxTFqaWy2Ez96z4cBzapewCwR0dVIV9SjWutjMiHNBjmBfWGivljqH9WVk5FaZ-yLe8f86V3YDiqd9ApFvm6dpirJ7lwdDp2bndcVRWY_ZslWWLZgSlQqT56o1miCa4syjZgiqgTxETGwc1eD8TyztRklmPsL1vw6w.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/lkUU54qfm9HkIkgq0ZWnXSys-SgaTtoZdJbvszZTPOegAHUaaMb3lVaN2eJbEOhDPx8Jng9i0DldgQHIUEdM4Irz5n-BHjqEb-DhKOyChllNsTjAWS9bAXpmcVfHqHAUhveHo8veY2tv-cfRo6DFDtHRfSXNXMcbaa8ABr8bYuuS-7QZ3qh5KGVDMjPIahnKrhn77oVpAsPXTPxTqAWELD0mZk8QY9rjErHCtC_VlS11bl7wjUGnwzqKeyhxKz7rNwbifya9IttZh_BGyUt_A-lGCFrj7IsxpRe6bKhx_F8KcgpbcCPC9_ubArWVjtdFBgZERDgINmgzGt0ms2HQew.jpg",
     "link_afiliado": "https://s.shopee.com.br/5VXlhtL5KJ",
     "telegram_post": "https://t.me/radardescontos1/187"
   },
@@ -1885,7 +1930,7 @@
     "nota": 4.9,
     "vendidos": 497,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/YuF0QyV6q1TBkARolTk8Pr9fL_vLqB6LVIwweJRttADGUI10aIw5VGR3kM1ztBDmWPjutwNaRvbL-kKHcxHz8wEr7Q4NVBZ9007D06Gc7xjESoiBDcOxRaacc6bK6M7vt2fSh4Z0T_5BIKHyDe6tPJBbBb-Vff7uT6i02A3b7eOdokVVR09McIbJkxqzKj1VQBW0IJwCAyyb2yfOg-oKqk9936VWAtYochyG93Th2xgBsbldGe9Zoc1MnZPcnZVCLL2P0zp8tmZVMTog_l41YsYjRRX8E0ePbJ01os8tr5VV-2ZHcMzBl7TsTOqJZv_gHfM-SEPVt0ZdYJxzhDzDYw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/BEX_3X--ZESLB7RwcBRFUosnBeEsa6_aOOY3jc2uZUTRKhjgoWI-0oap8dIwRf_0WwAsM0pYaI_yqfWA-Pw76PsrwmCaxTVkh_bhTnVNvQ6a632icum44GlBcxZOIo0RY4tm04Q5uHyzDkghiAK4L-oqHmR1DVJtHESxGHBp7JlOQUrS5BMlJf_D9UHd-2ckkXeTAOx8edd9VfByQpqDxkSvVo4l7r6zbk-EGEpeRIrLVtjYkhHYQz2ZPEj8-hV5zk_XcHKHQO11WKzrLZhxKtvBEIlFBf24Cl7JsTQf0nwkChnOIm9obVNgtI0Hri1MFpcrr2CQ4c4xH9bS7p_Rmw.jpg",
     "link_afiliado": "https://s.shopee.com.br/6fjj1uvya5",
     "telegram_post": "https://t.me/radardescontos1/186"
   },
@@ -1900,7 +1945,7 @@
     "nota": 4.8,
     "vendidos": 1502,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/RwoqYOME0VOBMxKRKlnR7CNzAczu5kGatqlbhN-3MeiENTOys7-wPKKUZIh8gPySwhqQh1R0CZzFXmAJZJ2UFLmphSVj9bjpqfWZQ1LxjQRNl0bosQ5zxhqtDweRMlXEOARzAeV_FcVGbQZIGD_xAljXSP8ec_MqpdRl8kyfirHbYe4giLXRe5h6po1hnHI7iIR6eKbaSacsodp3R6HfpvlN02mBpPyb5eIWVAaguziW78CX_o38sQmj2eqeIV8ll1vuebOU2dfgrLfmCKIUfBVZCoZQCDPjtBPy5isvV9sgPECVuc0lXHJtNhG3p84owsEyma3RwstHWeHCxMwF7Q.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/UeCfVw96RO5VUjNeq3tBDnpcT2GmtE5U-v9ijI1Ueti-DO1BoM8CQIOEGUrhsf7vNtcwPLP38xZuv8ZCic1KUwUwwOM9GwGH4_YqHyLbaxeitvYgMjwW5zD7uj8haelLcBABpD3R8zI4QAI0ktWDmgnNIhbbhAeoYyJCSx6ZjrofNk2vIUAXEGKR6Fj5IOPKYTEl7koZgdkCjzW1VPWZ6kXeeayKqKeSIM00vqG1D72aM-9YWCBwbkNvcFU41ieV7eNlkqbCq8t0f8dxK5rD8YgMrEOH2G36Syh8HxKykQHtbR61oBBWx2aUIDZmFYcUdglbTA7x6SgT5CXJbfIRGA.jpg",
     "link_afiliado": "https://s.shopee.com.br/1BOlklwp1P",
     "telegram_post": "https://t.me/radardescontos1/185"
   },
@@ -1915,7 +1960,7 @@
     "nota": 4.7,
     "vendidos": 376,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/MJvDeWKi2Ke0ev5PikVuT-103PrB-p3Qb_mrGCJt9tUQ1YjkHrqhO2rt3qO5oZonWmaY7MmQxTss3AltBgA166XZItVSwNY7eJnK3EvY9qhdIHtrm0GgSGSJQ21I4AdbghQ9REmbc1niEs7BSSzOSkpWjez3rT4TOLjUZ5Cy8TMqlltEQC46Vlj5zCveop5NRGUDsnQb_y7yrCMuIXEimzrEMf1jlldrnqKjVaqcqs8AkvBLcnaf0HSAFIL8k-AQGfBdWFMYRfyqeWEQF_yurbdlha0WaEwRafVJbBx9JtJAZcuK-8RShIOTBBhzhFTMRBRO_CY4kMznoTseZFeDLA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/XBJGTENWU_Obaya3m6s3K5Wotq5hkdAhk-4eIGobNK1WHwEGu2MkPXwRmhHyIM4ZymZIKNsldRSbfo9b2HuJ5BdlY7WbTLW9EkoiM06QlnXzPhleCz6Ba9SKU2md__He7CP7TbPAGhuttPoKqbhq8d1WkLuOiegW0h73ol1hrJzi58wtWS3_ZC0fZ9X9qspH69woYbUAyq-JYly8oLHw4JF0LsZbKvoloaoexknvKs6Ur5rGXF615xRWunZDAXRs30UdbAf1R5x13dGvfqXXxlTqC413JKigIahOJgpmhhJS9H0kiUpuPukFV044WL_jfVPGrWX-Req-78cRxt9FqA.jpg",
     "link_afiliado": "https://s.shopee.com.br/4B2NGFKjAz",
     "telegram_post": "https://t.me/radardescontos1/184"
   },
@@ -1930,7 +1975,7 @@
     "nota": 4.8,
     "vendidos": 728,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/GhPUkp_obw0NM2t5itiuq4U4KqHxIyhv0Xk-P-0HiNU_uU8A8W3_9gKmKm1CfkBwzrOMFkL0-ChIHlAyrpGGMshxmB9IShhKnRd8jD7gFjlGYqQ2Sz6q_rTS1rOASqjyCgPMgkOuzuTqcQ1OJuUhsJfQNxE-ozWsgIxvWSiC3p_RUC6gwfao132AX4b-gDQ9NtqWj5OhLIAdtVPTBL_ug-leCex4HzBHPYUq2KfIP83A-ABpPD7cVd66HZV-EahUL2Bdr_z2T90RyIRjK1479g0JszNbvg3m1la3IPA3Fa9onNsPbDFrMh-VYpoNiFN2KvGF2rNoMMba6bsPQ_KVRQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/IFA_16VUvizJE9XN1-wMLEfG47BlQeAK5XxDJcdrD1Ot29tyRgf6A3UngHieu2AwTjeaM6xB3uyHx-ZJNl0NDzGwmRA5wxyFOPOsT41xBRupXhlDVETeuQRtjiDGdV0QGgEpr6VU0M5NgVg_M1FWNLpQXjOje1Zym0KC_AzadKyYX2U81Ccwm2SeXZgdKM8sqiDCHCb42KojByKVkvGzyKC_UH5EHpd3_z7YJgF7DKHnmf_BbOgWUlFeRahFNkQEoV37SbyHDzdO4WGocFqSQiDTBjfdK-GDEKeLy8zUAiy8gU6MRvWGC2OAQ-KGuO3PL6Ip3Qv-oH77YdXDPot6Rw.jpg",
     "link_afiliado": "https://s.shopee.com.br/4B2NGCLazE",
     "telegram_post": "https://t.me/radardescontos1/183"
   },
@@ -1945,7 +1990,7 @@
     "nota": 4.8,
     "vendidos": 385,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/IkoBZoUoGTyJcM8UxuRWK2QF0Z1LWi1dt6hqs4RW--ptpuiKIlgYG7JEJf7SKsWfU02GE_LFmgJBFgyCkWgKRq4ykJuuZiqLtz5C_VBAMPVeVWCQQtQBHEqKFHvKbri_el-tFiP0MOt0m_3gPmLev8vqe2ZSUAJRPbFFgTMGz8riKqMaVz7T76q3BNUdnnAjmGTj7OTIJlCREdwDETSia_iRe1i3l7tQrIAXb2zjiO7UThGRSIGSRdKXyB_TJ3N8BFFbRHkz-UWqdctDbUy6YHeoOqBm8LGnlyIVob6k6uWAig20bk5KewF0tqvb-czgw9uCaxw_ClmE-UdgQ0Ha-Q.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ASU1CMxMO8K8pM36O5pD_dD4rspa-hd6jOKoVrWlNlsiqPIG5a3uqkuE9pHYahhEtXdw9CUCJ6DjJOnGrrJy6xcEEAJBIS-1fgQVZDBFwhCR3NxDGlA_eiwp-_nXLEvF_jYznmQrQhF6_r3mJXb9oAPAmU-0ag7iszrSvZf4xU_oXWvn7-70d6cc-andGU1W9LbZ9WIH3Xc21BGomT9Nlpm38jPDjLG7a1U3UWHIaDw2oMV06TyJczReWA6ADWFDr0HyFQL2kXgUYskO04Ha7PgQGAU-UfHCnbpPbLV7ObTtHi8nJq2c0ZOtxFsVsFCx1Lt5N5WdAjN_hO0N1B3pPg.jpg",
     "link_afiliado": "https://s.shopee.com.br/2Laj0gnHDX",
     "telegram_post": "https://t.me/radardescontos1/182"
   },
@@ -1960,7 +2005,7 @@
     "nota": 4.8,
     "vendidos": 1182,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/nhudbDI17Nat2-HYezp-CxEHz37jhOM7MXeia7Rf2o0Hpt7i6YdcCqIDutHl6F_dLk3vDmPtw4WUDr5KG8xm8FwsL9KTj7i22fXFl5c85VbrrfPORVUFkk4a3WDAl8Y9Cuu-B7ExxNdPR2_1p99z8-jspvPZHs7jBOxDRrH5HXhqdUsEk9vJSW9EeKiw6RzWj0StTthhCdCQkCBZLoaBlRyGQmc13jORrKUmc1sT9v0PSemnhL748RrGxSvpkr6MJmVn9A0b_DZMpEB7X1Kbyxs0ScEUVGH6y2U4eeIt0BsNWDpZseylsR-GrS2kMUvLOBb5MQ0hoJmE7ra7CroMOg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/aXxNzvcTiU0AMWP6uDIKIBjxksBomynCcakDdS4h-FTSENIxAcxCYPrqZw9jhJRT2jp5GtlvrIODIaG2v4YsalmuqDhCJ8sUb8uqDNiSEKk_Nr3TX3Yg9JGrIaVmNVBd-sWEwVpcDwxeVOe4FAyyLIg0j2oE6z1S1ltzfxuZl8rMTkTC0TEDDNyMcFq9CulI-boMy6v9hnD54len9Q4KKCfewNyQNQZqEN9LPJTLspHWZezsYAPJPznYcL6Pq1dOFODVDLRkYzGluCyFXYmyHQ1-PstoVLRKBbbvZuwpxeb5V132uAF2c89ceyz9bDjSuVDCZBW5NTTqYJThF3FRyA.jpg",
     "link_afiliado": "https://s.shopee.com.br/4LLnOM6SqS",
     "telegram_post": "https://t.me/radardescontos1/181"
   },
@@ -1975,7 +2020,7 @@
     "nota": 4.9,
     "vendidos": 743,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/ZwhitfT0CTizj-pkgojJ9YulEcm_lAQTVquQT2ULsLZtMYdoRgvowZgmuMrpcYOOucANPQ7tuNPx_ySIr3FH81F8_oHZN6Ph6eui_whGzR3NA1htbtPyKsbCgyrdaQ_IG81_j5Q0uUc0k4413-hMgoOIKW91IVV_ZBsxbmUurx56kJ7tYaL-CD3_5qCNfyUT9MUJ0R0a40cfiTSoOYj3daPyL8SVdQAZajEQGnMxg-U8HW_I2g5ldThu2n6Rpv9mg3ofykyKWddyY1RiMeOCBM34v9MqotL06GxW55CrjI5X5xffQs57KgHhy0x7MlJJAViiaA5j4CZpZHmZEXFoNw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ldIJGACTs3hbEPGPJH438jI7LKSqphY6t8S4zsXudVSgxMwO3Xh2waJ8-UJNTBSa0YerLWsl6SIHrWUPxJXWLls8mJAnKeNdwebDsNnX2JN0fczG4bdCBiR4KBJW7LzZLriZxQY2Qt0JvIbF89_sx-kyAJ2lvLPT6al9cBDeP3kNiyD-XM0G2LMnFmWSe-E3ljn6U0v6c9BLBbxW5zTkIBgShuyJIxzuWLkxbGIQgyXKeGLVWZ8WO6KlZGTDwk3lmtR9sxRTm9hhlbzXobiobM4Rg_SL-K_FQkaswdy1cwAWQM9imECqntRG5L7PM5ASrSaGZakijzlTAkAt0_34Gg.jpg",
     "link_afiliado": "https://s.shopee.com.br/gSUxV8y6c",
     "telegram_post": "https://t.me/radardescontos1/180"
   },
@@ -1990,7 +2035,7 @@
     "nota": 4.8,
     "vendidos": 500,
     "categoria": "natal",
-    "foto_url": "https://cdn4.telesco.pe/file/RxEXW88Gmch4goOufYLeDEMHnQSWzqhv1khl3jUdIlWacmP8feh9LlwNFeHhbPnv7oeL6DYar5QBEA2t6itEiiRY-jpp1gOWEddp2ew-vn2q-CDxKm86Ck_a72_A3Qdzvg3-DB2xrJfMqG1X_SPerp80LgKe9k5LnjTqfEjAyN65uX8wlMe34d5TvCNPz_JL2YBnYWOTAHFYuFNdjZMDEnVTFRT7j7gMB8tSH2xffxSNka0wNypAhMiMlelV-EwrtxwVWBmSu5rXLHkSxOfkqBntjIeTRiY_S9xPeGbxDQZFbbMNiM_Tu9nzAQurolEOJ1CNOWJNabDwdazM7ee54A.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/BO2eig9kCiFRxuhzf553guBh9LT1T78IoOG2KXVBD6f8EXhhgAut1FNDLjc0yG3793NQDDINTw6sVtBYcXA_LEUWQGZIQ-PIO_4lFuTwyxJXRGGyiUfA1EGhAhABE_Kv5co7AwQpcbPDEgphrUKUiBYiHKiQlNaFOOyjrrXgDsNGbMpsnwHDppyOztS-MMiaSvZd111QCDULBJ3hKkBFSdseNzYZ-ItvJgn0E0xQzLP0PpRqxy98ZJ5c99r2J049EJNG9qy-tHtan2-FSfy0kyw3NSp2NWWJmXiP29mPiOXBSyYe5J6wbkgAB-c1QAvIPNEzpz1xEpWcvunDTAcrUg.jpg",
     "link_afiliado": "https://s.shopee.com.br/AKd0TFyYeH",
     "telegram_post": "https://t.me/radardescontos1/179"
   },
@@ -2005,7 +2050,7 @@
     "nota": 4.9,
     "vendidos": 399,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/sc8q632u-9XlNMOy1CvK1i7piL07Og0UMXtoVuPAh5rUHq_JREbi6ZVNmg96bidavVmez3p8r-26G_k3P9dc0MVWEp-I9XL2rYAXnumCEHzJk8cBKTDZrkSjhJYKC5kbwZISmcUbC-JgRcN3bFMlpZgYlNFQ2F1NNm7cm2xIrqQh0AaeHr54QorBcIRr6pGG-4lTFIOvfLpkikUJCW-LR7SdH_YQsSAz7Yi-yB3uiCudd3-zgE3W844LuI-6N3pMZnn7ZcfMuxNSstvPOpBgNMe7ikZRO8IYuxGtl5Ds0KH0g0y8KSCDZ7SVTi82oEB4_bONt6lumZiq_kgzI2Dq-w.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/WCh9r626QKepDuAcLQCopR9I1WefELFI4uI4NzdTI40zL6K-NhhRg8TcOjpAno-BMD4J9Esf8Iwnatahjoe4JGpNXJgr1ifrD5C9KrSze8bjWVDIUvHKqaE8kyIyuXxanQDnXZWTjjl9K3qidgcOoIPkJAIE76A71stVPtrPWcfN_CvQI5eNxVXjB5SvolxpSMPWnty1iRWbnYBnViydMLA6K1TYrE4mOxWWCJuGekuWsciIiWAsZv81LqTfUYisRCS_5AQRHTAtki59-KhaETkSDvZHan9tamiRaB0FZ88HqO0SjxD_hzFDtULz_8tAcM2Wpgh5HHPegnVIMWWjsA.jpg",
     "link_afiliado": "https://s.shopee.com.br/907cogSGKx",
     "telegram_post": "https://t.me/radardescontos1/178"
   },
@@ -2020,7 +2065,7 @@
     "nota": 4.8,
     "vendidos": 2322,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/IQr-F83kMftCQCn5G2ZZxdAP40xayFufkX2CKmfxwNZNNAFUHriU8ITO4IDUaHLakfaoQ3TwwgcS5LTwpJU4Hy_OsgVVoEPUVZSqJEJxe_vKTp5hHuxH-A5o9D-SjNi7LIyJDPXFmYsD6TwDUWJW6-trvCZekjSvftBlIpyHiKwbKMxclzVY5O0MA8QJK-zwsc7gvAH4NamNXHm2gzPwYISlFN5I8WXf13lZ19wqfmkvI33czxbpVuSFtq4dFsktl2ZmiaeDEOgGzkwY-2HnB5lsuCDzdMSTJ3yZBt1LO9vNUC1GiAlEKgKd0pC9K47JhIQ1JpjGIZCKEW73BfeIyw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/B_VAYQcDgsYN9ond0KwAb5JI0-tCv32B7ZrnbiR-Oq28ptZkLFdO2uAQQPTc53jR4GEMffr-lcPvIlYqzoJTtCEqSmZ4_7A17Vpa4kqccPeKQEFdDjxNtcAySOTq8RAVMSNfkUjuam5_K5TBz2iPkki2KSlJyA-9xStVWxYq4E4tQ89XM-7GfJG_YlRzbCMhAGg-i1B4WKCm_QN9X02n4L-7WS3iGHEROd0w6F-V2iFlLCPbGlUpxm3xqvM_2f_Ouq9WmEkmwO_6510qRQbVOAO_7yljqiPr8VdcInjn9HO3MznFciKEwCMiWEU6M99KXCMuyM1wBpydwNtJ93njaQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/6L6rZfZPmX",
     "telegram_post": "https://t.me/radardescontos1/177"
   },
@@ -2035,7 +2080,7 @@
     "nota": 4.8,
     "vendidos": 1262,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/ioa3UWw_2O62dlFF5znr1eSPOXT8BOkvu67TR0vkX4SE84kBsHREUihtuLx8yjnhA8lk5kCKbmVtZ573LX2N8grnZvyKCxia0wDldXrIbvSzhb-qp1hFKGXpWJsMsQiraUsiFWBsZSHwe2ZrJ0lFaoT3hil7my9ZA5eVWECmVWO0VU3g4R3R8zYWVwH25N-JavrV_Cbxp3mdDXDUQE5VcfreMLRV1hWP3VJARow62mYlbhg1PRdE2cKgish4qBmyPPNq2g-Ll8fY20WCYLOToTEuzlCsK-ttV4tEKGz0pNEjWbytP9NHFM0JQ1M47gJY_hhdTJgvY20qg0bF_P1cyA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Nn76IgdNY77JMn2OeeQeEVtNagDWrpRNo8TjGGur3JOgGHA9JSLSiF41O6RmhyIK28jM-vksV1UUMrV-ptrEefaBFXrn5MHdOW3N-ytSHVyxGyYu3BDzzhL_gt4PGr5bJbHGf1g3vD-RbH78nkVD5ASQwPIN0NnOSPbccCvs6srhD_JaK8nLBPbxLz75Tt2OCG6JQ6q-3vt8hvVMacJNBn4XygQ0pWsZjWSYo4rNkywx_f9g1wMcqQzjMpC-T6i0rNryBWXw5To5LjGK-pyl1vFTvffYMImplDSJT1qZB6CGLH1GWt3htbpQTH14tk2c2cEytD8mZPXhmQl8sWvk_Q.jpg",
     "link_afiliado": "https://s.shopee.com.br/2Vu8wUZ6hq",
     "telegram_post": "https://t.me/radardescontos1/176"
   },
@@ -2050,7 +2095,7 @@
     "nota": 4.9,
     "vendidos": 594,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/tMlZiSk3sWinLF2Jk7TWpdA4VLSsbuacunbQjos-bR112NaGwPTMx2PFzVA8byCsCsI2UQHmpaTxrH1bZDLL6oiPN_t0sHmqnt1fUUjxA5wIw01NBjGHo_VXHC62GqBVubfbe3IYMlTEs2M5LpN4IPjJaIGhsWLWZdiWAeW-8YEjQZIBiQ5MKZOPHAXmQwmVALCpZwVdSi7snTESk_1SGXjMT9ilQQG4v7kP4gjyjPRCQJH1RwdwwGoSMBRNQorRxMmw00q1ohOI-BjEm-LyZqjo7584UV4MMunb6745gyAUmrwFAD6YElkdMmrT8yhmx2qiF7tY1aQZyuVzs0ffLA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/H2yhHtjn4Rv3eDC2K77tS4BINcEnhXiInuGrB4mqnXzL9Dgad_6Jxq7xXqlSOnQpiCVJbeNtn1-H_FuKgwLLwHRcgayhIY3Z-RXn8ixa1zkZdkpfLG7yBXcGJ-fxEI3xA7YSIO5dg7J453AmHh0LP4PEpqrQnW5oZmQVGzmvHiDQnh0XzEQBjiPRMbGIIA-JELwTS7QnuGNzqZ-qG-HDXJqgmnUCLmZrC4IwtewlP6bIq2fcSMt9ymr0AFEL8hV7hWGH4S6ErR_Cz36xqLc8WxLaHHdCvTEYNNJWG_vcs9y0TRueGnY0H3EyDqJOdQL2u9jox3EEUuBESN4v4ReMfg.jpg",
     "link_afiliado": "https://s.shopee.com.br/1BOlHvFWuY",
     "telegram_post": "https://t.me/radardescontos1/175"
   },
@@ -2065,7 +2110,7 @@
     "nota": 4.8,
     "vendidos": 1699,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/YEwW1XZ8em0qqMURK8Pj1q6f569zVGxH9Xt5_98BX0YyxllO87rQ89KYWtiTTD52Ui2cj-g9U_Kk8qTM0giOeoKLkmG94kwgGZ0uYl9J23xcxjQESXA9cSe8ww2HHpqpb_3JkA4WhCZ7IDBRqtedOm2eiUvqUPbVG_10dDyG4qWa3NlcLlcICecosTS5Wb4fbPoFjQzFnC7uNJncP4VDfM8wCmavjO5utuia8DAbvPyBYX2hGB3Ci62WsfaIYZHQQWgclOA57unAL0p9zpnhO3WX2y572Pgribj-N27SU2RkCTvcbHDHx5brLNBMDsrcCEx7_3tAKqAkPSK1NTr7Hw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Hw6g8qMceBYxTpHLvLsVJVWUH8REY8kp9JsyHDfr-wD0CAbKBkDerJLS3mgKjWL6rrh3mRP0Fh2zsWY4ECAOryq_Ze_mKmrXxpf7zDuJpaR_-AMIvc9FiuUWfWppWVhEQcUUj5n1UEzvHjJUUvuZipaY7lbqKzEsmkpnLKEnoENcqLb3PLoyvqZ4IZMxQkcqYn2GQlHnd-xeIsPaa7zBZElsu54g6TTvSitQovICRKBI4-ABc4FVGCGBnLrXxzvO2WnHId2_xhKGOCckyXl1s8g3qMTGrxudiwQz2LrXodcLGcbzZZdSkA7iv3MLF3-I0VIMxwpsLOZlH7U5sQcNTQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/4LLmzcwQ2U",
     "telegram_post": "https://t.me/radardescontos1/174"
   },
@@ -2080,7 +2125,7 @@
     "nota": 5,
     "vendidos": 437,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/b86fhO3pf4qUuOBJ7xGyWq1G-NSvably4CqA4IzWfpLIC5_nCa2vu1axL3KAZDaI6ZkeuuMDSMiPkcyy_L3y4bK5Aukdwqn8g_qcSfIuR2I91ofhClRjSOXudVtaBeyD9ZENLo80FiCjCVDVX8K8VJwn2QB6GTsBCgRZSKFO-BVK4qi1jq4WnfggzeaWpjEs_OCmnSIGp3__-ftl5Y5Dg6XXow_DYrybhKlVhAcS4TAm9bDd0I8NtD3GO6_rZFV8Coa0F1Hy_KVaxgt3xuEDRh6-b5x2spFoqNHKxx9-TRifd-LtAOU92x2UOVeZdO1INCyUNvADPgclBGhgaB19_g.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Oc8w-YqVlMc9VzlW17K0yzidthwFAtg5UiZfDZ5ZXn_2Qr628WJn4u1fcuhHbwJkYB4f3cbV3MpyQr-QafScyzlOPgqjVEEz84JxNhqKl1i2Yz648pKpeC3gnM6eeCtVQQTUvL91c00pGq2sSf1PWb548M6PCzqj-7c2gCf2u4okQ3RzcVNuW3rsD5S_Ub6vJgLNaJHZJmZEfJ7KoHRHHJH4yymcQekHBGRHeZPUxCzQFykQe7Ipt5NBiwYCqYgRVaYcrMp--VPGEXT2KbAY4dSKeuqdXHv_VrWlUMoJnUheJtdG5cuMu1T7bLseSSYuJXypgXYk5LyGsTbfGjlLwA.jpg",
     "link_afiliado": "https://s.shopee.com.br/7pvf5vpmPY",
     "telegram_post": "https://t.me/radardescontos1/173"
   },
@@ -2095,7 +2140,7 @@
     "nota": 4.7,
     "vendidos": 862,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/qsdCEyDd8mq0YHqRtAy4Ys_pEiG5xDeNp2U-6djiMp44-bHy66xXUOXlTPOFRgrJNgerW9Bbk64X15kAAfWUkp4E8jwFdeIVdYoxUBKbv7IVKu7YM8JYDCRrwSgp4pPCJfEf1n78JPBUh1k7bcRS288iqN4RTO16VMNxpgRQMPisMrybCtp5nXPnpx7iVs2EY3_M8Qz6xo2BcVNJTGoCTOzlj7Bj_unBRnqNLCgzdcaF6sbu8C3vYX7uFnARtz_KhByL4MNlUW0lYrmsNviUowFw4O20GjSTM4XpVnuc3010h5AkJYlptiyn1-dFZa7_KVVjRMNWx4eJMdxQfU5DUw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/NhjHRgXlGppxqkoo-TTau4_XC-R1XpH7V7LK60tDc3jq2A6hll-5GPAnGBD7yScO7f-qBd5WrgRkI23cXVcJa-bsnk1DYdRvx2ASiBjygpkt15Q1kMW0uL9ClD7-4zi0SrEO2QOWg0QupXHsMvYncfXFDld_Bwfb42lpkmT4rk6g1ktqa_NYvWJf7s9eYIR7Ew02uU6sKFCizW5xJfR7KsGSm9tp9QXoKWfN-uFmSbxD7-aCvDxA_C09I-ejWj004nPM2cVM2NIie2tbo6-U-o5ye8yz_Fe_q9zE-jE7mnyDtBJR16pEYfQTpcMpIu4NiEwKEeEUyGOycxnxK13EMA.jpg",
     "link_afiliado": "https://s.shopee.com.br/1BOl5ZU6Rl",
     "telegram_post": "https://t.me/radardescontos1/172"
   },
@@ -2110,7 +2155,7 @@
     "nota": 4.9,
     "vendidos": 810,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/qlQNddAqqPxezPwk5nxsfxoRgMaqQltuDAg15COi3wjxzqcwxfa2xGtw1KJP4dMUD-ttUMuyBlYCWIzgudFnKFf1G7q_HgRSziGUr5WlT_oAFDQdDUF5I8X85_4zrdGZUisWiV4kYyPSXLyRLVvpNqkaRYcjHKAViyZ_QSiIz_XRTMRmEAZbDddpngd3TlHf6XP8X-7WTY4v9GJnpS6tq0V1pv8o-AHjD5Wya9upssiP9X2ZpbwdQ15CA4bn26oX-tFjobU0-HNDI0EzkQUSEvRIiMUCeiw2IS-_wuEiUQdkOVMWAhWnlw4FAv0rzVtPCy1tSM8Bae5HdUREqoyweQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/L7cjQ3CnYj2HVM3v4rsPh-LFAuvX6sXFtf6FVqsjYz56JbvojpfDYdJaWR7GnKuMbPCgz3H4R2aFKnLACbaf5NotDpbr1MCQsZCVxlOiW31bzEneDtwwQalBE2qEBJ3_rx6Dy8sjP_klNZQzJGFAt1EVbxkLj_rzGvtXAOLOnwr_C8yHTMXnQqNamt-ULq8IEj9lJS9ytIQm0PGhFqSUMLu0dFsk2Kr6qosJWWvZdR7LYafTFyiYVSU4U0eRjXSo6DiqB_r0K7DBhja6zCamX-dV3D80br8ZsKFLLYfVcw3o43u-J-cX0rMJEZRKcYXSPLQ2gANjkfVPICEV3El2-A.jpg",
     "link_afiliado": "https://s.shopee.com.br/6VQHRM9rNF",
     "telegram_post": "https://t.me/radardescontos1/171"
   },
@@ -2125,7 +2170,7 @@
     "nota": 5,
     "vendidos": 3445,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/FgdTe5ML5gFJqvgtKePKLWO4w_kUR60en3bALRvnENe74Zlv3vR_tbUz3avIGGO0oCLU-rT-E-EtbBb7JXMgmms7AMm9ypL9GxGR3IpZz_6dJWCXvC0GcikvbLm7_op4QOD8A_buAdorAl0JeuMX5k2su2vbV3VCrh1_V3uHh1kRcKOxNhhd1xsdetB6axLiG0o8xlTbkk0JxjiFMvho6vPQwuhXgOlCIgeAxOnlwgik2slfwsRnk_yKPtQ4Se27fRlO2P-LI2v5agTvd-t5_IJXApxc9Ac6jjZuf39fHD9zFuahwu3NFED0bbJxvAUx36cAmAe3HFLSZD1MTWFplA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Zg_gTc13wwRNQkm-U2CRJKw0drWBPEucuwtuf2iPtcZr7UR7NPQ52mGo4xFvv6u4jxb6S6GaSBnNoy28h46oJM70rNF1Nju6ZkuuUYN9I37k1WISaRIx6Tfrrjo9aCY-f4d5ssUPJuRqWt0Dfz91OecudKn-JqOR1PHikpUlJhG847li4lQ878u02Z2dHg6au9WD6GdRnR5Ah4Sf1VsRGrnVOO_et8FAc46t8HJaz5xIxmFkDaUpElKHfm78Pvb-aXbbA1knvk2xT0nhMEblL9i78gY16RFAyMmogroEDUbIZRcQv-cia7tsvXtjGLIgLqbLDDcvw1Rax77EmgV13g.jpg",
     "link_afiliado": "https://s.shopee.com.br/1qeRofyiXg",
     "telegram_post": "https://t.me/radardescontos1/170"
   },
@@ -2140,7 +2185,7 @@
     "nota": 4.9,
     "vendidos": 349,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/h-XZposCDA4Bqw63XOzwpt8Yn_jxwtzJfa7WzecrVMaMZM-jwNFe93FwkmxmfTSe7O0fHh4Z2O_4VsvZLGRySnjZSXVNiHgbAlAMjmGPndMVa-3-12w9odOGR8adx_n9nrp_SI1gLiL-8AOY62Bx1f07KoM2om5AgdFb63cuDbb_6owuUyElBxBMzTS_EMzjRUdmEUaGKF-I3SfR7epH5VCg9ob1xllZJxRkaJzaIXHt_nBBD5JGgOQAig9_3vzLaX_mEhcx7LC6ILs1ANurCa1sU5pqv9PAXE2I_dsWQHyUTxY5khXZ8a7GFeKZhUdUzxn0a14p5Nx-C8sq4ywQdQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/s5sZA4Tpamfz5A1UtCpJtDsVeaOhIYlNMMczgC6i6lns5deCDDgv3qlnAusMSiMyY4TKDem6wMm3Byz3LStK2hGJL8LyUWsGIup5yYjBPhFDyAum0zWCGgD9kl1dZNHUuy9pSglDoLqDggykvcPaLdOBY5PRyYkygMEz00RdYxGM_wI6VpNb1RdsEp4yaKW55Ug5ViZAFOnozSYD0_0-kMv005yrIZNBmdrxe0-LxghtE8M-QvN6fQCG8rKOSQgnyNKHvlUDwiyxxVpWxg4TqcY_jQ8ipdFtBGR8FTMuLTsMmRI5Y_z8jIyr6iVitDdXnaPY7MEBV7c4KH6cdY1yPg.jpg",
     "link_afiliado": "https://s.shopee.com.br/7fcEhGVrMb",
     "telegram_post": "https://t.me/radardescontos1/169"
   },
@@ -2155,7 +2200,7 @@
     "nota": 4.9,
     "vendidos": 2552,
     "categoria": "natal",
-    "foto_url": "https://cdn4.telesco.pe/file/NgwbCc1M8dgSVKqRXejECvUGNIirkReHdK0-JuP1-z2sPNB0olZzXKnGO-visWEO1L8q2wUflo72r6j85t6p_Sh3FR5zXo5-ja4YdBQmVA4uYljiXcTOyfcnQn2GXnlCYvfp10YsX5V4E6CaoiL_Lv2q_0NmHHBAsjKRHFrSkZTZz-8kI4vwQEq32e-9FBR30wmn3ecnJbISSs_qZ3g115UNdsIBFF8Wn9RAeuUyNNC3sPRBbkKZpYbdyUYdfidgeI4fmcqUpTkH03n78UWk3txxARva_yt4bv3fRetmPsKzAzxivTHAM0LKKnbk0d1GP8hEbSY3yfE1WHU4nrYVWg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/dzoMKmZiVEHCeOR8e8rc40pknR9_LHTrMmjnGVnnunH5onmIujA66gorbo2gNXzucf1JZ7Ce7D1zLi4ljlUTxOCpYiJTKSP1h_QVc2-UcJZS3IphOu1_U8Vi5YJPwoU-1Ly2xbVcp_12CrSAh-gFqpA1x8Iq4dVrEBcl0dVem_GneOANd-uQkOTi9nqwYSXVxoOJTakEmTtcnOg93y_235MrMRMDXV507e783WxRptPlLwMb4f8MoCpAklcWH53GQsgJf4tNnDmYhaq8ZiP8aHXgVGCjVTvUDsLbH6KrKvGVmJm3pBLxU-G-OUzj72q82vjiQsnq4p3k7iP16-C-jw.jpg",
     "link_afiliado": "https://s.shopee.com.br/8poC1m3z1M",
     "telegram_post": "https://t.me/radardescontos1/168"
   },
@@ -2170,7 +2215,7 @@
     "nota": 4.8,
     "vendidos": 4346,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/rG5HiQljIWKj7CHdbX6wFd0H3mxSaUVt-8L35pMJefatyyZQZVgDRnBTeQU2VUND_7_zqEcB6w9b4XvYQH3c01U_wsnByEPUO1vwu3_EtepeNHdNux1c-auNesjC2cgnmM4kVmqsbq12K-46DGP6STIAR55-iS0WhI-ME6PVrjXekw0DgN01YckPkOzbnmjENhnK8FhcbF-GKcUApoBJVhoX5MxroRQhNxjutqWynoQa554QvTMx7GplBCWl1vHDz-057BVcCK62e5sDGm4MRYrt-LevR81LOCkfqxetr0JUjPuY_JfWr01wvl1n8NhsiVRKioouhKOg9ofr4524Qw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/LMedmHcON0SW5iGz3rUnEqutO9HT3i4EQlXIqOKY1vg7RzHQVxzL06h8JpTxoF56tNl3KDI0AiXOZJVhdzNqnZyO6FZOE6nnezFqCnzmms6bIvilJIwVxj2hUv3KgaSjWD2kSMYbXjZ8ykN6pWeSB7XwiT47xvDip5EzxuoWGnG0wmYOghiX77SSHQU0gZ0LOqZnYDvr7eAzRTZVq8fTcZAEpuLsGfoHpF9GtZmUumJCQSXEUQoNIDuOb0sqnZpclaV5afocqgjWgQUGGM6kwS5s9rwy1PdLQKtnt81_AG169AL1Uklb2TUiTohVDN3cVK9Jwe6VqogWW6Ip2SDLtA.jpg",
     "link_afiliado": "https://s.shopee.com.br/3qPVzz1gLf",
     "telegram_post": "https://t.me/radardescontos1/167"
   },
@@ -2185,7 +2230,7 @@
     "nota": 4.7,
     "vendidos": 381,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/VEp5GrUasomH8dHVYN2sW3FDF0Wn5jgRqHUXlkVVUZtUEzm0V2oKWhgma1g7AA2bFq73nEMPFSXBZVuGe0UwU-GLRQwIAil4iQ3wUbfy7aV-8o5ZxNN0WBc8n_hLBHGK_VCjSdIap-bnT7XvbbWY9mM2h5CtmduPppiQpldriB1QDfPp-MOV7FO5VTeRTILug8aV3JXpGcvazfR45Y6Yrk0wkQ2fDkHCovMY8BJoSN-YXw9B2j9p7evpvMt3k5ig3SuptEgUNr06WXvgGRDl_Pi2Eo8KGq04IkPnD_9BeOn4scEOQf8N3kunz9aKZIZJHeaq-Dp9V2ggS3MkXANTzQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/tFD4JI02RzfzY16WbtbxdKLUGy2KvOvhEWYLODffP-KqsnaRh8XU2zAKOcGshB41LYou1-6Vqh-JysuKHBmClc5x_ZdK8mTG3Doa2Vs1va8CPgd5EJVLcQaoaHyPR_Bwfyk-lKA2cdEG6LMkzSi0aYnLROTTyKFb1O0lHP7sCOXmS59uK-NDVDIzdYdfeaLqS8N_M-DRz08R5pjJYgBfTBtPvFzyRwi4WBtit-jfWTYjWUgmsMxGHyBCxotfLaJxT43ittyr4X9N9-uxHTPx8MipdUI5fdBWeZ3gHJG9HVB8NLq9PsNDTcbflSBg6sPkhDO3o5l-zPkAsm_5y2mBXA.jpg",
     "link_afiliado": "https://s.shopee.com.br/9fNI10gsMY",
     "telegram_post": "https://t.me/radardescontos1/166"
   },
@@ -2200,7 +2245,7 @@
     "nota": 4.8,
     "vendidos": 702,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/SeuMCLTPq4TmI_fzdJDOI8k2FbQwaxWULR_-U0_E1LEVwbHG6umKWmafMBwMdx_d7nq2lXltEqT3_RoPxhPCHvDIYmli30Jr5Hk5BZYLPdnhYBJVwlIdeidStfkdBcgKiP8aUY-gjLem6T8-68A4tcx2QN8z1E-VmjFDqnJvb8dcvzLZMsRToylH2RQ7-XgZ4l8TKrgGTlvmpZZup1R4qaMCXhV_aeKCq_JYVe4gSzORXyYTVSI3ec58tYQGmfeWiFPKqkjESevV6DVgpH-FBcit7U9fh3hnhfk_Js3FkrrCThUUfFUtTJRTcAg2JhcaCXxFPtICxFAvFfLMzAJbBg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/T7AQEObzXAIRoxKGvQO6XRu5PAcIheUNkFLLIoNR6eL9lBYz1GE07gXYrKa_DqHZTvrG3C-IY_NFLhYvp0HTydOYqAWNe-74_HsHwpSNgb-IdYLr88zOmZcJUDG9jsm2Ioq88Aiwv_EZUnF_YHVdVs3CNuLZiIJoLEwxOoyqEmGjA_QsxX92YeXR8lvvY_eEcNVpjbL7MU5UAw3201if6JOteAAqo4o_0DUXwrLDAQi__RARQgsu-5fwt936Q_iOll-oDE7f0NzGlAX_pNoR9kzN0DqKYNzPGazF991enHF5qGqWHumbAKjX0aGUqjdnhH-9yaFhFbMdFO-0HIiXrg.jpg",
     "link_afiliado": "https://s.shopee.com.br/4fybziJnpf",
     "telegram_post": "https://t.me/radardescontos1/165"
   },
@@ -2215,7 +2260,7 @@
     "nota": 4.7,
     "vendidos": 3011,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/vCoL1fMSG22EIvROIw9hP5k7wpu0G7tsh1xZhqUoNWJwJfZJ-1ihVrd2Eh0CyvDHWH2BvWmc1aGPx3-YU6tcELxnAWMXV1oCP-cmLkKRWb2slnk-CK4eDz9l3JmDzGGqCQn8Bt5BBgN_HnAl_vfb9x9qZMC1ARNU_xzPdeRtSDwClp3r4AM5cXkGwMr_TZxQoWT-ilxFZem30kV-5gjzzBqZG-S4ZEwdW32nK41HciricRo_ha7Ihv84WeKJ4s5bAakNybmgZY1PUTQnEc1xXe2RlD_cZ255gONjBWjjHCU5YM252dq8708oMwy7lIGDwW05IBgC-M6Ikmv6RMNdRQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/DEws-HuvHHTry6BvI-CkWWXTZRoByyKvhPB7AaI4sr1bCbUymGM9Lhu3CdOWzoIF-vkS6i6eYtHeauqUFrzf3faT_qiXJmvUqPeEBnuvHMJjnbypAUwji4gDM1M-7H4dr6DvyxrN52TTrzqnphS99vCP2yU8BVKeZmt9He2w7WCAYarXzLNoFexeCfURXvZERhSfOhfqfouCP0id3Pd6Y8Qdy4Anzd2vD0Syn-P4CbDDnrUCliomfMKDaTnNAty302qz1Y5lyD4XcDqZPoNtmF2dSGkIG3bmDMlWPCPh53OSCvxxPGmHbZH3U2N6ov4j2NvzYXq8hQN9EDYJ-zZ8fw.jpg",
     "link_afiliado": "https://s.shopee.com.br/9KkRU9uyQb",
     "telegram_post": "https://t.me/radardescontos1/164"
   },
@@ -2230,7 +2275,7 @@
     "nota": 4.7,
     "vendidos": 695,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/q8ljNd6gSPJhHOPu_CcxOrw28AZkDvopd4BkU02r02AVjmY7oueHiElqjcQBRBoYq3Xz6ILX5maZDMlwHMkUDqrVkwn1a47_YJ2yUOzvUM5kKCQN5a3dfXcDhMoSIt-NNACYVWpZKAnXv6ApBVWpSQbHuqzT9oVUaa3_3Wm26L4sLxYTfP-t-mwUOGXPgKM_T_a-QFKU8-3sDX1_QrnNkfnb06GHSG7fj29kIby_PCTKcr7dEAlqRE9-d9Hcqges1qzktaqsI_wISHkzcavznSX22ZKdLd8V6uQx5slYZdblMEcWny5RMEwNDfF7nRp7DL0nR9NCHiP08KXihzPPNg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ekXCnr3qkA87KsxOkayB4CjrA7-qIHrtssETKjU43uoxqdihNgfjlaEjaDyxtzIB_RnEWdwu1eWDBH0Ni77vA-3RemohVTquEku8CH3H43jLxx-vf6nyItwC-Vq5apGhShHo11Q4_wXl-jBOF-RoBpzNKtKnEWnnlm3OF_ur_hfwltJhwF0YX3giVqgAjKT_S931qsWlWZCx-tW6wMIi0gjYxnIb8Vm-pHaLbs9iKJ-5scWfDzcbug_TgeVbV4z4xZj3GeMTjMAnOqxeUTWypEwBFdpZmUOQXwU3OfnF8A8SSywd7nPo6uQs83FOKNZKOCefYYrBzX6ddbJ3r5Gshg.jpg",
     "link_afiliado": "https://s.shopee.com.br/907b1RKOje",
     "telegram_post": "https://t.me/radardescontos1/163"
   },
@@ -2245,7 +2290,7 @@
     "nota": 4.7,
     "vendidos": 1268,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/vWmIvySykXAExO3GO-VoFHJxwtH7zYpwSOQpWx-lZ5VnVOxJDBm1ck4l-hAoiaKCxO6fRia40p60v2hzjspoQ8dpvVr7AkInziK1Ob7MZJm0ZJU6sDeB8lBqoNtd6_8F9mWXVRfUhcIH0XCjtyPygpf9YD-yV0RTH6MW_GrRxjoI0eFP82eqX-RVqWcXHEiHZpoezB8wrZI5UJ7u4K0B3HFaOt8UONWbTRvsBMWdNDx7Knf_Ju9qTlUsiSYM6eJShgZZ6r6ntTXRDmMwxDvpW_nlfqVQIA8HvTUuZzIyfWkmIMtuMZeo7kDYaTKB9Hs-bUznu7UNvRvms0jxtfOMiw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/hsu6zaeRrS9GPhAKKgsQ3ybbMpIrr92s80gRceKXpgS3fNm8Fr6T6JWS4oW-uBX5krgQo4hzGv5YBC3hjJQMP1pnTcUFc8IChhmdZNHCssFEoBx5mmBleiJngGp8_-VbrGyU8DbhslQY0C1VcU1XHXhw2ZFOLPkMlfrugfscFyEoxUshvRQ4guN_TkeUnUD3V13VexN4We3otwoOYE0O4KR46-rbjDWrCLa5bI9RsVcz4q6xNdIzQuFQI0Yk-Vqmah7dBQwbtCtDuXsNpPxLeP2UbLEXy84GPEU5TlAHaw2C9tZpHZTZ7EXlos10leGxuhz-04AXiYbAKtToSoWZhQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/30qNoHwehx",
     "telegram_post": "https://t.me/radardescontos1/162"
   },
@@ -2260,7 +2305,7 @@
     "nota": 4.8,
     "vendidos": 1172,
     "categoria": "natal",
-    "foto_url": "https://cdn4.telesco.pe/file/O1ikkrbv1mVCrtzv7_OdBN8Tecm5tG2yl5rkXe62xi5t0I65FMGmgZSI-CxwL_F17U3_dJtp2HZo4qcbEDgcTkYWvTSacnuZK8caA58_bsicsxqND2ZTuzctafkIUwamQ87uLT1Kd77pScLc2WzBXF9KqQdc382QWSeVc2c2kwtdAAfRQAl995l_8WabgdgjctIWu4NbQvJfIieyu-NQh8rQy3cipiG3oKPFoKO9IhrxwmB__mzdvqQbNTfDbEP-Mv6kmDoIIMUHc-Sp6gV5NPfJGvbiil7yV7pxAA60f7jUb0mu9NevvHvqwGNvYzzrcygs8BC5Ggfc_6_2yDfXIg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/pSmuG87e7cJIYIt1ZEltEK1OL7mzPsFhxg9jQkFKtajXA4aI_ST-4uNGBTWjc0ifHiUU91Rfcj6bYW2hBjmnHwgZrf_Glknm9XtQHg1ovzWwSslxW67YR5KGdXlJIE_6RZKXOeusEf69X5nhy_kOmzH7MVclHXACtEP88aXprkqjpQe_yrN8v3Chysy0rFaV-ehZ-5HkfG86mRj2oOYCDAT9C1Y2Yf4kb-BEJGwOcBKAXwxhEdq0VE1Xg70K4B2pjKzlAoXJbKl5RusnL_0eybAWjSDdBClZJ7V3v2zTFcVeFtyMfOjqP6vCav7NnKIz4QcIy3A9r0m_DgxSSUIYIQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/2qWxZnL5Lz",
     "telegram_post": "https://t.me/radardescontos1/161"
   },
@@ -2275,7 +2320,7 @@
     "nota": 4.9,
     "vendidos": 3097,
     "categoria": "natal",
-    "foto_url": "https://cdn4.telesco.pe/file/FgiXbdAsjhNj2RT4IW1LtMJM7qdfGm9_dCE31smTVK5E7rhIKAgfnQN5TlsMxj8-0vh2hrRXWpswDwvglaOP4J_7D2EY6votJTQgX1eNhadbBQgJhvEleM18gHhbQaCOeYjXaUv5CJAyCCYensAo-uXknN33_z4HJZIuULjzgJLjFykARkYvyw6aitxKsoycGpHBraPx6mvmev3Up9bzLVAIMBUqc9uq88I1qxZkmPLP8j1_rPia_jm9y8HVRfz31fJeCf2pbjGBHSY9g9CH6DmtldmwxtMSFKgNlVoo7gXZzH_we0PToPvUXipMCj1JOxR1XEV1RV1IfW5tfgNJug.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/XcK-EGawfYBt5NWWAxVkefDuYpBi226IttwwSkW1-mXlXds7oKgg1mbUFl45wvJxIrwRPZ2VPQttGEZviBG78ux3Xi9VNba8PSYtIl_9qz1rkEWXKjup4T2vxoQ360WgiUQxjr9x7GtOIPSKXhv0319QSkiR_Hwd15JIauD_NRx_1BsehlVAZEZ9EHMDV6IMlOMTeeMZ15NdVySW0wFxBsapJa5J6bdlXMqIdvab2S3oEfgVqg-Wz_Lm2_YN0lpf_bhV9gV5SnqPoc48vIb_vzupdyFRQ4VTi-bCaK2UXT8vNhYfDfLRIgpzhwg2jMptksRfH75Lmz5kB3qCu6ORgQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/9V3rPzXbuI",
     "telegram_post": "https://t.me/radardescontos1/160"
   },
@@ -2290,7 +2335,7 @@
     "nota": 4.8,
     "vendidos": 6033,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/e8xl72I2Picd81FjhgiJR62vPu2LKQVdWRSp2yAsuFgZxtg_FkzS9PyBqahXC-sKvwNIqQ1lD_UqOgSu7-6Njs4a8UZWu9E1bFPPJ2ckbioIPOnJYVCcsbWTk2T0Goz1PHqdnlVmYHkDQgcAK7bcAKXdURCLPInOlrAtLbW4dqXrsdT6PVJcyL1UDNc4_ZJ60vbWy0L9tg2OdZuR1AtMtpnc9--06NxScifwTo_fMluTPwvXpvYVwgAcxhVLhGwFBssjPx4dd3FnEFcRdUrpyekURwDnTKxagIQwPuJ7Bkhyl7sNuYOUfsO70LHsh26oEfJA8bIXq91trBOQhzHckg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/qL_g5Zec9NXwmk7a9ErtSh-qnQP__aluU7zpp5Blsu6WTaa4fajuSLtYQ8hDtHiyfS8RB38fqS88oWMjsClT1g3u2jmeBNXDqlTgG_8YczDR-Agh9K_kUClOxWDsQpWm5grYtnantqXbMmUu6V2JacvVMijjzw42oM2ZnpvGUCOIACP0172GXY_dtbYVBCQzGskw3SImzVvqlEG9mZ2mywL2fKEj7axA8bI9nK52KrSQBPSKqRIvxaiiCDxHMuSArXg0HCf_PwKb3jcMNNYztZLJXvhObdLvzjFlgJxrx7-8CftVZ_QgxZ07un00CwHebsu4_z-HRIbs-fyqvMsPlg.jpg",
     "link_afiliado": "https://s.shopee.com.br/8AYTpWpsR9",
     "telegram_post": "https://t.me/radardescontos1/159"
   },
@@ -2305,7 +2350,7 @@
     "nota": 4.9,
     "vendidos": 473,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/RLjX7IQvL_x-2-ExbeHHgEJrvCBeTJflDPurt5lqm4-jkp6QOKy6TM8gzEwc1O-9RfwPqX8bS6LZTCbKU0UIciLC1aDJFyLMwpZ4G1MfbNRa0PgNEC4dWIPXDwt0ooPAaMywnx6U_cSxoDbWl31Wvqkm9TiASKl-CrugV4FmQ14PdcQ1algE7uZRcLDxQvZNRWzjm5ySy5cV2tOzk5xsScyCt2TbrZ73juVzhtIERhGL3sBmJGkR7gNhJ1GEobFRyH74QRKzlLFM4YvMh2nfdT2rtNbEOVVTp3ZdXWfz-GGflXC8G2Ac1RCFjfTjUG75yCmCW51QjKH5jt0SMwGYWQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Gxe8pUmaJZc4eg4nVyC9cnVlFwldRQw8glXtttawMXykL8eadAhg06U_8sLBefvXmRCsoJF2JEIXEWp7oUYehUjHI1pk18wjLg2AEcQD94EHmQV3cuyRnN7pOM2o4sXjEQ5SDrWbaVrrOQWTSe8NTz0p92P1scxqq50J_wipoG453Or1z2OxRha3SfFuN3RdZ7PcKk0E_JjVUEbinaBmhWyunIj7P8BDEF60xl5mPewQk5Ya20Ww5xrAh7ViM_0R2s0Q5iLQINkGHh1jIQ987t8wnQ-RaNyYTRyCVZ4b6AtO1svSLLJXvaEuH7O6Y2gf4KWfhLgs-wydOyk38Lfz4w.jpg",
     "link_afiliado": "https://s.shopee.com.br/4fybaywDOP",
     "telegram_post": "https://t.me/radardescontos1/158"
   },
@@ -2320,7 +2365,7 @@
     "nota": 4.9,
     "vendidos": 745,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/gKcPaMsp4aiRoFxMANqO7MQ2wYuvJW3EkxnSFkBuOhRepUnJEDNnMY75FFj9gvJGWgAHKqspCrWh2jNRPMHHL9gBG4TvoTi6Ixxpuhkkfp8W3RO4PweKDmyuFk0_w8xsh5JM4EiWtXmLNuyIegDXuooPChSInYsjuzKcdzyYShclQm2WkykGEgaPLD007GY9j9D70E_hILaxIkU043vpa233iVeE18ap7fIoLm24Z77nHuNCt9SPKB6s5lcgEGerhbryLwiyrhDBIuGnGvJ5nAy5RMaE288EFAlFETS7N1L7F_1hPa7nmvohBWcs8sPfAxRVkFMJLViD4JHiQm8anw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/NrxvNcqcLLEKjnnC5nJHxANbkPZ6VbFxXe4Pm6Xszf713ykJQ87VpPqejvwEg4zsDwvaKHlk_NWTmHs0NH41m79qoZ2u6e6xiOL962c5Eek7zxBst83TbIsppWPi3J-joeydct_taLA8ryWtKJ3_D5kLLxgZAZ4x-MbkC4ZbmwtHaumkKQlOJ099aWZJWG7SJpYe4BfobZvUunJsaYxqzkwx53KeRUKDFYoVTCRKfXX5YfJD2bZglE_lb6wIrWlo7mlHJvD4PFv_7Kh6UkWWS9a9pUnetezN_VPfqIPDyB3YERAdSb-SMGNvyARHWUUambKNC9II_uCN_FJKvjmLbg.jpg",
     "link_afiliado": "https://s.shopee.com.br/6L6pVvEQeD",
     "telegram_post": "https://t.me/radardescontos1/157"
   },
@@ -2335,7 +2380,7 @@
     "nota": 4.9,
     "vendidos": 1989,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/LHD0j30rOGpPbQ3Q0C59318HybHietSksNMNkOQzZzGE98jJ49HhDOYmh0JGBEBZaPVOPpY0SvgM-cmw6obYJPMcWzDc72zigm9RN9YROfs6nGCFU6-QLOglI3fu2ZcYRHq7FPR49GKWYHyyX3-nnN5I8Iyg0ICNtOnRiDZwdb0UejmzIUOhUHBP9wWenxjOuNHHz98j93r4fCcsQWAcPiexSV99pyloY2XuCoPJbJAYR1KDsknoHjFa8Mi4iq6Jq1dfrXQZVISfr5ARDENVDPG8eoR1TNCH2eii4YQWV4f9qZ2N71S1JpW6rgS1eSmZ3EgcqU4onTRo3349kyfx5A.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/osI3z9xzCGW2svPIlPTxNIjPg1ohtNv3xE0dy0hjUDDYdhPCxi7pcq-KFhiO21nFQR-Vq-QUci1e5XNBqdXL6pQrIueJsr8WUse7_rLaGvXHQyrBfqZEEidtiEkg8CIeJIZxXMJGNsKV3L7KzXzJ_86GMm7M4x4vanIUefPcpWlmz0fvMO_fHdXxvmUYL3lXJ2Ga_5SnLbQSWl5VfEF3IBwJZVlE5JwGuNHyqWa9qeQJpBKBfykhDGB0lF1vpcuC4233UyZY6BXvedjN4IVUoP3SyP_AXOjwZQJjKlNbhvcJZi8hbc-ibp2q0imNGOuhetoEb9_-dALtuk4qadxe6w.jpg",
     "link_afiliado": "https://s.shopee.com.br/8poAQOkrb0",
     "telegram_post": "https://t.me/radardescontos1/156"
   },
@@ -2350,7 +2395,7 @@
     "nota": 4.7,
     "vendidos": 1435,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/mL1VH6WltGj2NGmj-_CMVN4PnsNzDELaDg-Jgr3fZ1lbDZeOF3HL1EA7Hyj_BRmyp8Y2vnEwKe8D7g5yTVs82Q1JEqSJwQAvMvKqhN3jYqUD6HV4SazwCpjHoAxcqzlZMiQC7SNX2FPm-Wb4cUQIg9nvpwtiTsIVv-p6j2-Vnq_j6pHeJGuW8tFWDLjyPld-Pq7-_DPuy_407RbaKRwU98Hu5Z8UR-M3kk7sgQXfK8fRmwEAHbpjaS0aHzo0nJMtFp1qED5H-Uz8tHT9_3YnygR47fb8Wyts7J9zDHhMS9P_cmd5N9kqzXSClJOJp9TmJKVhcZNE_SRP3GuCo2p4sg.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/g4lwuosWmkmAg_qxPSIDR_jUAwhm9rnVHbwUnVGzsovIxwd37dQVmDCUD7EgHCgJjPubae9pYSWh4qiTuf0-SO0_QYFDXVu_fWmLBCgL_RYoQ6HrZ1GRh-ZovpUATrWG6FxFbyJUu4L_hA_BPfG9omihznulk4q8iUbGctfjaqcU1d9AL8t4zrk9de-8RnP_Q_2MPm0IGtwHg33F9Zh8OlR7Z3f0R4FkPKRxjKjab2FJFnJjDKRSywp2EZAlU3RDETgtMJfJ47ldE5QNjnyhtiCh_Gfu-nxCqrP9UqoqWBYeezPgSNJr5goIL-nmfWDv2vphK4U3drjBU1AGcfjCGQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/qlspa3reE",
     "telegram_post": "https://t.me/radardescontos1/155"
   },
@@ -2365,7 +2410,7 @@
     "nota": 4.7,
     "vendidos": 1254,
     "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/Yqn4bmPXVrjGZULTicnJGmrSizBHHIuZXxoZ2ygGOQ9VyZbDZadNz1cKbnxXI4TCXu3SI3IDcvqCPo7E01mUsd1Mq2Y6v7zuZHPgzqNdePCSKylVlA43u9uHpb8qxVvILLVJc_bILYtapDIy3rCRH1Y8nRqff6_Gg1Z1oF3GhXJ0Np2_1ORGABlHqVtbB7TYBP1T0gCtttgF90EhxUUjMq6havJ7TNAck3jo_Vz2ltkz8rQhTKruEmfImf21zQzmdYYRWJTSgR94eURdamlzMAn9IuYyeeZqQ26Ns-3tQdztgufci59nVIxvAfFR_wVikOD8cD9-q9XlZ5IusaENmA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/jdcgGND5OqzqEa0u38crxowzwc5CT4EPaLd01LElC209ZJzugCakGVBs7frZVTWsZ5eym337US3xXBnIFLn3wh0ZE2aeutl3_1zsD12s7YCB1aYpnVYxU02saf7hpU_NIy_4D0QUjNNGcMSoaQHcMC3W-uE3XuLrMpwRyUNVNfz8V52b_bsyUE7yd3JP3oSDgHwInybctcZOceOSv_edGQDMgNVdCnJ3IvmtL5itIyQG2KgdVYXlmCgzXZTj7wsR3_MZ0INsTKMheERQo1vSENwwZhrW8O3og8sC_AT0TOsP_CPkYVlhNdXks1Qtwbkc_eoXXhZyec1sJQuLZYJZXw.jpg",
     "link_afiliado": "https://s.shopee.com.br/2BHFcaeZGS",
     "telegram_post": "https://t.me/radardescontos1/154"
   },
@@ -2380,7 +2425,7 @@
     "nota": 4.9,
     "vendidos": 1005,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/UjAt-xA5PkK_pleE1_K2TasyHdS5hmv7RMgn_e3TwwtM5IH0woNxKvdZ6wNP3yfgh2LzURvPOXhX4UfItF3dVV6eucx-KCr9SRawiXop9fCgNpEnP-wBUR1SpKtRbw5urjNodDAaDDVz2UGNlOp5bNPCN7LjWxDleVnoGLBatwyns0GDPbwEh1iEu6ikmIOxA5cBoPBnJiTl64BHKfn0UZNwC41BrY0hDj7V-4dkA8GBoj64xIGtRLAYHTTxbuzXmZNPfwKHBJKtdB16vS4ZeQwtuV9JsjP_MAnOk3w2ctEwyyDJmiHvtWk_fJWeLkD6ItAywpFm2T_gdz6sfYdnOA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Dr83FovKQ2LR-b1M1rqS5PTVLl2V_Y_blnzUZ5NiFFPRkXsw8kUKYLAd4ZBD8elFMcBByV5pY3QCBDsMSPCPR7I71kuWpi_rch-gpVuw71ruVnrkwWAvmq4HbHu4n0IQOhtY3tjJtehaZwtdeNt2OgxSp7vyfc8F4XUq81jdIoX_ovROT8A5DdVseMa95XlK5HAVKdnuLPxxLgIb8VzON8FgM66ujHsD8-AijSxcEXUXNdsYzDpv2sxMJGMCIBb6HvWmPYY05PNyMRdChidxNrn21-J0TVR9pH2yoysSbjcIMZWRezMH70RC02WLH1mToSUBgBs0yHlGi2yGXWfRwQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/3LTD0is3q1",
     "telegram_post": "https://t.me/radardescontos1/153"
   },
@@ -2395,7 +2440,7 @@
     "nota": 4.8,
     "vendidos": 3158,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/K0evAp0FZTjrrQp834bmPdT09sTxGYGG3JK156Kk3XTLb0LaqTie1mtRlJGT_uIKNSwWhDJkhq9gyPW6BFlCop5x2_LUovdbd48JXkxUKN6gWlm3SZT638o5YHJdJGHpVL7X1aHZuLxglVmC-PzRuuqVrrlb2ZN1ZTdvN5K6JXAdixGdYE0zYUenJYPaqJVtCdfWMfwrlNXEslyQpAxDLISz2TG5tfY9EFo5rrKsr-AcM319WR0FTk1ZjOrVz6XI2NXzmhQT6LUTHECJxjLzzYN42WbWeXsGpIRq3msIx9-aCCKOd4aupUTRic5MGApZkg4JWMwEWo1gWXVAtaqDNA.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/oUcRCKZr22lcS7AiVPWCHzzTKA8GR0EtvLX_zDNEfz1Y6KkAupzmBxh3g_x27uNhDhlRxzDVMfk05aCay91FR4as27x_bXP_R9x_UQHrUdPal7DsVqrPET0n9cqSxCOuftDYGoLrS8Hw_m5jl1ozJ433RJNCoRYA-Bxkd-MzbvTUFU3Mk__ynN8J5PSfoEJYag4-_SIT2z9LqA4uKqzvpurBs8JzDXMxyuiIwZAQEsoF0RkuGPXxWZeb7nS59kWohWqPoC7HHkGGlAROT2u844GVXb0Dwco39qsxgw878tM2jpa136z5vrSDDNRf1yKFw5OjZtsvmtVtBRt2ISa2Gw.jpg",
     "link_afiliado": "https://s.shopee.com.br/4VfAKltZ8R",
     "telegram_post": "https://t.me/radardescontos1/152"
   },
@@ -2410,7 +2455,7 @@
     "nota": 4.9,
     "vendidos": 740,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/IM9P17MGM_0xMO9coNzCwxjnaRjWaZOQ73ZgR3H1ZgAQGPQ6J9Fm8Y_kYeJ27EoAYczsVGs9DQs1BW8jSeiwXuZtG0pNFsG4skQ4aV9qMKcmC8_kvsSxcfP4jyxb1elGIbWlJD-uVzR45IJMKyUDmdI-fJOj2sIlIYMxmIcHfCNNnbBhD6Jutr3ZbZMdvyRjlBb4a6JZFHMLZ3QEm9to2Tvf3atueHnIwPu8iK2GXa0Buva4PgJSoxJpzNl_J31eZB_RnxHfyLZTNME42vRL76z-V9jOLxoiOqCMjeA2PCbZaTlBugAQ4FhN43U5LADDi7mu-GwSlJcQsZ_cChRDZQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/Oq9ePfchyjK6SRbOU-nzPYS3z9Xv6li0yX86qsNy8joM6nsM50CxO07MSPiDaqU2dRk-LcQ1o1Wj7w67PfumRxMvx5T7wwKRLSKf1cacxn25N6n_iOCN9WiPCfSeZv81LT3GWa_v6qEvPfyRlxMqsm_SIcWBzKhghINOrrFLL9pDy_J06KZyfw4FW958hnNJzn4la5NqFKcJJT510ns-oWLg9g5q5MW03ma700_A_uuQ1xXEkeKfHyM0Ay1ilwbBKhx0oPFxP2W4X3SpDaeL_dY3j8_yvadysGKvC0s5KkSdUnsoM95tSsUNoWqmvR-8Ao8CJZ-otQeSr3-P5QMDYg.jpg",
     "link_afiliado": "https://s.shopee.com.br/7fcC6ZmJWJ",
     "telegram_post": "https://t.me/radardescontos1/151"
   },
@@ -2425,7 +2470,7 @@
     "nota": 4.9,
     "vendidos": 429,
     "categoria": "natal",
-    "foto_url": "https://cdn4.telesco.pe/file/Gcv8Zq0JC6XF-_pvAKqhGmlnu0-sRSkw2P3vStZlARWdopKBYHyVdFnE20_OwdbGwGyOEA8rRfSR_H1oU55F-2B0cR9axYq0GDWXMnjnXnJvu4gX2gd8-hIDddGfw8wKDZNi_KWdlLmhUWlBCYidP17kcYED9aqk_Sq7S_nuw3ckbxS6ZM-5bxAlz6MRNlK7Sku1kgMAe56q36LCYF5WTi1wcOpsjSib4sieTOqA6BZQY8ovQrz7q6lIvTYpZdW1lXBZArHJ8ZaRdk6tYWdQmhxUwsAQDXlMz-ieTZrsdbV7ieC0A_-rvfl8XixjcXHNI216hEy-ZgVZphVAFHATHQ.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/ITZ3uDLmfZelw3VfZSyDRQTVWALvfMMW6EqxxKoPe_vXCYUmCybBULPBGZouisdKOuEEJHFEh1Tz7RtTnm33vHiXu4cJjSLNiruynsnPX2vYE_URF60SaMGP5muZYk-55E5I9nteexjNtbimAg4Y6t1eSEOSAwigEwknz1KmweV3F5rxCJj-jdNkYQE0Ss_3BDKZ4v5_aCaAyLV0bwBiW3TJcu3aZPOMJJk4HOTq5mbnEQZXo24caQFJXBYdbA2SMHytHkRrjyT_v4o8DWEJI8KfI0RYIPFUq2niACO55k8vO1pTpDlInlVCfK1Y3mOH3S9zDBGUYh6PXFPAiMIAMQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/BWB47S2cS",
     "telegram_post": "https://t.me/radardescontos1/150"
   },
@@ -2440,7 +2485,7 @@
     "nota": 4.8,
     "vendidos": 357,
     "categoria": "limpeza",
-    "foto_url": "https://cdn4.telesco.pe/file/GW-BvWUOeOgSc8bUWeFeVS9I2DJhAiY7JLJ4IgD9N5H8R-Cu50oMs4ZouZpocwFD13NKpHeer3nkD_UXClw2gPBM4PXC9DnwFLpC2CE2ffQ2gN9jYKagPk84nUAbMZE09kFgE8yQmhOtP1DYNmDvZ2qOqiA_kZ4bLpEpIcZOSK-Yi4bQCmE3YtycSYYbTkHUh6kikXKVn2XZz_8he_fR75iB406mzLopagfdHYepqgE596DyHqs-ST8bYYmPqmToLjG5g3IB744k7-6EM34WZ348Bl6dKw9G-9DWooSTx7hmW0Pj6ZDaxCLpCjXm6KrnlNjlhhmxFenyzu3w-OYa8w.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/AmUPKkkWnO6Bp7pBLMx2bwk0a1Pae2lpGfC-slVaNp8xxydSr0kIXHbbXBgYZ0ZWP2Ppk_PAjiTzqqGRBj07S6G5fnM8W6q8RFDUOPN3XSmRPNvgz1DKJoZuYRxcCB5Up9ZzYcRWhBfa-n13LZQHIr2GnM99WqTEXAW1iy9gM_bAew--f62TzzgLEo7YWZsUvJxbufm7viZkEDPQt71dMR6jTkPErbmJrxIgXte1HCavHbwiezMyGkFZUFXzsknbg8otEm1B23xOLRjFnkxmFNE9plqoaiNdAAx5Ot5YAWExjYky-4GnynpQHJUbegRIMDzNlrgr0ZfXoj1D8Xc2bg.jpg",
     "link_afiliado": "https://s.shopee.com.br/AAJWuNMv0P",
     "telegram_post": "https://t.me/radardescontos1/149"
   },
@@ -2455,7 +2500,7 @@
     "nota": 4.9,
     "vendidos": 484,
     "categoria": "organizacao",
-    "foto_url": "https://cdn4.telesco.pe/file/ZqGXhnaXkYEd0aHtP8YqAjYEpt4T0fIt1E3AgKqzaM_8zjcoCg2nI0vBaoLxuWJmWc6YTA_-6a99iZFZpaQHuA1aQv7QC4WQ5ACCivVwuMqH3NZ2RjNvmcrQEs11uCqwjWD9ip64AGsaZYakzlVNtZCJoPo9eqNTU6dpjpq6Qm-BpvTh03IQ2g1rRj3PAeMtpO6vkhmok25_EyKvIddh6ipClMz6AjflREgQgWIo6R2Xnw6sXfPC2T60iHXVyO6EmFhX52mE2zT96fDjwlIYjBEglXKH6QlXVdeg5R3ml07TnH5wcOysvhvqrYBAynKLgR2g0havnr4ZBCHkfFLrtw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/tG92btK9V_U7_U8IC0IDdMb3TIojxKObo8u54i-QEDnCxY-RO2KYlWJ_szGDHSU-4g9cFgXfGlVBY3I8JBJE7gApJt7ehT-Vem0hTinQZhML0jsvhoAtzpi_662puLyILSCmg29PkqFHBIPkv8KzKNbCb9xTSos26qM7lL6fFQypXowgDNVSLHUYz0hn32aj0X4tG96c9WzDuuTt8wDw0RBW2o-ElnzH_IjfdvyLZo0nxmKXWQp1zBSir4z5aSPO9RBo-6xKfV2i3u9gCevha0P1ltgZS7KmC5Vu-dIysXaIYPQctrP8BrldBLehCx6zb29HkvTiOHCdJzcbRvZWRg.jpg",
     "link_afiliado": "https://s.shopee.com.br/9V3q31s8mO",
     "telegram_post": "https://t.me/radardescontos1/148"
   },
@@ -2470,7 +2515,7 @@
     "nota": 4.9,
     "vendidos": 1535,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/slVejlkY3obmuzvkwspg224pw8bh2qWRMsejXl50kQ7Rrs8apg2K9qm58_zQ9pUK76OlZVAR-q00AUuXYeVHouWmIreWJy4vL5urAqUakFhrtck5mi9cIoJSdp259-CXjxov9KCgta9cedGO6UAMu9sbIDMMcBQb3W2akUzlY27ErrTiaVUioBP1KDKfIGAZxJ15yfdmkUVaYBaQB9HLaldRwJ_p9ftDCNCORtYo2h4URIfVSRHXRueR2Ix8yTj0WlmdbWh3YyjuQSzPOm93-IBeKnFcmq45JE2n2kCHoOE5P2j-M6gA0iWxDSO1-W7_bOwccwQ_hxAL9A6YzdFyfw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/fL1EmSSEQiXpw4rhS4yprg7y031XmfAmyUbtSqDYBe2iSAw2HZtxz8MJcYqLmWhs6EKv2ClB2uhr9_ibY1TRT9zhvwMe8iTj0aItdua-Zu2boXbzEg3KGY7Zog64AyqmUXyb0YDAEwkcakYBOOLkemJqgm6nYilj1d6e8NCTugNsBGtXsdExgtOpDGNqyAyxBtOe7oCA2xJtI6dDahkqzTNSGKErV4T0ke_0cxfbYOEz7J-Tz8ouYpDllUXTCRrNZPL2JLMFuRqDZW-8n5f1J1xPMz6vMJR-Gi0vP51tesXy4whBsyEN9VH99Il13QcTX98Q2G6ZB98SVXh_YxDJGg.jpg",
     "link_afiliado": "https://s.shopee.com.br/5qAXcBGmRD",
     "telegram_post": "https://t.me/radardescontos1/147"
   },
@@ -2485,7 +2530,7 @@
     "nota": 4.8,
     "vendidos": 324,
     "categoria": "cozinha",
-    "foto_url": "https://cdn4.telesco.pe/file/C2qlB_682RJKvskRQcHnh_YL9Se9vzc36rRlnaaiO_rKg8TLSOJbOL9S1R5PMlS8Y2s0PBOaDJbqd348cLVaHq0yCFZmhK1LHs1Q1S1GxKpvhSAl9KWrGvQqBSxyf3vf5n7luIZ5DkyVqmGQ9p8s9hFqFCCfIwfFdlPBD4t-6I6zF7HnOzzyiRKyMrWn-y9L9_qaoj2yMxpiMXgkF8-am5-sfmBjH63_ugdTaZpBlGJt1G2Z0CQKV6cZP_ky19mW6gouDnFt6UV_3xjgOHQZ11D8bGDyLoexDNk4-phmwB2Zc4psJFO8wOnVPrjcFlVPIl14kWGfC6FTxUb9YmiYew.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/kGhOKRXvhZi0HOi8Un-oEo9D-5OWFcwD1t9IS4G4G5Ltbub6T9FyAbbMVDTfT3X0vtMPrub2YwjC1bx5BkR3FTSq5IQcgtBcZBVJYnNfXhhfwqXVAOsDwgBjhKjD0JbHWDx-pydbOpKSKSdBVA9OMuLlw9XkFHDCuMT1urYo4I48rqdt-f_vgWbYntvwH1qinWlin46ieuNGKZMCPWJpQAEympKjqQAww3l9ePoFxXodCKrlsfTzmXVaUWoWcDpzsNRB72spWhMPzRqAQ3EG8MUZpimAK1hhX6XO0XOPAYtp4j_f4NUF-LzqkoBKWArq7M88O2RkHr01za7wxNK51g.jpg",
     "link_afiliado": "https://s.shopee.com.br/8fUiweLO4W",
     "telegram_post": "https://t.me/radardescontos1/146"
   },
@@ -2500,7 +2545,7 @@
     "nota": 4.7,
     "vendidos": 8561,
     "categoria": "eletronicos",
-    "foto_url": "https://cdn4.telesco.pe/file/dp-0Dx8M6oW6AMJlP3JtKiLZlRwKeOXIddjvZP4VPz9jyfF0F9fhGCbhUySmWOG5mC7Ki8hgJPVqczW1HW7wMer0wWhFnCXFzafxBTR4awCrc_bvszdSJzvZcOHCJb1bBo4WW2srf--MQDY9ikkJa_j47WVwe1fEUKNyc-UYvTiJc04QThdKM3yPJR5X1JdMFBXaPnbMMVUIEgPRj9Uw42RxLzg9hiTdEfrbDCM-SIU03HszuhO3V3zN_cmvwsSn21NxNdKG7K7CttXlqCBxvP0zkkhhn4heDIy-p2OSIApe-gMdD0AgRN_MRXXMNFkamSRpu8UhABcfzJZ2W6xogw.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/sGjejV2dtrIO_IjoAU7mDqVlyYXzOcjHBq9VQ-NPVWz6gHsVPNnRyoL-kWV8IkiDQoss4ztPAFB0XJQqqZNEP0t1NohA5Mzbc4fZONxIMiBD5swNr4ZxFpULJcB7IsUT4YbAmSYJqqM_NQ8yvAIY5q4E8Xa2NeKwfAQPYSupiBKtft3Z6S-YNnPKB4ubjScepJYrTa-Bmw60UqK4KwwKF5lbIli2i20PZkru35t6RfkNWmDnk7fsGev2xQF5lsF5C0ojpenP1qJeZUpynWK73emhzjVs2RSqfMEbPdO7dCMvvuedLbYqJJrSHBpAqEjUcmzjRNhVQPwE-_CoXRpA6g.jpg",
     "link_afiliado": "https://s.shopee.com.br/4LLjhDyQhe",
     "telegram_post": "https://t.me/radardescontos1/145"
   },
@@ -2515,23 +2560,8 @@
     "nota": 4.9,
     "vendidos": 1737,
     "categoria": "casa",
-    "foto_url": "https://cdn4.telesco.pe/file/onBi-O2MibYZqsQ-BKiVZQC2dVsDYoJEDF2UjQm7gTU_nP25oFvPez3e6nr64JswtJXYL7ANjougVCRxFH8V6hU3uqdpXBz-qtVmWhOXP6D7-HRbI7UZLH7_84rn5RKyp0msbAVY6KUCCaIYIaYY759Ea3JrMt4dIJemdAnGvg_LGbcUFFByVU8OVYWy1FRoNpz5X-JOAI__0HvGHKWZjyr_ynhMbNcTDzQsbjEaJvBLFaZTsXArZmImKpAJj1fUlqbpcFYPqWQB8sgbvQGV6Kk5nSL7p2gN0qXeb9UO3RnYSPHofmrKQE21R0ESTdcODkzW9M7aW09SFW0rLXAe0g.jpg",
+    "foto_url": "https://cdn4.telesco.pe/file/dEG4EIUQ1wJcTXfFP3W6T-Id-a6jUrW0NJYdq1ilUC1eYIJOm48AYZKOERivaNMM66A4wYDctQNPSjBSQrcgZfwY6bG8Uchzrb2WKq3zUsjfvDIALvCUWgOamSZXkTc-NdVxdxLrO2L5m-1srqYMwezYJtgmRKe2N3oZwkfABO7pMPRGCaXJab167jmCjvQEhIHsHAy3Wzhn8tv52jhbsmdZ-4be8OyFM0A6ivxhFv-2KQ8zIraWl0FqgQUcN8DRSiSk4Vai1KSPRLAtgtK-75dc4fITTKwfZtrXyzZgX_lXXssu0SHIEEpEUtDD0tu6o6fNQhKIQ41aWzaTE3YygQ.jpg",
     "link_afiliado": "https://s.shopee.com.br/3VmcheGUha",
     "telegram_post": "https://t.me/radardescontos1/144"
-  },
-  {
-    "id": "143",
-    "postado_em": "2026-12-15T11:30:27-03:00",
-    "loja": "shopee",
-    "produto": "Expositor de Perfumes Cosméticos 3 Andares Multiuso Organizador",
-    "preco_de": 69.74,
-    "preco_por": 29.99,
-    "desconto_pct": 57,
-    "nota": 5,
-    "vendidos": 2232,
-    "categoria": "beleza",
-    "foto_url": "https://cdn4.telesco.pe/file/PRi8DgnwnVH1TNOXlhyaYgjFTcblcBPOb3l324gfff29oT1NAkuGG4BPgVlIfwc-Y8fNqMLKzfCogcDZ3o9X2FetkqcYwdjp5NlnBQ98_d-e-hj-_Je0ArTmNf6CmUmurZNYoXdH6heyP2mXia-qc-VpnL0KdOBgQbOy4qCFqU4QX4yYY49JS7ekwgk3cdxbHbDusFaCb-4nSXYyKTWTdaiQa-GC6m2bscQjGDlItwNFmTvSkAawbkJWK-5gQ6dc5StnvTZXqVJYud3v010Z4GkdDWS6SNcfJQaWw1z3-jwosifHSwXcGJvwT1Q98RLxkA30dunvkBTIO-0BIVjmDQ.jpg",
-    "link_afiliado": "https://s.shopee.com.br/6AnNoQm1Hp",
-    "telegram_post": "https://t.me/radardescontos1/143"
   }
 ]
