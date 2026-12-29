@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-29T18:50:34.766Z",
+ "atualizado": "2026-12-29T19:06:18.691Z",
  "ofertas": [
+  {
+   "post": "radardescontos1/321",
+   "nome": "Jogo 6 Taças Champanhe Cristal 180ml Pítia",
+   "preco": "67,89",
+   "de": "118,99",
+   "desc": 43,
+   "foto": "https://cdn4.telesco.pe/file/Zo8uRY3297xngPm8e3qPE0P6ElPwigVp_AR6lx86HcJRYHUsASMARJ_5pISxwzXLabYtTo-uArq7JH4NNWKtnHlrjHGDihOCh_lR4nKVM9K81i2hl8d9Y-76QtbJgiRmjbgdYisty3WWAHglrpaiXc613mfww_eoOoh74NVgX2R3qDuMfeYsWDr722XfMf4yuah6lm-OrDCx4gvvc4bW_AZsYQ1Xg0H7En6t6jC-GAeOVHGMpsb4Ueun0h6wQrEewO2xFrw2cJ8JNiXXcQFsZxw63otRBlFTfpZhqFzqTftJTcyzmSiktw3idFCMIoMvExmUveMe8mjWqbZI7rm5vw.jpg",
+   "quando": "2026-12-29T19:05:54+00:00"
+  },
+  {
+   "post": "radardescontos1/320",
+   "nome": "1.5L Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber",
+   "preco": "54,99",
+   "de": "127,88",
+   "desc": 57,
+   "foto": "https://cdn4.telesco.pe/file/Fue0hY72nGAm2idthVSo_ubCLbxyN-Y78ugA_QveTAsOy74PHtto9i3qbRDQbk5FOzy0vO3bjENmugaVFAAOCO-oz0daPJDagqx1Qd1xBaKy8R2OKptqClX6NvLqx6gssbmrRCi0pw6xxjYuYpXt_2TXEfKwswSulZY1vOfxteQeDEGUJD186EFsESufvfLfWL9AK9ubPkZ4mmRnQAbX_DJHpiyEqqW2w9wX1IE8KfvUSAnUFesJZG1ak6YYydxfULkNEP-smhe_NT60KnRGvX3IADsY1Y3RAXSSa3r2J4RHwVzoaTtJtlBxDUsq1hwa-WFgNiRuKr3scpB3e8KXtw.jpg",
+   "quando": "2026-12-29T19:05:49+00:00"
+  },
   {
    "post": "radardescontos1/319",
    "nome": "Escorredor Suspenso Louça Pia 2 Níveis 75cm Aço Inox Preto SHANYIN",
@@ -36,24 +54,6 @@
    "desc": 0,
    "foto": "https://cdn4.telesco.pe/file/fri28s3HoZT8z6M-tWuZ7BOSeE-03pda9S3mmepStmzExrxEPohD6xItiqJzW3-SkPKjBEUnbrWO5BspPVJT7LLiQPQh_o6PXMlQEDhg_st0baByNsYfCJmC7zGSWBSzzsp7nNBSvWd41aCl41QO8Jc0lzp00-MYWpjNjjh-imx53pysp0vhGU7myJSlWbWvFZYcMXzwSBLhxHYoMm_WhMHmFo3uW-qxqHWujhzZycsqiJJXiVSzLCEixM9BErhf5uQ8AcVTa2UGyoC6WINVi-9tw_KMk6Mm0KvpZc0vmkpqoCRi_bCYKMtSOecvV3tAGSka6H9e9fb6_XgenyuIBA.jpg",
    "quando": "2026-12-29T16:05:35+00:00"
-  },
-  {
-   "post": "radardescontos1/315",
-   "nome": "Kit 8 Potes Hermético Starhouse Mantimentos Quadrado Cozinha",
-   "preco": "58,19",
-   "de": "110,00",
-   "desc": 47,
-   "foto": "https://cdn4.telesco.pe/file/IcXkIrOxDbBOHz4b8z2dlEko0NJDN8h6qqmxGiYacCNK60lAUShT933iWl9QBb7DQzZM35IuFIyJrD7q3RbJByioPGkY9pQIXEKUb1U4p64IwL6MhiTesf0yxhJE-rAWSjQvpy73TqAbSS927W4KpnH-SImx6XbLsBxME-rFYT5X0AqF9Zm-ORvffSVGDBAZBIYRP8Z1lAsRs6hWq7TvgH4oyEzFPhst_ZD_dKt00zTp9YIEJYl7LNzZylJT6IhA6eCEyFE9r0Dgqtvdo9x3jVJSnrlEVTobZodJUvo5gWRC-y5c_vTi3r_aELU7cHo54g6KgJftdc_EatNIsRdq5w.jpg",
-   "quando": "2026-12-29T15:05:45+00:00"
-  },
-  {
-   "post": "radardescontos1/314",
-   "nome": "Mouse Sem Fio Recarregável Wireless Optico Led Rgb Ergonômico Para Pc",
-   "preco": "35,90",
-   "de": "49,86",
-   "desc": 28,
-   "foto": "https://cdn4.telesco.pe/file/ExmQvalMOWZCmfPCIegoW-0KXfRiiavxw0anN5rFMSesM6G8CxL_CD7kUlEEMQVc8aCxC3QriGt88T_U5RrD4R1BF6aueLWxj0FRH4rhDz3wTF7moHbAIZ7zCVEhDkkYcQvUav3OCPVPvE9eRDCrXqnjkDFOhsl15FSoJbBf0Y3nK3hkjSyVwzjAZhLqlefwiOZE3S-j2bf46dAet7yZrszFy8Zwn4ovO2mO8EyABrdbvgEiEil-gzDW0RdhHvJ9eRL1jkK2gLbiHPPbB_MuGKmbbWUwKtqAc7PHzfhR5dOaoSVbzyaZX-UEaihr9EeBJX70IVWNGLbD6V0NNaTg-g.jpg",
-   "quando": "2026-12-29T15:05:41+00:00"
   }
  ]
 }
