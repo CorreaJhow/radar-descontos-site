@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-29T17:06:01.259Z",
+ "atualizado": "2026-12-29T18:06:05.077Z",
  "ofertas": [
+  {
+   "post": "radardescontos1/319",
+   "nome": "Escorredor Suspenso Louça Pia 2 Níveis 75cm Aço Inox Preto SHANYIN",
+   "preco": "95,12",
+   "de": null,
+   "desc": 0,
+   "foto": "https://cdn4.telesco.pe/file/aNPAz06lnTug9Cw7y1TFXaBG5m-BalwSh3KLu-fAkudEvPV66cqErTWJbQXiCVAMnUWjR8j2edXHORjWVVAeMLdo1pOim-zeBfo9iprvr5ho24uSHdHoJSs8zK21iPGf_6kCLIDZA5g_Hz5Vzz75OTYVNRujQE1tupiAVhG6fgo5zIjhB03apepKh9Pj3zt84boEDNc0F3Kq_41FcxXOieT5QpOC6VGmWR12MJv-w4NX0TyXDDNRMg8G7G5BXFyqtpTi6YV3BSzr-lSD9LuXiIVKhURDemLME35I3YrlNucdkBZgBqyuJaCqlRu8u2AnxMJRLtYl7WxgIKzqDO-yOQ.jpg",
+   "quando": "2026-12-29T18:05:39+00:00"
+  },
+  {
+   "post": "radardescontos1/318",
+   "nome": "Arara De Roupas Com Rodinha Prateleira Cabideiro De Chão Para Loja",
+   "preco": "46,90",
+   "de": "99,79",
+   "desc": 53,
+   "foto": "https://cdn4.telesco.pe/file/PEeHLRdMVoeF9VL0aZbS2UZS2Xeu3xZtjVKYrCbpdTIXij_99NKnnFbo81hlx4bqAx1e8NE7mkqFB6-Tvs72Iz35pjDpiyD6JdLoUsSaKEbQq9--na8QK2UaZjbGIGalgcmx5nZZUq5p0CNQvIAPFEJbp_2t_ovCjZi0_3xJ6_tKOkuuxoNn0s9OKLr8foPGBuDxMohv1ZG3g0q045fFItjtf-hRunx82HO5pZiEYpioiA3DX6a8LQ7tziOvEc0LxGhqpPMKdOrcsg7jF2BkGTfQzEFsqcmOv_sTuAkkhM4JA5S6YCzJRvGWFUjlqnUl77xnhdnsptJHibHrth1Irg.jpg",
+   "quando": "2026-12-29T18:05:34+00:00"
+  },
   {
    "post": "radardescontos1/317",
    "nome": "Espelho De Maquiagem LED Retangular",
@@ -36,24 +54,6 @@
    "desc": 28,
    "foto": "https://cdn4.telesco.pe/file/ExmQvalMOWZCmfPCIegoW-0KXfRiiavxw0anN5rFMSesM6G8CxL_CD7kUlEEMQVc8aCxC3QriGt88T_U5RrD4R1BF6aueLWxj0FRH4rhDz3wTF7moHbAIZ7zCVEhDkkYcQvUav3OCPVPvE9eRDCrXqnjkDFOhsl15FSoJbBf0Y3nK3hkjSyVwzjAZhLqlefwiOZE3S-j2bf46dAet7yZrszFy8Zwn4ovO2mO8EyABrdbvgEiEil-gzDW0RdhHvJ9eRL1jkK2gLbiHPPbB_MuGKmbbWUwKtqAc7PHzfhR5dOaoSVbzyaZX-UEaihr9EeBJX70IVWNGLbD6V0NNaTg-g.jpg",
    "quando": "2026-12-29T15:05:41+00:00"
-  },
-  {
-   "post": "radardescontos1/313",
-   "nome": "Pipoqueira Elétrica Ar Quente Máquina Fazer Pipoca Sem Óleo",
-   "preco": "68,80",
-   "de": "149,57",
-   "desc": 54,
-   "foto": "https://cdn4.telesco.pe/file/emCoAO0JYoMEL-WFtp4g5Kzw-q2LHCHMMDck7DpXfgfMr5CP84lEOnFb9utpHvuCOmQTTcvwBg2kKdk7B7SmEi7uACQ-gIaxD2ARKEOr3CHdAu4cR_nDs1uT8P-jaCTgRoUGOElCNB8Oei_a-oT64LpJQBtB5Vrhe73BddvzcZApala0fr1CrCof4jyFgu5gUUs5uXUCYIqOXSBnDd9KJKCdOX9hh5IksHeIraTo-Exf2V4sjP0bigRBNZuQxPaiEpSnKrnUJgWikZGMD7U5JDEiYtAwiSeqDXrVylGpIJPTI7XBvLHQJ6RHhhdZ8Qg_2vfcaBD3i63gFlSWbWl4Mg.jpg",
-   "quando": "2026-12-29T15:05:32+00:00"
-  },
-  {
-   "post": "radardescontos1/312",
-   "nome": "Luminária 3d Nossa Senhora Led Acrílico 3 Cores Abajur",
-   "preco": "29,90",
-   "de": "69,53",
-   "desc": 57,
-   "foto": "https://cdn4.telesco.pe/file/HJnM9tBuo2S7oQzxwWGeiSVG-VQtGmwD_rz0X55KdvLMzthtZ0IXuFdhPcQ9d5zpL581XPQCoC0X29eXEVBc6dlXH5uJYgaZuSwYPDYQZ02eS0ommJGfzbg9IOYsywVeOVPOJOPcFLoRW6lPjJKFgu53vINPwTy8mFh8Dr8S4tZRDHf0zrPr898XQRO07HowtfZho2oHsvDAjaRBlwYgqSI3mda3qhSPazqBV73b-GLzkyWA-BR-_8g-JePwh6qWepfBw5zUr9CkSpy_ueMjThKNOWMagPmZf-OS8rxoGQ-UKA9XXO0PcS1ws9t4EUFPIhqjV1bVlHNCvCL4JOHwXA.jpg",
-   "quando": "2026-12-29T14:05:36+00:00"
   }
  ]
 }
