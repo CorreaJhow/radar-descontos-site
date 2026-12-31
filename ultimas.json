@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-31T14:08:44.345Z",
+ "atualizado": "2026-12-31T15:08:27.446Z",
  "ofertas": [
+  {
+   "post": "radardescontos1/340",
+   "nome": "Fruteira De Chão Cozinha Em Aço Com Rodinha",
+   "preco": "119,00",
+   "de": "247,92",
+   "desc": 52,
+   "foto": "https://cdn4.telesco.pe/file/LRvkpooL4wU0gCRgHf7gl5xM6E1pdSZ2bYc4mpoPHOe7XCUCu6rB3bCPS47xwB_LBgv9oU_cFi9UCjgYAC0ljFNz1Ky-jNfJOnlFpDsHfKv5KNgYrW34hIX-6I5QIXZEjOBKJGpiwMDwIfjQN_BXrq3IL0jiJdDTjW_6oQw5G8fKypjq0gO-gw7mFxOOuVA2SnRyXTiW5Z5B0x60t1Psgi81s3JkWmdqrVYGMsGthSLf9Sy6as0mBqWMP8UrgJReowNSpwCV_U3T952p2SNfmoVcgiFPXvhQwvSm42QQGsngTqIjSuBcTSxSUeyUGYN70qiYtdVaTL04XixqmY4buw.jpg",
+   "quando": "2026-12-31T15:08:06+00:00"
+  },
+  {
+   "post": "radardescontos1/339",
+   "nome": "Mop Giratório 360 14 Litros Balde Centrífuga Cesto Inox Cabo 140cm 2",
+   "preco": "59,90",
+   "de": "89,40",
+   "desc": 33,
+   "foto": "https://cdn4.telesco.pe/file/UsK1OUkoNnyfuRnvCrppiZ5iQZXcFra0bzELQJ10VvOPDtMlKcvNHvHc-jluzrIfP33ILBH5cqJiZCG8qyDkE4vrb6RH5oVVgh98F-U_5PSdc_vozkYHcqbOBF0SIiJ-uNJ6sG8zrBztxvZO8lJjbXKBKsY_WCboELBOyZ1CMmpXVlfqlWr5v3XGaLCpB2c6_r47_4-yxL7iVHPB5rsQuErqMvye_3HeESrRBHUgHRuAPS48zd06TN75tSDkK4iIQGg7xqCdA3VqsJqcUpWZjOj-Tt5Z-BKyqgUzTv4aAM-tHVDq6b-Aqp_COFgnWMBO-UdvxLVQjoTZqCb66zeOTg.jpg",
+   "quando": "2026-12-31T15:07:57+00:00"
+  },
   {
    "post": "radardescontos1/338",
    "nome": "Expositor de Perfumes Cosméticos 3 Andares Multiuso Organizador",
@@ -36,24 +54,6 @@
    "desc": 40,
    "foto": "https://cdn4.telesco.pe/file/iI24JxOt9b8Z2hCaATXi8Uu9mGOowrp9nh0Y3yCzXtYYOFACGHxAU5olv0zFRMW1w2HQ5ASkech3j58kFUif3c6rW3ACw7LJ2mN2bHLEZVitMmdSFbkyaSYbxfZzUF5HQ6NsIU_vwkt-XxZ9_UcjBuYseWjhnPmVmsy336S-EX07E7MCdTXM--THF83UO7pqXmlun1DPiEM3NlXsOc0dSEWFcQ8dSs3XFjMFPMI0qPcW2xSajHbSyBTQJGQgmY6MDTs82hUNixegY1PcAwQ5WrbgCub25N5LqbVYuHXFLJD9Es5VPvPf6LnyhZ3yG7HeDyZkruiZEcLn7vcbhZDi4A.jpg",
    "quando": "2026-12-30T21:07:26+00:00"
-  },
-  {
-   "post": "radardescontos1/334",
-   "nome": "Secador De Cabelo Taiff Black Ion Profissional Original2000W",
-   "preco": "269,99",
-   "de": "499,98",
-   "desc": 46,
-   "foto": "https://cdn4.telesco.pe/file/vhZpjUC33vjshuQGJBNP7VR2MgQHJkc7tshG58lbaSU0FKNBq1zu5x9G65mlj_U9Ug5EmAnBvJrNluP8iDnRJDWCsyuy7opc_oHZan9YuY9Xh49a0pd7qxxkjiwSzrzHxBeN4keZU9qeFZ1wRu6QbujroyjEBGH4iLl5Ba5YeeXUwDe_w9BddLnDKtWW1hjq_KuWvK_qfg-NpXZp-PhmY_Qv8zvvLmQdjvMw62DJ9YJhrwuXwdoPhMErytpPLsm6IOy-VDv30begfRioQs8XG_yfZxnN2qgVT2BNm5pTjTtk-EBEEIfXxtLpBKPMSNa4RD4PAUTdrqf40cIonswYSg.jpg",
-   "quando": "2026-12-30T20:07:26+00:00"
-  },
-  {
-   "post": "radardescontos1/333",
-   "nome": "Caixa de Som Bluetooth Portátil Sem Fio Graves Potentes TWS Festa",
-   "preco": "109,99",
-   "de": "199,98",
-   "desc": 45,
-   "foto": "https://cdn4.telesco.pe/file/SkPxhBiZ09iNg6VKYcCzflHAqKXkp5XULG1FojvX6_NnFDsex4IxhtD18fk8EbkE_6agaL9Yqd4Ik5zvo5zsbN4rdFCTsm9ne43f-9ZEM9LzeCG6KKpQZ4VcSp1PPKC_NvRPtew20ccja8YS9gFUCpq5UmP1TWvBKm6Tild0KINeNROa-alInjuV5GCFfGf3BveA8SniuwGyrpYU-87KoWjcG_hNlDI-GWTc2Ag0qqwqPkUVDFfUDZ51uPXZxNPDDN007bfVbuNCWLfW68qFfC2ZftD8E02km93Zkvqvxs8rgtN2fI26oyrhtrNRoJLSAQ_gDQ60uMmo7LtJIWj1qA.jpg",
-   "quando": "2026-12-30T19:07:24+00:00"
   }
  ]
 }
